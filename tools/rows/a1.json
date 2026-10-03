@@ -1,0 +1,5002 @@
+[
+ {
+  "nr": 1,
+  "de": "der Abend, -s, -e",
+  "pl": "wieczór (Guten Abend! = Dobry wieczór!)"
+ },
+ {
+  "nr": 2,
+  "de": "das Abendessen, -s, -",
+  "pl": "kolacja (też: das Abendbrot, -es, -e)"
+ },
+ {
+  "nr": 3,
+  "de": "aber",
+  "pl": "ale; jednak; ależ"
+ },
+ {
+  "nr": 4,
+  "de": "abfahren (fährt ab, fuhr ab, ist abgefahren)",
+  "pl": "odjeżdżać (np. pociąg)"
+ },
+ {
+  "nr": 5,
+  "de": "die Abfahrt, -, -en",
+  "pl": "odjazd"
+ },
+ {
+  "nr": 6,
+  "de": "abreisen (reist ab, reiste ab, ist abgereist)",
+  "pl": "wyjeżdżać (np. goście z hotelu)"
+ },
+ {
+  "nr": 7,
+  "de": "abwesend",
+  "pl": "nieobecny"
+ },
+ {
+  "nr": 8,
+  "de": "acht",
+  "pl": "osiem"
+ },
+ {
+  "nr": 9,
+  "de": "die Adresse, -, -n",
+  "pl": "adres (też: die Anschrift, -, -en)"
+ },
+ {
+  "nr": 10,
+  "de": "der Alkohol, -s, -e",
+  "pl": "alkohol"
+ },
+ {
+  "nr": 11,
+  "de": "alle",
+  "pl": "wszyscy"
+ },
+ {
+  "nr": 12,
+  "de": "allein",
+  "pl": "sam; samotny"
+ },
+ {
+  "nr": 13,
+  "de": "alles",
+  "pl": "wszystko"
+ },
+ {
+  "nr": 14,
+  "de": "als",
+  "pl": "gdy; kiedy; niż (przy porównaniach)"
+ },
+ {
+  "nr": 15,
+  "de": "alt (älter, am ältesten)",
+  "pl": "stary"
+ },
+ {
+  "nr": 16,
+  "de": "das Alter, -s, -",
+  "pl": "wiek (= ilość lat na karku)"
+ },
+ {
+  "nr": 17,
+  "de": "die Ameise, -, -n",
+  "pl": "mrówka"
+ },
+ {
+  "nr": 18,
+  "de": "an",
+  "pl": "przy; na"
+ },
+ {
+  "nr": 19,
+  "de": "andere",
+  "pl": "inni, -e"
+ },
+ {
+  "nr": 20,
+  "de": "der Anfang, -s, Anfänge",
+  "pl": "początek"
+ },
+ {
+  "nr": 21,
+  "de": "die Anfrage, -, -n",
+  "pl": "zapytanie"
+ },
+ {
+  "nr": 22,
+  "de": "angenehm (angenehmer, am angenehmsten)",
+  "pl": "przyjemny; miły"
+ },
+ {
+  "nr": 23,
+  "de": "die Angst, -, Ängste",
+  "pl": "strach"
+ },
+ {
+  "nr": 24,
+  "de": "anhalten (hält an, hielt an, hat angehalten)",
+  "pl": "zatrzymywać (np. samochód)"
+ },
+ {
+  "nr": 25,
+  "de": "ankommen (kommt an, kam an, ist angekommen)",
+  "pl": "przybywać"
+ },
+ {
+  "nr": 26,
+  "de": "die Ankunft, -, Ankünfte",
+  "pl": "przybycie; przyjazd"
+ },
+ {
+  "nr": 27,
+  "de": "annehmen (nimmt an, nahm an, hat angenommen)",
+  "pl": "przyjmować"
+ },
+ {
+  "nr": 28,
+  "de": "anrufen (ruft an, rief an, hat angerufen)",
+  "pl": "dzwonić, telefonować"
+ },
+ {
+  "nr": 29,
+  "de": "die Antwort, -, -en",
+  "pl": "odpowiedź"
+ },
+ {
+  "nr": 30,
+  "de": "der Anzug, -s, Anzüge",
+  "pl": "garnitur"
+ },
+ {
+  "nr": 31,
+  "de": "der Apfel, -s, Äpfel",
+  "pl": "jabłko"
+ },
+ {
+  "nr": 32,
+  "de": "der Appetit, -s, -e",
+  "pl": "apetyt (Guten Appetit! = Smacznego!)"
+ },
+ {
+  "nr": 33,
+  "de": "die Aprikose, -, -n",
+  "pl": "morela"
+ },
+ {
+  "nr": 34,
+  "de": "der April, -s, -e",
+  "pl": "kwiecień"
+ },
+ {
+  "nr": 35,
+  "de": "die Arbeit, -, -en",
+  "pl": "praca"
+ },
+ {
+  "nr": 36,
+  "de": "arbeiten (arbeitet, arbeitete, hat gearbeitet)",
+  "pl": "pracować"
+ },
+ {
+  "nr": 37,
+  "de": "arm (ärmer, am ärmsten)",
+  "pl": "biedny"
+ },
+ {
+  "nr": 38,
+  "de": "der Arm, -(e)s, -e",
+  "pl": "ramię, ręka (nie mylić z dłonią)"
+ },
+ {
+  "nr": 39,
+  "de": "die Armbanduhr, -, -en",
+  "pl": "zegarek (naręczny)"
+ },
+ {
+  "nr": 40,
+  "de": "die Armee, -, -n",
+  "pl": "armia"
+ },
+ {
+  "nr": 41,
+  "de": "die Art, -, -en",
+  "pl": "gatunek; rodzaj; sposób"
+ },
+ {
+  "nr": 42,
+  "de": "der Arzt, -es, Ärzte / Ärztin, -, -nnen",
+  "pl": "lekarz/lekarka"
+ },
+ {
+  "nr": 43,
+  "de": "auch",
+  "pl": "też, także"
+ },
+ {
+  "nr": 44,
+  "de": "auf",
+  "pl": "na"
+ },
+ {
+  "nr": 45,
+  "de": "auf Wiedersehen",
+  "pl": "do widzenia, do zobaczenia"
+ },
+ {
+  "nr": 46,
+  "de": "die Aufgabe, -, -n",
+  "pl": "zadanie"
+ },
+ {
+  "nr": 47,
+  "de": "das Auge, -s, -n",
+  "pl": "oko"
+ },
+ {
+  "nr": 48,
+  "de": "der August, -s, -e",
+  "pl": "sierpień (akcent na drugie \"u\")"
+ },
+ {
+  "nr": 49,
+  "de": "der Ausgang, -s, Ausgänge",
+  "pl": "wyjście"
+ },
+ {
+  "nr": 50,
+  "de": "ausgezeichnet",
+  "pl": "znakomity, wyborny"
+ },
+ {
+  "nr": 51,
+  "de": "außer",
+  "pl": "oprócz"
+ },
+ {
+  "nr": 52,
+  "de": "äußerst",
+  "pl": "nadzwyczaj, skrajnie"
+ },
+ {
+  "nr": 53,
+  "de": "auswendig",
+  "pl": "na pamięć"
+ },
+ {
+  "nr": 54,
+  "de": "das Auto, -s, -s",
+  "pl": "samochód, auto"
+ },
+ {
+  "nr": 55,
+  "de": "Auto fahren (fährt Auto, fuhr Auto, hat Auto gefahren)",
+  "pl": "prowadzić samochód (= kierować nim)"
+ },
+ {
+  "nr": 56,
+  "de": "das Baby, -s, -s / der Säugling, -s, -e",
+  "pl": "niemowlę"
+ },
+ {
+  "nr": 57,
+  "de": "backen (backt/bäckt, backte/buk, hat gebacken",
+  "pl": "piec (np. ciasto, chleb)"
+ },
+ {
+  "nr": 58,
+  "de": "der Bäcker, -s, -",
+  "pl": "piekarz"
+ },
+ {
+  "nr": 59,
+  "de": "die Bäckerei, -, -en",
+  "pl": "piekarnia"
+ },
+ {
+  "nr": 60,
+  "de": "das Bad, -(e)s, Bäder",
+  "pl": "kąpiel; łazienka; łaźnia; pływalnia; uzdrowisko"
+ },
+ {
+  "nr": 61,
+  "de": "das Badezimmer, -s, -",
+  "pl": "łazienka"
+ },
+ {
+  "nr": 62,
+  "de": "der Bahnhof, -s, ...höfe",
+  "pl": "dworzec kolejowy"
+ },
+ {
+  "nr": 63,
+  "de": "bald (eher, am ehesten)",
+  "pl": "wkrótce; zaraz; niebawem"
+ },
+ {
+  "nr": 64,
+  "de": "der Balkon, -s, -s/-e",
+  "pl": "balkon"
+ },
+ {
+  "nr": 65,
+  "de": "der Ball, -s, Bälle",
+  "pl": "piłka (do gry); bal (= zabawa taneczna)"
+ },
+ {
+  "nr": 66,
+  "de": "die Banane, -, -n",
+  "pl": "banan"
+ },
+ {
+  "nr": 67,
+  "de": "die Bank, -, Bänke",
+  "pl": "ławka"
+ },
+ {
+  "nr": 68,
+  "de": "die Bank, -, -en",
+  "pl": "bank (instytucja)"
+ },
+ {
+  "nr": 69,
+  "de": "die Banknote, -, -n",
+  "pl": "banknot (też: der Geldschein, -s, -e)"
+ },
+ {
+  "nr": 70,
+  "de": "bar",
+  "pl": "gotówką (np. bar bezahlen = płacić gotówką)"
+ },
+ {
+  "nr": 71,
+  "de": "die Bar, -, -s",
+  "pl": "bar (lokal)"
+ },
+ {
+  "nr": 72,
+  "de": "der Bär, -en, -en",
+  "pl": "niedźwiedź, miś"
+ },
+ {
+  "nr": 73,
+  "de": "der Bart, -(e)s, Bärte",
+  "pl": "broda"
+ },
+ {
+  "nr": 74,
+  "de": "der Bauernhof, -(e)s, ...höfe",
+  "pl": "gospodarstwo rolne; zagroda (chłopska)"
+ },
+ {
+  "nr": 75,
+  "de": "der Baum, -(e)s, Bäume",
+  "pl": "drzewo (= roślina)"
+ },
+ {
+  "nr": 76,
+  "de": "bedeuten (bedeutet, bedeutete, hat bedeutet)",
+  "pl": "znaczyć, oznaczać"
+ },
+ {
+  "nr": 77,
+  "de": "beenden (beendet, beendete, hat beendet)",
+  "pl": "skończyć, zakończyć"
+ },
+ {
+  "nr": 78,
+  "de": "beginnen (beginnt, begann, hat begonnen)",
+  "pl": "zacząć (się)"
+ },
+ {
+  "nr": 79,
+  "de": "beide",
+  "pl": "obaj, obie, oboje"
+ },
+ {
+  "nr": 80,
+  "de": "das Bein, -(e)s, -e",
+  "pl": "noga; kość (np. das Brustbein, -s, -e = mostek)"
+ },
+ {
+  "nr": 81,
+  "de": "das Beispiel, -s, -e",
+  "pl": "przykład (zum Beispiel = na przykład)"
+ },
+ {
+  "nr": 82,
+  "de": "bekommen (bekommt, bekam, hat bekommen)",
+  "pl": "dostać, otrzymywać"
+ },
+ {
+  "nr": 83,
+  "de": "das Benzin. -s, -e",
+  "pl": "benzyna (pot. der Sprit, -s, -)"
+ },
+ {
+  "nr": 84,
+  "de": "bereit",
+  "pl": "gotowy"
+ },
+ {
+  "nr": 85,
+  "de": "der Berg, -(e)s, -e",
+  "pl": "góra"
+ },
+ {
+  "nr": 86,
+  "de": "berühren (berührt, berührte, hat berührt)",
+  "pl": "dotykać"
+ },
+ {
+  "nr": 87,
+  "de": "der Besen, -s, -",
+  "pl": "miotła"
+ },
+ {
+  "nr": 88,
+  "de": "besser",
+  "pl": "lepiej"
+ },
+ {
+  "nr": 89,
+  "de": "bester, beste, bestes",
+  "pl": "najlepszy, najlepsza, najlepsze"
+ },
+ {
+  "nr": 90,
+  "de": "besuchen (besucht, besuchte, hat besucht)",
+  "pl": "odwiedzać; uczęszczać (np. die Schule besuchen = uczęszczać/chodzić do szkoły)"
+ },
+ {
+  "nr": 91,
+  "de": "beten (betet, betete, hat gebetet)",
+  "pl": "modlić się (zu Gott = do Boga)"
+ },
+ {
+  "nr": 92,
+  "de": "betrachten (betrachtet, betrachtete, hat betrachtet)",
+  "pl": "przyglądać się; oglądać; traktować/poczytywać (jako)"
+ },
+ {
+  "nr": 93,
+  "de": "beträchtlich (beträchtlicher, am beträchtlichsten)",
+  "pl": "znaczny, pokaźny"
+ },
+ {
+  "nr": 94,
+  "de": "betrunken (betrunkener, am betrunkensten)",
+  "pl": "pijany"
+ },
+ {
+  "nr": 95,
+  "de": "das Bett, -(e)s, -en",
+  "pl": "łóżko (zu Bet gehen = iść do łóżka; spać)"
+ },
+ {
+  "nr": 96,
+  "de": "bewegen (bewegt, bewegte, hat bewegt)",
+  "pl": "poruszać, wprawiać w ruch"
+ },
+ {
+  "nr": 97,
+  "de": "bewegen (bewegt, bewog/bewegte, hat bewogen/bewegt)",
+  "pl": "poruszyć, poruszać (emocjonalnie)"
+ },
+ {
+  "nr": 98,
+  "de": "die Biene, -, -n",
+  "pl": "pszczoła"
+ },
+ {
+  "nr": 99,
+  "de": "das Bier, -s, -e",
+  "pl": "piwo"
+ },
+ {
+  "nr": 100,
+  "de": "das Bild, -(e)s, -er",
+  "pl": "obraz; obrazek; ilustracja; fotografia"
+ },
+ {
+  "nr": 101,
+  "de": "billig (billiger, am billigsten)",
+  "pl": "tani"
+ },
+ {
+  "nr": 102,
+  "de": "die Birne, -, -n",
+  "pl": "gruszka; żarówka (die Glühbirne, -, -n)"
+ },
+ {
+  "nr": 103,
+  "de": "bis",
+  "pl": "do (np. bis Freitag = do piątku)"
+ },
+ {
+  "nr": 104,
+  "de": "bis jetzt",
+  "pl": "do teraz"
+ },
+ {
+  "nr": 105,
+  "de": "bitte",
+  "pl": "proszę"
+ },
+ {
+  "nr": 106,
+  "de": "bitten (bittet, bat, hat gebeten)",
+  "pl": "prosić (um = o)"
+ },
+ {
+  "nr": 107,
+  "de": "bitter (bitterer, am bittersten)",
+  "pl": "gorzki (die Zartbitterschokolade = czekolada gorzka)"
+ },
+ {
+  "nr": 108,
+  "de": "blau (blauer, am blausten)",
+  "pl": "niebieski; kompletnie narąbany (= pijany)"
+ },
+ {
+  "nr": 109,
+  "de": "blind (blinder, am blindesten)",
+  "pl": "ślepy"
+ },
+ {
+  "nr": 110,
+  "de": "die Blume, -, -n",
+  "pl": "kwiat(ek)"
+ },
+ {
+  "nr": 111,
+  "de": "der Blumenkohl, -s, ohne Plural/...sorten",
+  "pl": "kalafior"
+ },
+ {
+  "nr": 112,
+  "de": "die Bluse, -, -n",
+  "pl": "bluzka (die Bluse bügeln = prasować bluzkę)"
+ },
+ {
+  "nr": 113,
+  "de": "das Blut, -(e)s, ohne Plural",
+  "pl": "krew"
+ },
+ {
+  "nr": 114,
+  "de": "der Boden, -s, Böden",
+  "pl": "grunt, ziemia; dno; spód"
+ },
+ {
+  "nr": 115,
+  "de": "die Bohne, -, -n",
+  "pl": "fasola"
+ },
+ {
+  "nr": 116,
+  "de": "das Boot, -(e)s, -e",
+  "pl": "łódź"
+ },
+ {
+  "nr": 117,
+  "de": "böse (böser, am bösesten)",
+  "pl": "zły"
+ },
+ {
+  "nr": 118,
+  "de": "brauchen (braucht, brauchte, hat gebraucht)",
+  "pl": "potrzebować"
+ },
+ {
+  "nr": 119,
+  "de": "braun (brauner/bräuner, am braunsten/bräunsten)",
+  "pl": "brązowy"
+ },
+ {
+  "nr": 120,
+  "de": "brechen (bricht, brach, hat gebrochen)",
+  "pl": "łamać"
+ },
+ {
+  "nr": 121,
+  "de": "breit (breiter, am breitesten)",
+  "pl": "szeroki"
+ },
+ {
+  "nr": 122,
+  "de": "die Bremse, -, -n",
+  "pl": "hamulec; giez (bydlęcy)"
+ },
+ {
+  "nr": 123,
+  "de": "brennen (brennt, brannte, hat gebrannt)",
+  "pl": "płonąć, palić się; pędzić alkohol (np. bimber)"
+ },
+ {
+  "nr": 124,
+  "de": "der Brief, -(e)s, -e",
+  "pl": "list"
+ },
+ {
+  "nr": 125,
+  "de": "die Briefmarke, -, -n",
+  "pl": "znaczek pocztowy"
+ },
+ {
+  "nr": 126,
+  "de": "der Briefumschlag, -(e)s, ...schläge",
+  "pl": "koperta (na list)"
+ },
+ {
+  "nr": 127,
+  "de": "die Brille, -, -n",
+  "pl": "okulary"
+ },
+ {
+  "nr": 128,
+  "de": "bringen (bringt, brachte, hat gebracht)",
+  "pl": "przynosić, przynieść"
+ },
+ {
+  "nr": 129,
+  "de": "das Brot, -(e)s, -e",
+  "pl": "chleb (das Brötchen, -s, - = bułka; południowe Niemcy oraz Austria też jako \"die Semmel, -, -n\")"
+ },
+ {
+  "nr": 130,
+  "de": "die Brücke, -, -n",
+  "pl": "most"
+ },
+ {
+  "nr": 131,
+  "de": "der Bruder, -s, Brüder",
+  "pl": "brat"
+ },
+ {
+  "nr": 132,
+  "de": "der Brunnen, -s, -",
+  "pl": "studnia; fontanna"
+ },
+ {
+  "nr": 133,
+  "de": "die Brust, -, Brüste",
+  "pl": "pierś (cycek baby/dziewuchy = die Titte, -, -n)"
+ },
+ {
+  "nr": 134,
+  "de": "das Buch, -(e)s, Bücher",
+  "pl": "książka"
+ },
+ {
+  "nr": 135,
+  "de": "die Buchhandlung, -, -en",
+  "pl": "księgarnia"
+ },
+ {
+  "nr": 136,
+  "de": "das Büro, -s, -s",
+  "pl": "biuro"
+ },
+ {
+  "nr": 137,
+  "de": "die Bürste, -, -n",
+  "pl": "szczotka"
+ },
+ {
+  "nr": 138,
+  "de": "der Bus, -ses, -se",
+  "pl": "autobus (die Bushaltestelle, -, -n = przystanek autobusowy)"
+ },
+ {
+  "nr": 139,
+  "de": "die Butter, -, ...sorten",
+  "pl": "masło (das Butterbrot = chleb z masłem)"
+ },
+ {
+  "nr": 140,
+  "de": "das Café, -s, -s",
+  "pl": "kawiarnia"
+ },
+ {
+  "nr": 141,
+  "de": "der Computer, -s, -",
+  "pl": "komputer (rzadziej: der Rechner, -s, -)"
+ },
+ {
+  "nr": 142,
+  "de": "der Cousin, -s, -s",
+  "pl": "kuzyn"
+ },
+ {
+  "nr": 143,
+  "de": "das Dach, -(e)s, Dächer",
+  "pl": "dach"
+ },
+ {
+  "nr": 144,
+  "de": "damit",
+  "pl": "(a)żeby, aby"
+ },
+ {
+  "nr": 145,
+  "de": "damit",
+  "pl": "(z) tym"
+ },
+ {
+  "nr": 146,
+  "de": "danke",
+  "pl": "dziękuję"
+ },
+ {
+  "nr": 147,
+  "de": "danken (dankt, dankte, hat gedankt)",
+  "pl": "dziękować, podziękować (Danke schön!/Vielen Dank! = Dziękuję bardzo!)"
+ },
+ {
+  "nr": 148,
+  "de": "dann",
+  "pl": "potem, później, następnie; w takim razie"
+ },
+ {
+  "nr": 149,
+  "de": "danach",
+  "pl": "później"
+ },
+ {
+  "nr": 150,
+  "de": "darum",
+  "pl": "dlatego"
+ },
+ {
+  "nr": 151,
+  "de": "dass",
+  "pl": "że, iż"
+ },
+ {
+  "nr": 152,
+  "de": "das Datum, -s, Daten",
+  "pl": "data (też: die Daten = dane)"
+ },
+ {
+  "nr": 153,
+  "de": "der Daumen, -s, -",
+  "pl": "kciuk"
+ },
+ {
+  "nr": 154,
+  "de": "die Decke, -n -n",
+  "pl": "sufit; koc; kołdra"
+ },
+ {
+  "nr": 155,
+  "de": "dein",
+  "pl": "twój"
+ },
+ {
+  "nr": 156,
+  "de": "deine",
+  "pl": "twoja"
+ },
+ {
+  "nr": 157,
+  "de": "deine",
+  "pl": "twoi, twoje"
+ },
+ {
+  "nr": 158,
+  "de": "denken (denkt, dachte, hat gedacht)",
+  "pl": "myśleć (an = o)"
+ },
+ {
+  "nr": 159,
+  "de": "das Dessert, -s, -s",
+  "pl": "deser (als/zum Dessert = na deser; też: die Nachspeise, -, -n)"
+ },
+ {
+  "nr": 160,
+  "de": "der Dezember, -s, -",
+  "pl": "grudzień (im Dezember = w grudniu)"
+ },
+ {
+  "nr": 161,
+  "de": "dich",
+  "pl": "cię, ciebie (np. Ich liebe dich. = Kocham cię.)"
+ },
+ {
+  "nr": 162,
+  "de": "dick (dicker, am dicksten)",
+  "pl": "gruby"
+ },
+ {
+  "nr": 163,
+  "de": "die meisten",
+  "pl": "większość (np. die meisten Menschen = większość ludzi)"
+ },
+ {
+  "nr": 164,
+  "de": "dienen (dient, diente, hat gedient)",
+  "pl": "służyć (der Dienst, -es, -e = służba)"
+ },
+ {
+  "nr": 165,
+  "de": "der Dienstag, -s, -e",
+  "pl": "wtorek"
+ },
+ {
+  "nr": 166,
+  "de": "dieser",
+  "pl": "ten"
+ },
+ {
+  "nr": 167,
+  "de": "diese",
+  "pl": "ta; ci; te"
+ },
+ {
+  "nr": 168,
+  "de": "dieses",
+  "pl": "to (np. dieses Kind = to dziecko)"
+ },
+ {
+  "nr": 169,
+  "de": "dir",
+  "pl": "tobie, ci"
+ },
+ {
+  "nr": 170,
+  "de": "direkt (direkter, am direktesten)",
+  "pl": "prosto, bezpośrednio"
+ },
+ {
+  "nr": 171,
+  "de": "die Distanz, -, -en",
+  "pl": "dystans; odległość"
+ },
+ {
+  "nr": 172,
+  "de": "der Donner, -s, -",
+  "pl": "grzmot (np. w czasie burzy)"
+ },
+ {
+  "nr": 173,
+  "de": "der Donnerstag, -s, -e",
+  "pl": "czwartek (am Donnerstag = w czwartek)"
+ },
+ {
+  "nr": 174,
+  "de": "doppelt",
+  "pl": "podwójne"
+ },
+ {
+  "nr": 175,
+  "de": "das Dorf, -(e)s, Dörfer",
+  "pl": "wieś (też: auf dem Land = na wsi; poza miastem)"
+ },
+ {
+  "nr": 176,
+  "de": "dort",
+  "pl": "tam"
+ },
+ {
+  "nr": 177,
+  "de": "draußen",
+  "pl": "na zewnątrz"
+ },
+ {
+  "nr": 178,
+  "de": "drei",
+  "pl": "trzy"
+ },
+ {
+  "nr": 179,
+  "de": "dreißig",
+  "pl": "trzydzieści"
+ },
+ {
+  "nr": 180,
+  "de": "dreizehn",
+  "pl": "trzynaście (Sie ist dreizehn [Jahre alt]. = Ona ma trzynaście lat.)"
+ },
+ {
+  "nr": 181,
+  "de": "drinnen, drin",
+  "pl": "wewnątrz"
+ },
+ {
+  "nr": 182,
+  "de": "drücken (drückt, drückte, hat gedrückt)",
+  "pl": "naciskać; gnieść, uwierać; pchnąć (np. drzwi)"
+ },
+ {
+  "nr": 183,
+  "de": "drucken (druckt, druckte, hat gedruckt)",
+  "pl": "drukować (der Drucker, -s, - = drukarka; drukarz)"
+ },
+ {
+  "nr": 184,
+  "de": "du",
+  "pl": "ty"
+ },
+ {
+  "nr": 185,
+  "de": "dunkel (dunkler, am dunkelsten)",
+  "pl": "ciemny"
+ },
+ {
+  "nr": 186,
+  "de": "dünn (dünner, am dünnsten)",
+  "pl": "chudy; rzadki; cienki"
+ },
+ {
+  "nr": 187,
+  "de": "durch",
+  "pl": "przez"
+ },
+ {
+  "nr": 188,
+  "de": "der Durchschnitt, -(e)s, -e",
+  "pl": "średnia; przeciętna"
+ },
+ {
+  "nr": 189,
+  "de": "der Durst, -(e)s, ohne Plural",
+  "pl": "pragnienie (= chce się pić); Ich habe Durst. = Chce mi się pić."
+ },
+ {
+  "nr": 190,
+  "de": "die Ecke, -, -n",
+  "pl": "róg, kąt (np. w pokoju)"
+ },
+ {
+  "nr": 191,
+  "de": "die Ehefrau, -, -en",
+  "pl": "żona, małżonka"
+ },
+ {
+  "nr": 192,
+  "de": "der Ehemann, -(e)s, ...männer",
+  "pl": "mąż, małżonek"
+ },
+ {
+  "nr": 193,
+  "de": "eher",
+  "pl": "raczej; wcześniej; szybciej/prędzej"
+ },
+ {
+  "nr": 194,
+  "de": "das Ei, -s, -er",
+  "pl": "jaj(k)o"
+ },
+ {
+  "nr": 195,
+  "de": "die Eiche, -, n",
+  "pl": "dąb"
+ },
+ {
+  "nr": 196,
+  "de": "eigen",
+  "pl": "własny (np. eigenes Auto = własny samochód)"
+ },
+ {
+  "nr": 197,
+  "de": "eigentlich",
+  "pl": "właściwie"
+ },
+ {
+  "nr": 198,
+  "de": "ein (eins, zwei, drei ...)",
+  "pl": "jeden (raz, dwa, trzy ...); także jako rodzajnik nieokreślony „ein/eine/ein//-)"
+ },
+ {
+  "nr": 199,
+  "de": "ein anderer, eine andere, ein anderes",
+  "pl": "inny, inna, inne"
+ },
+ {
+  "nr": 200,
+  "de": "einfach (einfacher, am einfachsten)",
+  "pl": "prosty; łatwy"
+ },
+ {
+  "nr": 201,
+  "de": "der Eingang, -(e)s, ...gänge",
+  "pl": "wejście"
+ },
+ {
+  "nr": 202,
+  "de": "einige",
+  "pl": "kilka, parę"
+ },
+ {
+  "nr": 203,
+  "de": "einladen (lädt ein, lud ein, hat eingeladen)",
+  "pl": "zaprosić (zum Geburtstag = na urodziny)"
+ },
+ {
+  "nr": 204,
+  "de": "einmal",
+  "pl": "jeden raz; pewnego razu/kiedyś (np. w bajkach)"
+ },
+ {
+  "nr": 205,
+  "de": "eintreten (tritt ein, trat ein, ist eingetreten)",
+  "pl": "wchodzić, wejść; wkraczać"
+ },
+ {
+  "nr": 206,
+  "de": "das Eis, -es, ohne Plural",
+  "pl": "lód; lody (produkt spożywczy)"
+ },
+ {
+  "nr": 207,
+  "de": "das Eisen, -s, ohne Plural",
+  "pl": "żelazo"
+ },
+ {
+  "nr": 208,
+  "de": "die Eiscreme, -, -s",
+  "pl": "lody (produkt spożywczy)"
+ },
+ {
+  "nr": 209,
+  "de": "der Elefant, -en, -en",
+  "pl": "słoń"
+ },
+ {
+  "nr": 210,
+  "de": "elf",
+  "pl": "jedenaście (ale: der Elf, -en, -en = elf --> istota bajkowa, która istnieje naprawdę; wiem, bo mam przynajmniej jednego w ogrodzie)"
+ },
+ {
+  "nr": 211,
+  "de": "der Ellbogen, -s, -",
+  "pl": "łokieć (= część ciała)"
+ },
+ {
+  "nr": 212,
+  "de": "das Ende, -s, -n",
+  "pl": "koniec (etwas ist zu Ende = coś kończy się)"
+ },
+ {
+  "nr": 213,
+  "de": "endlich",
+  "pl": "nareszcie, wreszcie"
+ },
+ {
+  "nr": 214,
+  "de": "eng (enger, am engsten)",
+  "pl": "wąski; ciasny"
+ },
+ {
+  "nr": 215,
+  "de": "entdecken (entdeckt, entdeckte, hat entdeckt)",
+  "pl": "odkryć"
+ },
+ {
+  "nr": 216,
+  "de": "die Ente, -, -n",
+  "pl": "kaczka (die Zeitungsente, -, -n = kaczka dziennikarska)"
+ },
+ {
+  "nr": 217,
+  "de": "entlang",
+  "pl": "wzdłuż (np. den Fluss entlang = wzdłuż rzeki)"
+ },
+ {
+  "nr": 218,
+  "de": "entscheiden (entscheidet, entschied, hat entschieden)",
+  "pl": "decydować, zdecydować; sich entscheiden für ... = zdecydować się na ...)"
+ },
+ {
+  "nr": 219,
+  "de": "enttäuscht",
+  "pl": "rozczarowany"
+ },
+ {
+  "nr": 220,
+  "de": "er",
+  "pl": "on"
+ },
+ {
+  "nr": 221,
+  "de": "die Erbse, -. -n",
+  "pl": "groch (die Erbsensuppe, -, -n = grochówka)"
+ },
+ {
+  "nr": 222,
+  "de": "die Erdbeere, -, -n",
+  "pl": "truskawka"
+ },
+ {
+  "nr": 223,
+  "de": "die Erde, -, -n",
+  "pl": "ziemia"
+ },
+ {
+  "nr": 224,
+  "de": "erklären (erklärt, erklärte, hat erklärt)",
+  "pl": "wyjaśniać, wyjaśnić"
+ },
+ {
+  "nr": 225,
+  "de": "erlauben (erlaubt, erlaubte, hat erlaubt)",
+  "pl": "pozwalać, zezwalać"
+ },
+ {
+  "nr": 226,
+  "de": "erreichen (erreicht, erreichte, hat erreicht)",
+  "pl": "osiągnąć"
+ },
+ {
+  "nr": 227,
+  "de": "erwachen (erwacht, erwachte, ist erwacht)",
+  "pl": "obudzić się"
+ },
+ {
+  "nr": 228,
+  "de": "erwachsen",
+  "pl": "dorosły"
+ },
+ {
+  "nr": 229,
+  "de": "erwägen (erwägt, erwog, hat erwogen)",
+  "pl": "rozważać, rozważyć"
+ },
+ {
+  "nr": 230,
+  "de": "erzählen (erzählt, erzählte, hat erzählt)",
+  "pl": "opowiadać (über/von = o)"
+ },
+ {
+  "nr": 231,
+  "de": "es",
+  "pl": "ono; to"
+ },
+ {
+  "nr": 232,
+  "de": "es gibt",
+  "pl": "jest, istnieje; są (np. Hier gibt es einen Tisch. = Tu jest stół. / Dort gibt es viele Kinder. = Tam jest wiele dzieci.)"
+ },
+ {
+  "nr": 233,
+  "de": "der Esel, -s, -",
+  "pl": "osioł"
+ },
+ {
+  "nr": 234,
+  "de": "essen (isst, aß, hat gegessen)",
+  "pl": "jeść"
+ },
+ {
+  "nr": 235,
+  "de": "das Esszimmer, -s, -",
+  "pl": "jadalnia"
+ },
+ {
+  "nr": 236,
+  "de": "etwa",
+  "pl": "około"
+ },
+ {
+  "nr": 237,
+  "de": "etwas",
+  "pl": "coś; trochę (= ein wenig, ein bisschen)"
+ },
+ {
+  "nr": 238,
+  "de": "euer, eure, eures",
+  "pl": "wasz, wasza, wasze"
+ },
+ {
+  "nr": 239,
+  "de": "die Fabrik, -, -en",
+  "pl": "fabryka"
+ },
+ {
+  "nr": 240,
+  "de": "der Faden, -s, Fäden",
+  "pl": "nić"
+ },
+ {
+  "nr": 241,
+  "de": "fähig (fähiger, am fähigsten)",
+  "pl": "zdolny"
+ },
+ {
+  "nr": 242,
+  "de": "die Fahrkarte, -, -n",
+  "pl": "bilet (die Fahrkarte entwerten = skasować)"
+ },
+ {
+  "nr": 243,
+  "de": "das Fahrrad, -(e)s, ...räder",
+  "pl": "rower (w Szwajcarii też jako „das Velo, -s, -s”)"
+ },
+ {
+  "nr": 244,
+  "de": "der Fahrstuhl, -(e)s, ...stühle",
+  "pl": "winda (też: der Lift, -s, -e, der Aufzug, -s, Aufzüge)"
+ },
+ {
+  "nr": 245,
+  "de": "der Fahrzeugschein, -(e)s, -e",
+  "pl": "dowód rejestracyjny (samochodu)"
+ },
+ {
+  "nr": 246,
+  "de": "der Fall, -(e)s, Fälle",
+  "pl": "przypadek"
+ },
+ {
+  "nr": 247,
+  "de": "fallen (fällt, fiel, ist gefallen)",
+  "pl": "spadać"
+ },
+ {
+  "nr": 248,
+  "de": "falsch",
+  "pl": "błędny, niepoprawny, fałszywy"
+ },
+ {
+  "nr": 249,
+  "de": "die Familie, -, -n",
+  "pl": "rodzina"
+ },
+ {
+  "nr": 250,
+  "de": "fangen (fängt, fing, hat gefangen)",
+  "pl": "złapać, łapać"
+ },
+ {
+  "nr": 251,
+  "de": "die Farbe, -, -n",
+  "pl": "kolor; farba"
+ },
+ {
+  "nr": 252,
+  "de": "fast",
+  "pl": "prawie"
+ },
+ {
+  "nr": 253,
+  "de": "der Februar, -s, -e",
+  "pl": "luty (w Austrii też jako „der Feber”)"
+ },
+ {
+  "nr": 254,
+  "de": "der Fehler, -s, -",
+  "pl": "błąd"
+ },
+ {
+  "nr": 255,
+  "de": "fein (feiner, am feinsten)",
+  "pl": "drobny; fajny; wytworny"
+ },
+ {
+  "nr": 256,
+  "de": "der Feind, -(e)s, -e",
+  "pl": "wróg"
+ },
+ {
+  "nr": 257,
+  "de": "das Fenster, -s, -",
+  "pl": "okno"
+ },
+ {
+  "nr": 258,
+  "de": "die Ferien (nur Plural)",
+  "pl": "ferie (np. die Sommerferien = wakacje)"
+ },
+ {
+  "nr": 259,
+  "de": "fest (fester, am festesten)",
+  "pl": "stały; mocny"
+ },
+ {
+  "nr": 260,
+  "de": "fett (fetter, am fettesten)",
+  "pl": "tłusty"
+ },
+ {
+  "nr": 261,
+  "de": "das Feuer, -s, ohne Plural",
+  "pl": "ogień"
+ },
+ {
+  "nr": 262,
+  "de": "der Feuerlöscher, -s, -",
+  "pl": "gaśnica"
+ },
+ {
+  "nr": 263,
+  "de": "die Feuerwehr, -, -en",
+  "pl": "straż pożarna"
+ },
+ {
+  "nr": 264,
+  "de": "das Feuerzeug, -(e)s, -e",
+  "pl": "zapalniczka (np. gazowa)"
+ },
+ {
+  "nr": 265,
+  "de": "finden (findet, fand, hat gefunden)",
+  "pl": "znaleźć"
+ },
+ {
+  "nr": 266,
+  "de": "der Finger, -s, -",
+  "pl": "palec (u ręki)"
+ },
+ {
+  "nr": 267,
+  "de": "flach (flacher, am flachsten)",
+  "pl": "płaski"
+ },
+ {
+  "nr": 268,
+  "de": "die Flasche, -, -n",
+  "pl": "butelka"
+ },
+ {
+  "nr": 269,
+  "de": "das Fleisch, -es, ohne Plural/...sorten",
+  "pl": "mięso"
+ },
+ {
+  "nr": 270,
+  "de": "die Fliege, -, -n",
+  "pl": "mucha (owad lub część ubrania)"
+ },
+ {
+  "nr": 271,
+  "de": "fliegen (fliegt, flog, ist geflogen)",
+  "pl": "lecieć, latać (jako pasażer)"
+ },
+ {
+  "nr": 272,
+  "de": "der Flughafen, -s, ...häfen",
+  "pl": "port lotniczy, lotnisko"
+ },
+ {
+  "nr": 273,
+  "de": "das Flugzeug, -s, -e",
+  "pl": "samolot"
+ },
+ {
+  "nr": 274,
+  "de": "der Fluss, -es, Flüsse",
+  "pl": "rzeka"
+ },
+ {
+  "nr": 275,
+  "de": "folgen (folgt, folgte, ist gefolgt)",
+  "pl": "nastąpić, pójść/jechać za kimś (Bitte folgen! = Proszę jechać za nami! = napis wyświetlany na tylnej szybie radiowozu drogówki)"
+ },
+ {
+  "nr": 276,
+  "de": "die Form, -, -en",
+  "pl": "kształt; forma"
+ },
+ {
+  "nr": 277,
+  "de": "fortsetzen (setzt fort, setzte fort, hat fortgesetzt)",
+  "pl": "kontynuować (Fortsetzung folgt = ciąg dalszy nastąpi)"
+ },
+ {
+  "nr": 278,
+  "de": "fragen (fragt, fragte, hat gefragt)",
+  "pl": "pytać (nach = o)"
+ },
+ {
+  "nr": 279,
+  "de": "die Frau, -, -en",
+  "pl": "pani, kobieta; żona"
+ },
+ {
+  "nr": 280,
+  "de": "das Fräulein, -s, -",
+  "pl": "panna"
+ },
+ {
+  "nr": 281,
+  "de": "frei (freier, am freisten)",
+  "pl": "wolny"
+ },
+ {
+  "nr": 282,
+  "de": "der Freitag, -s, -e",
+  "pl": "piątek"
+ },
+ {
+  "nr": 283,
+  "de": "fremd (fremder, am fremdesten)",
+  "pl": "obcy (die Fremdsprache, -, -n = język obcy)"
+ },
+ {
+  "nr": 284,
+  "de": "der Freund, -(e)s, -e",
+  "pl": "przyjaciel; chłopak (z którym chodzi dziewucha)"
+ },
+ {
+  "nr": 285,
+  "de": "die Freundin, -, -nen",
+  "pl": "przyjaciółka; dziewczyna (z którą chodzi chłopak)"
+ },
+ {
+  "nr": 286,
+  "de": "die Freude, -, -n",
+  "pl": "radość"
+ },
+ {
+  "nr": 287,
+  "de": "frisch (frischer, am frischesten)",
+  "pl": "świeży"
+ },
+ {
+  "nr": 288,
+  "de": "fröhlich (fröhlicher, am fröhlichsten)",
+  "pl": "wesoło; wesoły, wesoła, wesołe"
+ },
+ {
+  "nr": 289,
+  "de": "früh (früher, am frühesten)",
+  "pl": "wcześnie; rano"
+ },
+ {
+  "nr": 290,
+  "de": "der Frühling, -s, -e",
+  "pl": "wiosna (im Frühling = na wiosnę)"
+ },
+ {
+  "nr": 291,
+  "de": "das Frühstück, -s, -e",
+  "pl": "śniadanie (zum Frühstück = na śniadanie; frühstücken = jeść śniadanie)"
+ },
+ {
+  "nr": 292,
+  "de": "der Fuchs, -es, Füchse",
+  "pl": "lis"
+ },
+ {
+  "nr": 293,
+  "de": "der Führerschein, -(e)s, -e",
+  "pl": "prawo jazdy"
+ },
+ {
+  "nr": 294,
+  "de": "füllen (füllt, füllte, hat gefüllt)",
+  "pl": "napełnić"
+ },
+ {
+  "nr": 295,
+  "de": "fünf",
+  "pl": "pięć"
+ },
+ {
+  "nr": 296,
+  "de": "fünfzehn",
+  "pl": "piętnaście"
+ },
+ {
+  "nr": 297,
+  "de": "fünfzig",
+  "pl": "pięćdziesiąt"
+ },
+ {
+  "nr": 298,
+  "de": "für",
+  "pl": "dla"
+ },
+ {
+  "nr": 299,
+  "de": "die Gabel, -, -n",
+  "pl": "widelec"
+ },
+ {
+  "nr": 300,
+  "de": "die Gans, -, Gänse",
+  "pl": "gęś"
+ },
+ {
+  "nr": 301,
+  "de": "ganz",
+  "pl": "cały"
+ },
+ {
+  "nr": 302,
+  "de": "der Garten, -s, Gärten",
+  "pl": "ogród"
+ },
+ {
+  "nr": 303,
+  "de": "das Gebäude, -s, -",
+  "pl": "budynek"
+ },
+ {
+  "nr": 304,
+  "de": "geben (gibt, gab, hat gegeben)",
+  "pl": "dawać, dać"
+ },
+ {
+  "nr": 305,
+  "de": "das Gebirge, -(e)s, -e",
+  "pl": "góry (im Bebirge/in den Bergen = w górach)"
+ },
+ {
+  "nr": 306,
+  "de": "gebrauchen (gebraucht, gebrauchte, hat gebraucht)",
+  "pl": "używać (die Gebrauchsanweisung, -, -en = instrukcja obsługi)"
+ },
+ {
+  "nr": 307,
+  "de": "der Geburtstag, -(e)s, -e",
+  "pl": "urodziny (zum Geburtstag = na urodziny)"
+ },
+ {
+  "nr": 308,
+  "de": "das Gedächtnis, -ses, -se",
+  "pl": "pamięć (ludzka); pamięć maszynowa/komputerowa = der Speicher"
+ },
+ {
+  "nr": 309,
+  "de": "der Gedanke, -ns, -",
+  "pl": "myśl"
+ },
+ {
+  "nr": 310,
+  "de": "die Gefahr, -, -en",
+  "pl": "niebezpieczeństwo (Betreten auf eigene Gefahr! = Wstęp na własne ryzyko/na własną odpowiedzialność!)"
+ },
+ {
+  "nr": 311,
+  "de": "gefährlich (gefährlicher, am gefährlichsten)",
+  "pl": "niebezpieczny; groźny"
+ },
+ {
+  "nr": 312,
+  "de": "gegen",
+  "pl": "przeciw(ko); (o)koło (np. gegen Abend = około wieczoru)"
+ },
+ {
+  "nr": 313,
+  "de": "gehen (geht, ging, ist gegangen)",
+  "pl": "iść; chodzić (Willst du mit mir gehen? = Chcesz ze mną chodzić?)"
+ },
+ {
+  "nr": 314,
+  "de": "das Gehirn, -es, -e",
+  "pl": "mózg"
+ },
+ {
+  "nr": 315,
+  "de": "gelb (gelber, am gelbsten)",
+  "pl": "żółty"
+ },
+ {
+  "nr": 316,
+  "de": "das Geld, -(e)s, -er",
+  "pl": "pieniądze"
+ },
+ {
+  "nr": 317,
+  "de": "das Gemüse, -s, -/...sorten",
+  "pl": "warzywa"
+ },
+ {
+  "nr": 318,
+  "de": "genug",
+  "pl": "wystarczająco (też: genügend)"
+ },
+ {
+  "nr": 319,
+  "de": "das Gepäck, -s, ...stücke",
+  "pl": "bagaż"
+ },
+ {
+  "nr": 320,
+  "de": "geradeaus",
+  "pl": "prosto"
+ },
+ {
+  "nr": 321,
+  "de": "gern(e) (lieber, am liebsten)",
+  "pl": "chętnie"
+ },
+ {
+  "nr": 322,
+  "de": "die Gerste, -, -n/...sorten",
+  "pl": "jęczmień"
+ },
+ {
+  "nr": 323,
+  "de": "das Geschäft, -(e)s, -e",
+  "pl": "interes; sklep"
+ },
+ {
+  "nr": 324,
+  "de": "das Geschenk, -(e)s, -e",
+  "pl": "prezent (als Geschenk = jako prezent, w prezencie); też: etwas geschenkt bekommen = dostać coś w prezencie"
+ },
+ {
+  "nr": 325,
+  "de": "der Geschmack, -(e)s, Geschmäcker/ Geschmäcke",
+  "pl": "smak"
+ },
+ {
+  "nr": 326,
+  "de": "die Gesellschaft, -, -en",
+  "pl": "społeczeństwo; towarzystwo; spółka"
+ },
+ {
+  "nr": 327,
+  "de": "das Gesicht, -(e)s, -er",
+  "pl": "twarz"
+ },
+ {
+  "nr": 328,
+  "de": "gestern",
+  "pl": "wczoraj (vorgestern = przedwczoraj)"
+ },
+ {
+  "nr": 329,
+  "de": "gesund (gesünder/gesunder, am gesündesten/gesundesten)",
+  "pl": "zdrowy"
+ },
+ {
+  "nr": 330,
+  "de": "die Gesundheit, -, ohne Plural",
+  "pl": "zdrowie (Gesundheit! = Na zdrowie! --> przy kichnięciu)"
+ },
+ {
+  "nr": 331,
+  "de": "das Getränk, -(e)s, -e",
+  "pl": "napój (np. alkoholisches/alkoholfreies Geschenk = napój alkoholowy/bezalkoholowy)"
+ },
+ {
+  "nr": 332,
+  "de": "das Gewehr, -s, -e",
+  "pl": "karabin (das Maschinengewehr = karabin maszynowy)"
+ },
+ {
+  "nr": 333,
+  "de": "gewiss",
+  "pl": "z pewnością; pewno/"
+ },
+ {
+  "nr": 334,
+  "de": "das Gewitter, -s, -",
+  "pl": "burza (z piorunami)"
+ },
+ {
+  "nr": 335,
+  "de": "gewöhnlich (gewöhnlicher, am gewöhnlichsten)",
+  "pl": "zwykle, zwykły, zwykła; pospolity, pospolicie; zazwyczaj"
+ },
+ {
+  "nr": 336,
+  "de": "das Glas, -es, Gläser",
+  "pl": "szklanka, szkło, słoik"
+ },
+ {
+  "nr": 337,
+  "de": "glauben (glaubt, glaubte, hat geglaubt)",
+  "pl": "wierzyć (an Gott glauben = wierzyć w Boga)"
+ },
+ {
+  "nr": 338,
+  "de": "gleich (gleicher, am gleichsten)",
+  "pl": "równy"
+ },
+ {
+  "nr": 339,
+  "de": "die Glocke, -, -n",
+  "pl": "dzwon"
+ },
+ {
+  "nr": 340,
+  "de": "das Glück, -(e)s, kein Plural",
+  "pl": "szczęście (zum Glück = na szczęście)"
+ },
+ {
+  "nr": 341,
+  "de": "glücklich (glücklicher, am glücklichsten)",
+  "pl": "szczęśliwy"
+ },
+ {
+  "nr": 342,
+  "de": "das Gold, -(e)s, kein Plural",
+  "pl": "złoto (golden = złoty)"
+ },
+ {
+  "nr": 343,
+  "de": "der Gott, -(e)s, Götter",
+  "pl": "Bóg/bóg"
+ },
+ {
+  "nr": 344,
+  "de": "der Grad, -(e)s, -e",
+  "pl": "stopień (np. Celsiusza)"
+ },
+ {
+  "nr": 345,
+  "de": "das Gras, -(e)s, Gräser",
+  "pl": "trawa; także trawka do jarania dla przygłupów"
+ },
+ {
+  "nr": 346,
+  "de": "gratis",
+  "pl": "za darmo"
+ },
+ {
+  "nr": 347,
+  "de": "grau (grauer, am grausten)",
+  "pl": "szary"
+ },
+ {
+  "nr": 348,
+  "de": "groß (größer, am größten)",
+  "pl": "duży, wielki, wysoki (o człowieku)"
+ },
+ {
+  "nr": 349,
+  "de": "die Großmutter, -, ...mütter",
+  "pl": "babka, babcia"
+ },
+ {
+  "nr": 350,
+  "de": "der Großvater, -s, ...väter",
+  "pl": "dziadek"
+ },
+ {
+  "nr": 351,
+  "de": "grün (grüner, am grünsten)",
+  "pl": "zielony"
+ },
+ {
+  "nr": 352,
+  "de": "der Grund, -(e)s, Gründe",
+  "pl": "powód (aus welchem Grund = z jakiego powodu); też: dno (np. morza, rzeki itp.)"
+ },
+ {
+  "nr": 353,
+  "de": "gültig (gültiger, am gültigsten)",
+  "pl": "ważny (np. bilet, wiza)"
+ },
+ {
+  "nr": 354,
+  "de": "die Gurke, -, -n",
+  "pl": "ogórek (die Sauergurke, -, -n = ogórek kiszony; die Essiggurke, -, -n = korniszon)"
+ },
+ {
+  "nr": 355,
+  "de": "der Gurt, -es, -e",
+  "pl": "pas (sich anschnallen = przypiąć się pasami)"
+ },
+ {
+  "nr": 356,
+  "de": "gut (besser, am besten)",
+  "pl": "dobry, dobrze (lepiej, najlepiej)"
+ },
+ {
+  "nr": 357,
+  "de": "das Haar, -(e)s, -e",
+  "pl": "włos"
+ },
+ {
+  "nr": 358,
+  "de": "haben (hat, hatte, gehabt)",
+  "pl": "mieć"
+ },
+ {
+  "nr": 359,
+  "de": "der Hagel, -s, ohne Plural",
+  "pl": "grad (= opad atmosferyczny)"
+ },
+ {
+  "nr": 360,
+  "de": "halb",
+  "pl": "pół (ein halbes Jahr = pół roku)"
+ },
+ {
+  "nr": 361,
+  "de": "der Hals, -(e)s, Hälse",
+  "pl": "szyja; gardło (Der Hals tut mir weh. = Boli mnie gardło.)"
+ },
+ {
+  "nr": 362,
+  "de": "halten (hält, hielt, gehalten)",
+  "pl": "trzymać, zatrzymać (się); mieć o czymś zdanie (von)"
+ },
+ {
+  "nr": 363,
+  "de": "die Haltestelle, -, -n",
+  "pl": "przystanek (an der Haltestelle = na przystanku)"
+ },
+ {
+  "nr": 364,
+  "de": "der Hammer, -s, Hämmer",
+  "pl": "młotek"
+ },
+ {
+  "nr": 365,
+  "de": "die Hand, -, Hände",
+  "pl": "dłoń; ręka"
+ },
+ {
+  "nr": 366,
+  "de": "das Handy, -s, -s",
+  "pl": "telefon komórkowy"
+ },
+ {
+  "nr": 367,
+  "de": "die Handtasche, -, -n",
+  "pl": "torebka"
+ },
+ {
+  "nr": 368,
+  "de": "hängen (hängt, hing, hat gehangen)",
+  "pl": "wisieć (an der Wand = na ścianie; spoczynek)"
+ },
+ {
+  "nr": 369,
+  "de": "hängen (hängt, hängte, hat gehängt)",
+  "pl": "wieszać (an die Wand = na ścianie; ruch)"
+ },
+ {
+  "nr": 370,
+  "de": "hart (härter - am härtesten)",
+  "pl": "twardy"
+ },
+ {
+  "nr": 371,
+  "de": "hassen (hasst, hasste, hat gehasst)",
+  "pl": "nienawidzić"
+ },
+ {
+  "nr": 372,
+  "de": "hässlich (hässlicher, am hässlichsten)",
+  "pl": "szpetny, brzydki"
+ },
+ {
+  "nr": 373,
+  "de": "das Haus, -es, Häuser",
+  "pl": "dom (zu Hause = w domu)"
+ },
+ {
+  "nr": 374,
+  "de": "die Haut, -, Häute",
+  "pl": "skóra (żywa; np. na ręce)"
+ },
+ {
+  "nr": 375,
+  "de": "heben (hebt, hob, hat gehoben)",
+  "pl": "podnosić"
+ },
+ {
+  "nr": 376,
+  "de": "heiraten (heiratet, heiratete, hat geheiratet)",
+  "pl": "poślubić; ożenić się; wyjść za mąż; „ohajtać się” (jemanden heiraten; łączy się z biernikiem)"
+ },
+ {
+  "nr": 377,
+  "de": "heiß (heißer, am heißesten)",
+  "pl": "gorący"
+ },
+ {
+  "nr": 378,
+  "de": "heißen (heißt, hieß, hat geheißen)",
+  "pl": "nazywać się"
+ },
+ {
+  "nr": 379,
+  "de": "helfen (hilft, half, hat geholfen)",
+  "pl": "pomagać, pomóc"
+ },
+ {
+  "nr": 380,
+  "de": "das Hemd, -(e)s, -en",
+  "pl": "koszula"
+ },
+ {
+  "nr": 381,
+  "de": "der Herbst, -es, -e",
+  "pl": "jesień (im Herbst = jesienią)"
+ },
+ {
+  "nr": 382,
+  "de": "der Herr, -n, -en",
+  "pl": "pan"
+ },
+ {
+  "nr": 383,
+  "de": "herum",
+  "pl": "wokół, dookoła (um das Haus herum = wokół domu)"
+ },
+ {
+  "nr": 384,
+  "de": "das Herz, -ens, -en",
+  "pl": "serce"
+ },
+ {
+  "nr": 385,
+  "de": "heute",
+  "pl": "dziś, dzisiaj"
+ },
+ {
+  "nr": 386,
+  "de": "hier",
+  "pl": "tu, tutaj (Hier!/Ich bin hier! = Obecny!/Tutaj!)"
+ },
+ {
+  "nr": 387,
+  "de": "die Hilfe, -, -n",
+  "pl": "pomoc (erste Hilfe = pierwsza pomoc)"
+ },
+ {
+  "nr": 388,
+  "de": "der Himmel, -s, -",
+  "pl": "niebo"
+ },
+ {
+  "nr": 389,
+  "de": "hinter",
+  "pl": "za (hinter dem Haus = za domem)"
+ },
+ {
+  "nr": 390,
+  "de": "hinunter",
+  "pl": "w dół"
+ },
+ {
+  "nr": 391,
+  "de": "hoch (höher, am höchsten)",
+  "pl": "wysoki (nie dotyczy wzrostu ludzi)"
+ },
+ {
+  "nr": 392,
+  "de": "höchstens",
+  "pl": "(co) najwyżej, maksymalnie"
+ },
+ {
+  "nr": 393,
+  "de": "die Hochzeit, -, -en",
+  "pl": "wesele"
+ },
+ {
+  "nr": 394,
+  "de": "holen (holt, holte, hat geholt)",
+  "pl": "pójść po coś; przynieść"
+ },
+ {
+  "nr": 395,
+  "de": "das Holz, -es, Hölzer",
+  "pl": "drewno"
+ },
+ {
+  "nr": 396,
+  "de": "hören (hört, hörte, hat gehört)",
+  "pl": "słuchać, słyszeć"
+ },
+ {
+  "nr": 397,
+  "de": "die Hose, -, -n",
+  "pl": "spodnie"
+ },
+ {
+  "nr": 398,
+  "de": "das Hotel, -s, -s",
+  "pl": "hotel"
+ },
+ {
+  "nr": 399,
+  "de": "hübsch (hübscher, am hübschesten)",
+  "pl": "ładny"
+ },
+ {
+  "nr": 400,
+  "de": "das Huhn, -(e)s, Hühner",
+  "pl": "kurczak"
+ },
+ {
+  "nr": 401,
+  "de": "der Hund, -(e)s, -e",
+  "pl": "pies"
+ },
+ {
+  "nr": 402,
+  "de": "hundert",
+  "pl": "sto (ale: Hoch soll er/sie leben! = Sto lat niech żyje nam!)"
+ },
+ {
+  "nr": 403,
+  "de": "hungrig (hungriger, am hungrigsten)",
+  "pl": "głodny (też: Ich habe Hunger. = Jestem głodny.)"
+ },
+ {
+  "nr": 404,
+  "de": "der Hut, -(e)s, Hüte",
+  "pl": "kapelusz"
+ },
+ {
+  "nr": 405,
+  "de": "ich",
+  "pl": "ja"
+ },
+ {
+  "nr": 406,
+  "de": "ihm",
+  "pl": "jemu, mu"
+ },
+ {
+  "nr": 407,
+  "de": "ihn",
+  "pl": "jego, go"
+ },
+ {
+  "nr": 408,
+  "de": "ihr",
+  "pl": "wy; jej; ich"
+ },
+ {
+  "nr": 409,
+  "de": "im Ausland",
+  "pl": "za granicą"
+ },
+ {
+  "nr": 410,
+  "de": "immer",
+  "pl": "zawsze (immer wieder = raz po raz; wciąż na nowo)"
+ },
+ {
+  "nr": 411,
+  "de": "immer noch",
+  "pl": "nadal, ciągle"
+ },
+ {
+  "nr": 412,
+  "de": "in",
+  "pl": "w; do"
+ },
+ {
+  "nr": 413,
+  "de": "in ... hinein",
+  "pl": "do środka"
+ },
+ {
+  "nr": 414,
+  "de": "die Insel, -, -n",
+  "pl": "wyspa"
+ },
+ {
+  "nr": 415,
+  "de": "interessant (interessanter, am interessantesten)",
+  "pl": "interesujący (sich interessieren für = interesować się czymś; interessiert an + Dativ = zainteresowany czymś)"
+ },
+ {
+  "nr": 416,
+  "de": "das Interesse, -s, -n",
+  "pl": "zainteresowanie"
+ },
+ {
+  "nr": 417,
+  "de": "irgendwo",
+  "pl": "gdzieś"
+ },
+ {
+  "nr": 418,
+  "de": "ja",
+  "pl": "tak; przecież (np. Ich bin ja nicht blind. = Przecież nie jestem ślepy.)"
+ },
+ {
+  "nr": 419,
+  "de": "die Jacke",
+  "pl": "kurtka; marynarka; żakiet"
+ },
+ {
+  "nr": 420,
+  "de": "das Jahr, -es, -e",
+  "pl": "rok (in diesem Jahr = w tym roku --> w Austrii też jako “heuer”)"
+ },
+ {
+  "nr": 421,
+  "de": "das Jahrhundert, -s, -e",
+  "pl": "wiek, stulecie (im zwanzigsten Jahrhundert = w dwudziestym wieku)"
+ },
+ {
+  "nr": 422,
+  "de": "der Januar, -s, -e",
+  "pl": "styczeń (w Austrii też jako „der Jänner”)"
+ },
+ {
+  "nr": 423,
+  "de": "jeder (jede, jedes)",
+  "pl": "każdy (każda, każde)"
+ },
+ {
+  "nr": 424,
+  "de": "jemand",
+  "pl": "ktoś"
+ },
+ {
+  "nr": 425,
+  "de": "jener (jene, jenes)",
+  "pl": "tamten (tamta, tamto)"
+ },
+ {
+  "nr": 426,
+  "de": "jetzt",
+  "pl": "teraz"
+ },
+ {
+  "nr": 427,
+  "de": "der Juli, -s, -s",
+  "pl": "lipiec"
+ },
+ {
+  "nr": 428,
+  "de": "jung (jünger, am jüngsten)",
+  "pl": "młody"
+ },
+ {
+  "nr": 429,
+  "de": "der Junge, -n, -n",
+  "pl": "chłopiec"
+ },
+ {
+  "nr": 430,
+  "de": "der Juni, -s, -s",
+  "pl": "czerwiec"
+ },
+ {
+  "nr": 431,
+  "de": "der Kaffee, -s, -s",
+  "pl": "kawa"
+ },
+ {
+  "nr": 432,
+  "de": "das Kalb, -(e)s, Kälber",
+  "pl": "cielak, cielę"
+ },
+ {
+  "nr": 433,
+  "de": "das Kalbfleisch, -es, ohne Plural/...sorten",
+  "pl": "cielęcina"
+ },
+ {
+  "nr": 434,
+  "de": "kalt (kälter, am kältesten)",
+  "pl": "zimny"
+ },
+ {
+  "nr": 435,
+  "de": "der Kamerad, -en, -en",
+  "pl": "kolega (der Mitschüler, -s, - kolega szkolny )"
+ },
+ {
+  "nr": 436,
+  "de": "der Kamm, -(e)s, Kämme",
+  "pl": "grzebień (sich kämmen = czesać się)"
+ },
+ {
+  "nr": 437,
+  "de": "die Karte, -, -n",
+  "pl": "karta"
+ },
+ {
+  "nr": 438,
+  "de": "die Kartoffel, -, -n",
+  "pl": "ziemniak, kartofel (rzadziej: der Erdapfel)"
+ },
+ {
+  "nr": 439,
+  "de": "der Käse, -s, -/...sorten",
+  "pl": "ser (żółty)"
+ },
+ {
+  "nr": 440,
+  "de": "der Kassierer, -s, -",
+  "pl": "kasjer"
+ },
+ {
+  "nr": 441,
+  "de": "die Kassiererin, -, -nen",
+  "pl": "kasjerka"
+ },
+ {
+  "nr": 442,
+  "de": "die Kathedrale, -, -n",
+  "pl": "katedra (też: der Dom, -s, -e/das Münster, -s, -)"
+ },
+ {
+  "nr": 443,
+  "de": "die Katze, -, -n",
+  "pl": "kot (ale: der Kater = kac alkoholowy; kocur)"
+ },
+ {
+  "nr": 444,
+  "de": "kaufen (kauft, kaufte, hat gekauft)",
+  "pl": "kupować, kupić"
+ },
+ {
+  "nr": 445,
+  "de": "kaum",
+  "pl": "ledwie, prawie (Sie hat kaum geschlafen. = Prawie nic nie spała.)"
+ },
+ {
+  "nr": 446,
+  "de": "der Keller, -s, -",
+  "pl": "piwnica"
+ },
+ {
+  "nr": 447,
+  "de": "der Kellner, -s, -",
+  "pl": "kelner"
+ },
+ {
+  "nr": 448,
+  "de": "die Kellnerin, -, -nen",
+  "pl": "kelnerka"
+ },
+ {
+  "nr": 449,
+  "de": "kennen (kennt, kannte, hat gekannt)",
+  "pl": "znać"
+ },
+ {
+  "nr": 450,
+  "de": "die Kerze, -, -n",
+  "pl": "świeca"
+ },
+ {
+  "nr": 451,
+  "de": "das Kind, -es, -er",
+  "pl": "dziecko"
+ },
+ {
+  "nr": 452,
+  "de": "das Kinn, -(e)s, -e",
+  "pl": "podbródek, broda (samo \"mieso\"; nie włosy na brodzie)"
+ },
+ {
+  "nr": 453,
+  "de": "die Kirche, -, -n",
+  "pl": "kościół"
+ },
+ {
+  "nr": 454,
+  "de": "die Kirsche, -, -n",
+  "pl": "wiśnia (Sauerkirsche); czereśnia (Süßkirsche)"
+ },
+ {
+  "nr": 455,
+  "de": "klar (klarer, am klarsten)",
+  "pl": "przejrzysty, jasny, klarowny"
+ },
+ {
+  "nr": 456,
+  "de": "das Kleid, -(e)s, -er",
+  "pl": "sukienka, suknia"
+ },
+ {
+  "nr": 457,
+  "de": "die Kleidung, -, Kleidungsstücke",
+  "pl": "ubrania, odzież"
+ },
+ {
+  "nr": 458,
+  "de": "klein (kleiner, am kleinsten)",
+  "pl": "mały"
+ },
+ {
+  "nr": 459,
+  "de": "die Klingel, -, -n",
+  "pl": "dzwonek (np. przy drzwiach)"
+ },
+ {
+  "nr": 460,
+  "de": "das Knie, -s, -e",
+  "pl": "kolano"
+ },
+ {
+  "nr": 461,
+  "de": "der Knöchel, -s, -",
+  "pl": "kostka (np. u nogi)"
+ },
+ {
+  "nr": 462,
+  "de": "der Knochen, -s, -",
+  "pl": "kość"
+ },
+ {
+  "nr": 463,
+  "de": "der Knopf, -es, Knöpfe",
+  "pl": "guzik; włącznik"
+ },
+ {
+  "nr": 464,
+  "de": "der Koch, -(e)s, Köche",
+  "pl": "kucharz (die Köchin, -, -nen = kucharka)"
+ },
+ {
+  "nr": 465,
+  "de": "kochen (kocht, kochte, hat gekocht)",
+  "pl": "gotować (się)"
+ },
+ {
+  "nr": 466,
+  "de": "der Kohl, -s, -e/...köpfe",
+  "pl": "kapusta (na południu niemieckiego obszaru językowego też jako „das Kraut”)"
+ },
+ {
+  "nr": 467,
+  "de": "kommen (kommt, kam, ist gekommen)",
+  "pl": "przychodzić; przybywać; przyjechać"
+ },
+ {
+  "nr": 468,
+  "de": "der König, -s, -e",
+  "pl": "król"
+ },
+ {
+  "nr": 469,
+  "de": "die Königin, -, -nen",
+  "pl": "królowa"
+ },
+ {
+  "nr": 470,
+  "de": "können (kann, konnte, hat gekonnt)",
+  "pl": "móc; umieć; potrafić (Ich kann nichts dafür. = Nic na to nieporadzę.)"
+ },
+ {
+  "nr": 471,
+  "de": "der Kopf, -es, Köpfe",
+  "pl": "głowa"
+ },
+ {
+  "nr": 472,
+  "de": "der Korb, -(e)s, Körbe",
+  "pl": "kosz(yk)"
+ },
+ {
+  "nr": 473,
+  "de": "der Körper, -s, -",
+  "pl": "ciało"
+ },
+ {
+  "nr": 474,
+  "de": "kosten (kostet, kostete, hat gekostet)",
+  "pl": "kosztować (np. cena)"
+ },
+ {
+  "nr": 475,
+  "de": "der Kragen, -s, -",
+  "pl": "kołnierz"
+ },
+ {
+  "nr": 476,
+  "de": "krank (kränker, am kränksten)",
+  "pl": "chory"
+ },
+ {
+  "nr": 477,
+  "de": "das Krankenhaus, -es, ...häuser",
+  "pl": "szpital"
+ },
+ {
+  "nr": 478,
+  "de": "die Krankenschwester, -, -n",
+  "pl": "pielęgniarka"
+ },
+ {
+  "nr": 479,
+  "de": "die Krankheit, -, -en",
+  "pl": "choroba"
+ },
+ {
+  "nr": 480,
+  "de": "die Krawatte, -, -n",
+  "pl": "krawat (też: der Schlips, -es, -e)"
+ },
+ {
+  "nr": 481,
+  "de": "die Krone, -, -n",
+  "pl": "korona (die Krönung, -, -en = koronacja)"
+ },
+ {
+  "nr": 482,
+  "de": "die Küche, -, -n",
+  "pl": "kuchnia"
+ },
+ {
+  "nr": 483,
+  "de": "der Kuchen, -s, -",
+  "pl": "ciast(k)o, placek"
+ },
+ {
+  "nr": 484,
+  "de": "der Kugelschreiber, -s, -",
+  "pl": "długopis (też: der Kuli, -s, -s)"
+ },
+ {
+  "nr": 485,
+  "de": "die Kuh, -, Kühe",
+  "pl": "krowa"
+ },
+ {
+  "nr": 486,
+  "de": "der Kühlschrank, -(e)s, ...schränke",
+  "pl": "lodówka (die Gefriertruhe, -, -n = zamrażarka skrzyniowa)"
+ },
+ {
+  "nr": 487,
+  "de": "der Kunde, -n, -n",
+  "pl": "klient (ale: die Kunde, -, -n = wieść, wiadomość)"
+ },
+ {
+  "nr": 488,
+  "de": "die Kundin, -, -nen",
+  "pl": "klientka"
+ },
+ {
+  "nr": 489,
+  "de": "die Kunst, -, Künste",
+  "pl": "sztuka (w sensie artystycznym)"
+ },
+ {
+  "nr": 490,
+  "de": "der Künstler, -s, -",
+  "pl": "artysta"
+ },
+ {
+  "nr": 491,
+  "de": "die Künstlerin, -, -nen",
+  "pl": "artystka"
+ },
+ {
+  "nr": 492,
+  "de": "der Kuss, -es, Küsse",
+  "pl": "pocałunek (küssen; küsst, küsste, hat geküsst = całować)"
+ },
+ {
+  "nr": 493,
+  "de": "lächeln (lächelt, lächelte, hat gelächelt)",
+  "pl": "uśmiechać się (= bez wydzielania dźwięków)"
+ },
+ {
+  "nr": 494,
+  "de": "lachen (lacht, lachte, hat gelacht)",
+  "pl": "śmiać się (= na głos)"
+ },
+ {
+  "nr": 495,
+  "de": "das Ladegerät, -(e)s, -e",
+  "pl": "ładowarka (np. do telefonu)"
+ },
+ {
+  "nr": 496,
+  "de": "der Laden, -s, Läden",
+  "pl": "sklep (też: das Geschäft, -s, -e)"
+ },
+ {
+  "nr": 497,
+  "de": "die Lampe, -, -n",
+  "pl": "lampa"
+ },
+ {
+  "nr": 498,
+  "de": "das Land, -es, Länder",
+  "pl": "kraj"
+ },
+ {
+  "nr": 499,
+  "de": "die Landkarte, -, -n",
+  "pl": "mapa"
+ },
+ {
+  "nr": 500,
+  "de": "die Landstraße, -, -n",
+  "pl": "szosa, droga krajowa (poza obszarem zabudowanym)"
+ },
+ {
+  "nr": 501,
+  "de": "lang (länger, am längsten)",
+  "pl": "długi"
+ },
+ {
+  "nr": 502,
+  "de": "lange (länger, am längsten)",
+  "pl": "długo"
+ },
+ {
+  "nr": 503,
+  "de": "langsam (langsamer, am langsamsten)",
+  "pl": "(po)wolny; pomału, wolno"
+ },
+ {
+  "nr": 504,
+  "de": "langweilig (langweiliger, am langweiligsten)",
+  "pl": "nudny"
+ },
+ {
+  "nr": 505,
+  "de": "der/das Laptop, -s, -e",
+  "pl": "laptop, notebook"
+ },
+ {
+  "nr": 506,
+  "de": "der Lärm, -s, ohne Plural",
+  "pl": "hałas"
+ },
+ {
+  "nr": 507,
+  "de": "lassen (lässt, ließ, hat gelassen)",
+  "pl": "zostawiać; pozwolić; kazać (Die Mutter hat mich [ein] Brot kaufen lassen. = Mama kazała mi kupić [jeden] chleb.)"
+ },
+ {
+  "nr": 508,
+  "de": "der Lastwagen, -s, -",
+  "pl": "samochód ciężarowy; skrót: der LKW"
+ },
+ {
+  "nr": 509,
+  "de": "laufen (läuft, lief, ist gelaufen)",
+  "pl": "biec, biegać; chodzić (Das Kind lernt laufen.); działać/funkcjonować"
+ },
+ {
+  "nr": 510,
+  "de": "laut (lauter, am lautesten)",
+  "pl": "głośno, głośny"
+ },
+ {
+  "nr": 511,
+  "de": "läuten (läutet, läutete, hat geläutet)",
+  "pl": "dzwonić (np. dzwon kościelny)"
+ },
+ {
+  "nr": 512,
+  "de": "das Leben, -s, -",
+  "pl": "życie (nie im Leben = nigdy w życiu)"
+ },
+ {
+  "nr": 513,
+  "de": "leben (lebt, lebte, hat gelebt)",
+  "pl": "żyć (Seine Oma lebt nicht mehr. = Jego babcia już nie żyje.)"
+ },
+ {
+  "nr": 514,
+  "de": "das Leder, -s, -",
+  "pl": "skóra (zwierzęca, martwa, wyprawiona)"
+ },
+ {
+  "nr": 515,
+  "de": "leer (leerer, am leersten)",
+  "pl": "pusty"
+ },
+ {
+  "nr": 516,
+  "de": "legen (legt, legte, hat gelegt)",
+  "pl": "kłaść, położyć; składać (np. jajka)"
+ },
+ {
+  "nr": 517,
+  "de": "lehren (lehrt, lehrte, hat gelehrt)",
+  "pl": "uczyć (kogoś), nauczać"
+ },
+ {
+  "nr": 518,
+  "de": "der Lehrer, -s, -",
+  "pl": "nauczyciel"
+ },
+ {
+  "nr": 519,
+  "de": "die Lehrerin, -, -nen",
+  "pl": "nauczycielka"
+ },
+ {
+  "nr": 520,
+  "de": "leicht (leichter, am leichtesten)",
+  "pl": "lekki; prosty, łatwy"
+ },
+ {
+  "nr": 521,
+  "de": "leise (leiser, am leisesten)",
+  "pl": "cichy, cicho"
+ },
+ {
+  "nr": 522,
+  "de": "die Leiter, -, -n",
+  "pl": "drabina"
+ },
+ {
+  "nr": 523,
+  "de": "der Leiter, -s, -",
+  "pl": "kierownik; przewód/przewodnik/kabel"
+ },
+ {
+  "nr": 524,
+  "de": "lernen (lernt, lernte, hat gelernt)",
+  "pl": "uczyć się (Ich lerne Deutsch. = Uczę się [języka] niemieckiego.)"
+ },
+ {
+  "nr": 525,
+  "de": "lesen (liest, las, hat gelesen)",
+  "pl": "czytać (vorlesen; liest vor, las vor, hat vorgelesen = przeczytać na głos)"
+ },
+ {
+  "nr": 526,
+  "de": "letzter (letzte, letztes)",
+  "pl": "ostatni (ostatnia, ostatnie)"
+ },
+ {
+  "nr": 527,
+  "de": "die Leute (Plural)",
+  "pl": "ludzie (liczba mnoga)"
+ },
+ {
+  "nr": 528,
+  "de": "das Licht, -(e)s, -er",
+  "pl": "światło (Mach das Licht an/aus! = Zapal/zgaś światło!); die Lichtmaschine, -, -n = alternator, prądnica samochodowa"
+ },
+ {
+  "nr": 529,
+  "de": "die Liebe, -, -n",
+  "pl": "miłość (aus Liebe zu ... = z miłości do ...)"
+ },
+ {
+  "nr": 530,
+  "de": "lieben (liebt, liebte, hat geliebt)",
+  "pl": "kochać (Ich liebe dich. = Kocham cię.)"
+ },
+ {
+  "nr": 531,
+  "de": "liegen (liegt, lag, hat gelegen)",
+  "pl": "leżeć"
+ },
+ {
+  "nr": 532,
+  "de": "links",
+  "pl": "po lewej stronie, z lewej; w lewo (links abbiegen = skręcić w lewo)"
+ },
+ {
+  "nr": 533,
+  "de": "die Lippe, -, -n",
+  "pl": "warga (der Lippenstift, -es, -e = pomadka, szminka)"
+ },
+ {
+  "nr": 534,
+  "de": "das Loch, -(e)s, Löcher",
+  "pl": "dziura (Du Arschloch! = Ty s*****synu!)"
+ },
+ {
+  "nr": 535,
+  "de": "der Löffel, -s, -",
+  "pl": "łyżka (Teelöffel = do herbaty; Esslöffel = stołowa; skróty: TL/EL)"
+ },
+ {
+  "nr": 536,
+  "de": "die Luft, -, Lüfte",
+  "pl": "powietrze (in die Luft sprengen = wysadzić w powietrze)"
+ },
+ {
+  "nr": 537,
+  "de": "lügen (lügt, lügte, hat gelügt)",
+  "pl": "kłamać, łżeć (der Lügner, -s, - = kłamca)"
+ },
+ {
+  "nr": 538,
+  "de": "die Lust, -, Lüste",
+  "pl": "ochota, chęć; rozkosz (Ich habe keine Lust. = Nie mam ochoty.)"
+ },
+ {
+  "nr": 539,
+  "de": "lustig (lustiger, am lustigsten)",
+  "pl": "wesoły"
+ },
+ {
+  "nr": 540,
+  "de": "machen (macht, machte, hat gemacht)",
+  "pl": "robić"
+ },
+ {
+  "nr": 541,
+  "de": "das Mädchen, -s, -",
+  "pl": "dziewczynka"
+ },
+ {
+  "nr": 542,
+  "de": "das Magazin, -s, -e",
+  "pl": "magazyn (czasopismo); magazynek (np. od pistoletu)"
+ },
+ {
+  "nr": 543,
+  "de": "der Magen, -s, Mägen",
+  "pl": "żołądek (auf nüchternen Magen = na czczo)"
+ },
+ {
+  "nr": 544,
+  "de": "die Mahlzeit, -, -en",
+  "pl": "posiłek; (Mahlzeit! = powitanie w porze obiadowej)"
+ },
+ {
+  "nr": 545,
+  "de": "der Mai, -s, -e/-en",
+  "pl": "maj (Ich bin am zehnten Mai neunzehnhunderteinundsiebzig geboren. = Urodziłem się 10 maja 1971 roku.)"
+ },
+ {
+  "nr": 546,
+  "de": "mal",
+  "pl": "raz, razy"
+ },
+ {
+  "nr": 547,
+  "de": "manchmal",
+  "pl": "czasem"
+ },
+ {
+  "nr": 548,
+  "de": "der Mann, -(e)s, Männer",
+  "pl": "mężczyzna; mąż"
+ },
+ {
+  "nr": 549,
+  "de": "der Mantel, -s, Mäntel",
+  "pl": "płaszcz"
+ },
+ {
+  "nr": 550,
+  "de": "die Marmelade, -, -n",
+  "pl": "marmolada; dżem"
+ },
+ {
+  "nr": 551,
+  "de": "der März, -es/-, -e",
+  "pl": "marzec"
+ },
+ {
+  "nr": 552,
+  "de": "die Maschine, -, -n",
+  "pl": "maszyna"
+ },
+ {
+  "nr": 553,
+  "de": "die Maus, -, Mäuse",
+  "pl": "mysz"
+ },
+ {
+  "nr": 554,
+  "de": "das Meer, -(e)s, -e",
+  "pl": "morze (też: die See, -, -n); am Meer/an der See = nad morzem; ans Meer/an die See = nad morze"
+ },
+ {
+  "nr": 555,
+  "de": "das Mehl, -s, -e/...sorten",
+  "pl": "mąka"
+ },
+ {
+  "nr": 556,
+  "de": "mehr",
+  "pl": "więcej (nicht mehr = już nie, np. Meine Oma lebt nicht mehr. = Moja babcia już nie żyje.)"
+ },
+ {
+  "nr": 557,
+  "de": "mein (meine, mein)",
+  "pl": "mój (moja, moje)"
+ },
+ {
+  "nr": 558,
+  "de": "der Mensch, -en, -en",
+  "pl": "człowiek"
+ },
+ {
+  "nr": 559,
+  "de": "das Messer, -s, -",
+  "pl": "nóż (das Rasiermesser, -s, - = brzytwa)"
+ },
+ {
+  "nr": 560,
+  "de": "das Metall, -s, -e",
+  "pl": "metal (aus Metall = z metalu)"
+ },
+ {
+  "nr": 561,
+  "de": "der Metzger, -s, -",
+  "pl": "rzeźnik (też: der Fleischer)"
+ },
+ {
+  "nr": 562,
+  "de": "mich",
+  "pl": "mnie"
+ },
+ {
+  "nr": 563,
+  "de": "die Milch, -, ohne Plural/...sorten",
+  "pl": "mleko"
+ },
+ {
+  "nr": 564,
+  "de": "die Minute, -, -n",
+  "pl": "minuta"
+ },
+ {
+  "nr": 565,
+  "de": "mir",
+  "pl": "mi"
+ },
+ {
+  "nr": 566,
+  "de": "mit",
+  "pl": "z; zastępuje polski narzędnik (mit dem Auto fahren = jechać samochodem)"
+ },
+ {
+  "nr": 567,
+  "de": "der Mittag, -s, -e",
+  "pl": "południe (pora dnia)"
+ },
+ {
+  "nr": 568,
+  "de": "das Mittagessen, -s, -",
+  "pl": "obiad (zu Mittag essen = jeść obiad)"
+ },
+ {
+  "nr": 569,
+  "de": "die Mitternacht, -, ...nächte",
+  "pl": "północ (godzina 0:00)"
+ },
+ {
+  "nr": 570,
+  "de": "mittlerer (mittlere, mittleres)",
+  "pl": "środkowy (środkowa, środkowe)"
+ },
+ {
+  "nr": 571,
+  "de": "der Mittwoch, -s, -e",
+  "pl": "środa"
+ },
+ {
+  "nr": 572,
+  "de": "das Möbel, -s, -/...stücke",
+  "pl": "mebel (też: das Möbelstück, -s, -e)"
+ },
+ {
+  "nr": 573,
+  "de": "möchte (ich möchte ...)",
+  "pl": "\"chciećby\" (poproszę/chciałbym ...)"
+ },
+ {
+  "nr": 574,
+  "de": "mögen (mag, mochte, hat gemocht)",
+  "pl": "lubić (też: gern haben, np. Ich habe ihn nicht gern. = Nie lubię go.)"
+ },
+ {
+  "nr": 575,
+  "de": "möglich",
+  "pl": "możliwy"
+ },
+ {
+  "nr": 576,
+  "de": "der Moment, -s, -e",
+  "pl": "moment; Einen Moment! = Momencik! (też: der Augenblick, -s, -e)"
+ },
+ {
+  "nr": 577,
+  "de": "der Monat, -s, -e",
+  "pl": "miesiąc (in welchem Monat = w którym miesiącu)"
+ },
+ {
+  "nr": 578,
+  "de": "der Mond, -(e)s, -e",
+  "pl": "księżyc/Księżyc (aud dem Mond = na Księzycu/księzycu)"
+ },
+ {
+  "nr": 579,
+  "de": "der Montag, -s, -e",
+  "pl": "poniedziałek (am Montag = w poniedziałek)"
+ },
+ {
+  "nr": 580,
+  "de": "morgen",
+  "pl": "jutro (übermorgen = pojutrze)"
+ },
+ {
+  "nr": 581,
+  "de": "der Morgen, -s, -",
+  "pl": "(po)ranek; am Morgen = rano"
+ },
+ {
+  "nr": 582,
+  "de": "morgens (= am Morgen)",
+  "pl": "rano; jeden Morgen = każdego poranka"
+ },
+ {
+  "nr": 583,
+  "de": "der Motor, -s, -e(n)",
+  "pl": "silnik, motor (den Motor anlassen/abstellen = zapalić/zgasić silnik spalinowy)"
+ },
+ {
+  "nr": 584,
+  "de": "müde (müder, am müdesten)",
+  "pl": "zmęczony"
+ },
+ {
+  "nr": 585,
+  "de": "der Mund, -(e)s, Münder",
+  "pl": "usta"
+ },
+ {
+  "nr": 586,
+  "de": "müssen (muss, musste, hat gemusst)",
+  "pl": "musieć"
+ },
+ {
+  "nr": 587,
+  "de": "die Mutter, -, Mütter",
+  "pl": "matka"
+ },
+ {
+  "nr": 588,
+  "de": "die Mutter, -, -n",
+  "pl": "nakrętka (na śrubę), mutra"
+ },
+ {
+  "nr": 589,
+  "de": "die Mücke, -, -n",
+  "pl": "komar (Eine Mücke hat ihn gestochen. = Ugryzł/ukąsił go komar.)"
+ },
+ {
+  "nr": 590,
+  "de": "nach",
+  "pl": "do (nach Hause = do domu); po (nach einem Monat = po miesiącu)"
+ },
+ {
+  "nr": 591,
+  "de": "der Nachbar, -n, -n",
+  "pl": "sąsiad"
+ },
+ {
+  "nr": 592,
+  "de": "nachher",
+  "pl": "potem"
+ },
+ {
+  "nr": 593,
+  "de": "der Nachmittag, -(e)s, -e",
+  "pl": "popołudnie"
+ },
+ {
+  "nr": 594,
+  "de": "(die) Nachrichten",
+  "pl": "wiadomości"
+ },
+ {
+  "nr": 595,
+  "de": "nächster (nächste, nächstes)",
+  "pl": "następny (-a, -e; najbliższy (-a, -e); Der Nächste, bitte! = Następny proszę!; der Nächste, -n, -n = bliźni"
+ },
+ {
+  "nr": 596,
+  "de": "die Nacht, -, Nächte",
+  "pl": "noc (Gute Nacht! = Dobranoc!)"
+ },
+ {
+  "nr": 597,
+  "de": "die Nadel, -, -n",
+  "pl": "igła (Ich brauche Nadel und Faden. Ich muss den Knopf annähen. = Potrzebuję igłę i nitkę. Muszę przyszyć guzik.)"
+ },
+ {
+  "nr": 598,
+  "de": "der Nagel. -s, Nägel",
+  "pl": "gwóźdź; paznokieć (Fingernagel)"
+ },
+ {
+  "nr": 599,
+  "de": "nah (näher, am nächsten)",
+  "pl": "blisko"
+ },
+ {
+  "nr": 600,
+  "de": "die Nahrung, -, -en/...mittel",
+  "pl": "pożywienie"
+ },
+ {
+  "nr": 601,
+  "de": "der Name, -ns, -n",
+  "pl": "nazwa, nazwisko (Familienname, Nachname), imię (Vorname); Mein Name ist ... = Nazywam się ... (też: Ich heiße ...)"
+ },
+ {
+  "nr": 602,
+  "de": "die Nase, -, -n",
+  "pl": "nos"
+ },
+ {
+  "nr": 603,
+  "de": "nass (nässer, am nassesten/nässesten)",
+  "pl": "mokry"
+ },
+ {
+  "nr": 604,
+  "de": "die Natur, -, -en",
+  "pl": "natura; przyroda"
+ },
+ {
+  "nr": 605,
+  "de": "natürlich",
+  "pl": "oczywiście, naturalnie (Aber natürlich/ selbstverständlich! = Ależ oczywiście!)"
+ },
+ {
+  "nr": 606,
+  "de": "nehmen (nimmt, nahm, hat genommen)",
+  "pl": "brać, wziąć"
+ },
+ {
+  "nr": 607,
+  "de": "nein",
+  "pl": "nie (do ogólnego zaprzeczania np. całego zdania); Nein, ich komme nicht. = Nie, nie przyjde."
+ },
+ {
+  "nr": 608,
+  "de": "nett (netter, am nettesten)",
+  "pl": "miło, miły (-a, -e)"
+ },
+ {
+  "nr": 609,
+  "de": "neu (neuer, am neusten/neuesten)",
+  "pl": "nowy (-a, -e)"
+ },
+ {
+  "nr": 610,
+  "de": "neun",
+  "pl": "dziewięć"
+ },
+ {
+  "nr": 611,
+  "de": "neunzehn",
+  "pl": "dziewiętnaście"
+ },
+ {
+  "nr": 612,
+  "de": "neunzig",
+  "pl": "dziewięćdziesiąt"
+ },
+ {
+  "nr": 613,
+  "de": "nicht",
+  "pl": "nie (do precyzyjnego zaprzeczania np. czasownika --> Ich weiß nicht. = Nie wiem.)"
+ },
+ {
+  "nr": 614,
+  "de": "nichts",
+  "pl": "nic (potocznie: nix)"
+ },
+ {
+  "nr": 615,
+  "de": "nie",
+  "pl": "nigdy (Er kommt nie. = On nigdy nie przyjdzie.)"
+ },
+ {
+  "nr": 616,
+  "de": "niemand",
+  "pl": "nikt"
+ },
+ {
+  "nr": 617,
+  "de": "nirgendwo",
+  "pl": "nigdzie"
+ },
+ {
+  "nr": 618,
+  "de": "noch",
+  "pl": "jeszcze (Noch ist Polen nicht verloren. = Jeszcze Polska nie zginęła.)"
+ },
+ {
+  "nr": 619,
+  "de": "der Norden, -s, ohne Plural",
+  "pl": "północ (kierunek geograficzny); im Norden = na północy"
+ },
+ {
+  "nr": 620,
+  "de": "der November, -s, -",
+  "pl": "listopad"
+ },
+ {
+  "nr": 621,
+  "de": "null/die Null, -, -en",
+  "pl": "zero/cyfra zero"
+ },
+ {
+  "nr": 622,
+  "de": "nur",
+  "pl": "tylko (Nur für Deutsche! = Tylko dla Niemców!)"
+ },
+ {
+  "nr": 623,
+  "de": "die Nuss, -, Nüsse",
+  "pl": "orzech (der Nussknacker, -s, - = dziadek do orzechów)"
+ },
+ {
+  "nr": 624,
+  "de": "obwohl",
+  "pl": "chociaż"
+ },
+ {
+  "nr": 625,
+  "de": "oder",
+  "pl": "albo, lub (ale: die Oder = rzeka Odra)"
+ },
+ {
+  "nr": 626,
+  "de": "der Ofen, -s, Öfen",
+  "pl": "piec (np. węglowy)"
+ },
+ {
+  "nr": 627,
+  "de": "öffnen (öffnet, öffnete, hat geöffnet)",
+  "pl": "otwierać, otworzyć"
+ },
+ {
+  "nr": 628,
+  "de": "oft (öfter, am öftesten)",
+  "pl": "często"
+ },
+ {
+  "nr": 629,
+  "de": "ohne",
+  "pl": "bez (ohne mich = beze mnie)"
+ },
+ {
+  "nr": 630,
+  "de": "das Ohr, -(e)s, -en",
+  "pl": "ucho"
+ },
+ {
+  "nr": 631,
+  "de": "der Oktober, -s, -",
+  "pl": "październik"
+ },
+ {
+  "nr": 632,
+  "de": "der Onkel, -s, -",
+  "pl": "wuj(ek)"
+ },
+ {
+  "nr": 633,
+  "de": "die Orange, -, -n",
+  "pl": "pomarańcza (też: die Apfelsine, -, -n)"
+ },
+ {
+  "nr": 634,
+  "de": "der Ort, -(e)s, -e",
+  "pl": "miejsce; miejscowość"
+ },
+ {
+  "nr": 635,
+  "de": "der Osten, -s, ohne Plural",
+  "pl": "wschód (kierunek geograficzny); Drang nach Osten = (niemieckie) parcie na wschód"
+ },
+ {
+  "nr": 636,
+  "de": "das Öl, -s, -e",
+  "pl": "olej; olejek"
+ },
+ {
+  "nr": 637,
+  "de": "das Paar, -(e)s, -e",
+  "pl": "para"
+ },
+ {
+  "nr": 638,
+  "de": "der Papa, -s, -s",
+  "pl": "tata, papa"
+ },
+ {
+  "nr": 639,
+  "de": "das Papier, -(e)s, -e",
+  "pl": "papier; dokument"
+ },
+ {
+  "nr": 640,
+  "de": "parken (parkt, parkte, hat geparkt)",
+  "pl": "parkować (der Parkschein, -es-, -e = bilet parkingowy; der Parkplatz, -es, ...plätze = parking)"
+ },
+ {
+  "nr": 641,
+  "de": "die Party, -, -s",
+  "pl": "party, prywatka, imprez(k)a"
+ },
+ {
+  "nr": 642,
+  "de": "der Pass, -es, Pässe",
+  "pl": "paszport"
+ },
+ {
+  "nr": 643,
+  "de": "passen (passt, passte, hat gepasst)",
+  "pl": "pasować"
+ },
+ {
+  "nr": 644,
+  "de": "passend",
+  "pl": "odpowiedni, stosowny; jako odliczona kwota (np. dla kierowcy autobusu za bilet)"
+ },
+ {
+  "nr": 645,
+  "de": "die Person, -, -en",
+  "pl": "osoba"
+ },
+ {
+  "nr": 646,
+  "de": "der Personalausweis, -(e)s, -e",
+  "pl": "dowód osobisty"
+ },
+ {
+  "nr": 647,
+  "de": "das Pferd, -es, -e",
+  "pl": "koń; reiten, reitet, ritt, ist geritten = jeździć konno; ohne Sattel = bez siodła/na oklep"
+ },
+ {
+  "nr": 648,
+  "de": "die Pflaume, -, -n",
+  "pl": "śliw(k)a (biała)"
+ },
+ {
+  "nr": 649,
+  "de": "pflücken (pflückt, pflückte, hat gepflückt)",
+  "pl": "zrywać (kwiatki, owoce, listki)"
+ },
+ {
+  "nr": 650,
+  "de": "der Platz, -es, Plätze",
+  "pl": "plac, miejsce (an seinem Platz = na swoim miejscu)"
+ },
+ {
+  "nr": 651,
+  "de": "plötzlich",
+  "pl": "nagle, wtem"
+ },
+ {
+  "nr": 652,
+  "de": "die Post, -, ohne Plural",
+  "pl": "poczta (instytucja/budynek lub korespondencja)"
+ },
+ {
+  "nr": 653,
+  "de": "die Postkarte, -, -n",
+  "pl": "kart(k)a pocztowa (schicken = wysłać)"
+ },
+ {
+  "nr": 654,
+  "de": "prächtig (prächtiger, am prächtigsten)",
+  "pl": "okazały"
+ },
+ {
+  "nr": 655,
+  "de": "der Preis, -es, -e",
+  "pl": "cena; nagroda"
+ },
+ {
+  "nr": 656,
+  "de": "prüfen (prüft, prüfte, hat geprüft)",
+  "pl": "egzaminować, sprawdzać"
+ },
+ {
+  "nr": 657,
+  "de": "pünktlich (pünktlicher, am pünklichsten)",
+  "pl": "punktualny (unpünktlich = niepunktualny)"
+ },
+ {
+  "nr": 658,
+  "de": "das Rad, -(e)s, Räder",
+  "pl": "koło; rower (Fahrrad)"
+ },
+ {
+  "nr": 659,
+  "de": "das Radio, -s, -s",
+  "pl": "radio"
+ },
+ {
+  "nr": 660,
+  "de": "der Rat, -es, Räte/Ratschläge",
+  "pl": "rada (gremium/porada); radca (der Rat, die Räte)"
+ },
+ {
+  "nr": 661,
+  "de": "rauchen (raucht, rauchte, hat geraucht)",
+  "pl": "palić (tytoń), dymić"
+ },
+ {
+  "nr": 662,
+  "de": "die Rechnung, -, -en",
+  "pl": "rachunek"
+ },
+ {
+  "nr": 663,
+  "de": "das Recht, -(e)s, -e",
+  "pl": "prawo; racja (Du hast Recht. = Masz rację. / Sie haben das Recht zu schweigen. = Ma pan[i] prawo zachować milczenie.)"
+ },
+ {
+  "nr": 664,
+  "de": "rechts",
+  "pl": "w prawo; z prawej (strony)"
+ },
+ {
+  "nr": 665,
+  "de": "reden (redet, redete, hat geredet)",
+  "pl": "gadać, mówić"
+ },
+ {
+  "nr": 666,
+  "de": "der Regen, -s, -",
+  "pl": "deszcz (der Regenschirm, -s, -e = parasol)"
+ },
+ {
+  "nr": 667,
+  "de": "regnen (regnet, regnete, hat geregnet)",
+  "pl": "padać (Es regnet. = Pada deszcz.)"
+ },
+ {
+  "nr": 668,
+  "de": "reich (reicher, am reichsten)",
+  "pl": "bogaty (ale: das Reich, -s, -e = cesarstwo, rzesza)"
+ },
+ {
+  "nr": 669,
+  "de": "der Reifen, -s, -",
+  "pl": "opona (der Winterreifen = opona zimowa)"
+ },
+ {
+  "nr": 670,
+  "de": "der Reis, -es, -e/...sorten",
+  "pl": "ryż"
+ },
+ {
+  "nr": 671,
+  "de": "die Reise, -, -n",
+  "pl": "podróż (Gute Reise! = Szczęśliwej podróży!/Szerokiej drogi!)"
+ },
+ {
+  "nr": 672,
+  "de": "reisen (reist, reiste, ist gereist)",
+  "pl": "podróżować"
+ },
+ {
+  "nr": 673,
+  "de": "das Restaurant, -s, -s",
+  "pl": "restauracja (też: die Gaststätte, -, -n)"
+ },
+ {
+  "nr": 674,
+  "de": "richtig (richtiger, am richtigsten)",
+  "pl": "poprawny; prawidłowy, dobry"
+ },
+ {
+  "nr": 675,
+  "de": "die Richtung, -, -en",
+  "pl": "kierunek (in welcher Richtung = w jakim kierunku)"
+ },
+ {
+  "nr": 676,
+  "de": "riechen (riecht, roch, hat gerochen)",
+  "pl": "pachnieć (też: duften, np. Es duftet nach frisch gemähtem Gras. = Pachnie świeżo skoszoną trawą.); wąchać (Riech mal! = Powąchaj [no]!"
+ },
+ {
+  "nr": 677,
+  "de": "das Rindfleisch, -es, ohne Plural/...sorten",
+  "pl": "wołowina"
+ },
+ {
+  "nr": 678,
+  "de": "der Rock, -(e)s, Röcke",
+  "pl": "spódnica"
+ },
+ {
+  "nr": 679,
+  "de": "rot (röter/roter, am rötesten/rotesten)",
+  "pl": "czerwony; rudy"
+ },
+ {
+  "nr": 680,
+  "de": "die Rübe, -, -n",
+  "pl": "burak (rote Rübe = ćwikła)"
+ },
+ {
+  "nr": 681,
+  "de": "der Rücken, -s, -",
+  "pl": "plecy"
+ },
+ {
+  "nr": 682,
+  "de": "rufen (ruft, rief, hat gerufen)",
+  "pl": "wołać"
+ },
+ {
+  "nr": 683,
+  "de": "ruhig (ruhiger, am ruhigsten)",
+  "pl": "spokojny; cichy"
+ },
+ {
+  "nr": 684,
+  "de": "rühren (rührt, rührte, hat gerührt)",
+  "pl": "mieszać"
+ },
+ {
+  "nr": 685,
+  "de": "rund (runder, am rundesten)",
+  "pl": "okrągły"
+ },
+ {
+  "nr": 686,
+  "de": "die Sache, -, -n",
+  "pl": "rzecz; sprawa"
+ },
+ {
+  "nr": 687,
+  "de": "der Saft, -es, Säfte",
+  "pl": "sok; prąd elektryczny (pot.)"
+ },
+ {
+  "nr": 688,
+  "de": "sagen (sagt, sagte hat gesagt)",
+  "pl": "powiedzieć; mówić"
+ },
+ {
+  "nr": 689,
+  "de": "die Sahne, -, ohne Plural/...sorten)",
+  "pl": "śmietan(k)a (słodka); w Austrii też jako „das Obers, -s, ohne Plural/...sorten”"
+ },
+ {
+  "nr": 690,
+  "de": "der Salat, -(e)s, -e",
+  "pl": "sałatka; sałata (l.mn. także jako \"Salatköpfe\")"
+ },
+ {
+  "nr": 691,
+  "de": "das Salz, -es, ohne Plural/-e",
+  "pl": "sól (kuchenna)/sól (chem.)"
+ },
+ {
+  "nr": 692,
+  "de": "der Samstag, -(e)s, -e",
+  "pl": "sobota (też: der Sonnabend, -s, -e)"
+ },
+ {
+  "nr": 693,
+  "de": "sauber (sauberer, am saubersten)",
+  "pl": "czysty"
+ },
+ {
+  "nr": 694,
+  "de": "sauer (saurer, am sauersten)",
+  "pl": "kwaśny"
+ },
+ {
+  "nr": 695,
+  "de": "die Schachtel, -, -n",
+  "pl": "pudło, pudełko"
+ },
+ {
+  "nr": 696,
+  "de": "die Schale, -, -n",
+  "pl": "misa, salaterka; skórka (Zitronenschale, Bananenschale); łupina (Nussschale), skorupa (Kokosnussschale)"
+ },
+ {
+  "nr": 697,
+  "de": "der Schatten, -s, -",
+  "pl": "cień"
+ },
+ {
+  "nr": 698,
+  "de": "schauen (schaut, schaute, hat geschaut)",
+  "pl": "patrzeć, widzieć; oglądać"
+ },
+ {
+  "nr": 699,
+  "de": "der Schauspieler, -s, -",
+  "pl": "aktor"
+ },
+ {
+  "nr": 700,
+  "de": "scheinen (scheint, schien, hat geschienen)",
+  "pl": "świecić (Die Sonne scheint. = Słońce świeci.); zdawać się"
+ },
+ {
+  "nr": 701,
+  "de": "die Schere, -, -n",
+  "pl": "nożyce"
+ },
+ {
+  "nr": 702,
+  "de": "schießen (schießt, schoss, hat geschossen)",
+  "pl": "strzelać"
+ },
+ {
+  "nr": 703,
+  "de": "das Schiff, -(e)s, -e",
+  "pl": "statek, okręt"
+ },
+ {
+  "nr": 704,
+  "de": "der Schinken, -s, -",
+  "pl": "szynka"
+ },
+ {
+  "nr": 705,
+  "de": "der Schirm, -(e)s, -e",
+  "pl": "parasol (der Regenschirm); parawan"
+ },
+ {
+  "nr": 706,
+  "de": "schlafen (schläft, schlief hat geschlafen)",
+  "pl": "spać (einschlafen; schläft ein, ist eingeschlafen = zasnąć)"
+ },
+ {
+  "nr": 707,
+  "de": "das Schlafzimmer, -s, -",
+  "pl": "sypialnia"
+ },
+ {
+  "nr": 708,
+  "de": "schlagen (schlägt, schlug, hat geschlagen)",
+  "pl": "bić, uderzać (die Schlagsahne = bita śmietana)"
+ },
+ {
+  "nr": 709,
+  "de": "die Schlange, -, -n",
+  "pl": "wąż (ale: der Schlauch, -es, Schläuche = wąż ogrodowy np. do podlewania trawników)"
+ },
+ {
+  "nr": 710,
+  "de": "schlecht (schlechter, am schlechtesten)",
+  "pl": "zły; źle"
+ },
+ {
+  "nr": 711,
+  "de": "der Schlüssel, -s, -",
+  "pl": "klucz"
+ },
+ {
+  "nr": 712,
+  "de": "der Schmetterling, -(e)s, -e",
+  "pl": "motyl"
+ },
+ {
+  "nr": 713,
+  "de": "schmutzig (schmutziger, am schmutzigsten)",
+  "pl": "brudny"
+ },
+ {
+  "nr": 714,
+  "de": "die Schnecke, -, -n",
+  "pl": "ślimak; laska (= fajna dziewucha)"
+ },
+ {
+  "nr": 715,
+  "de": "der Schnee, -s, ohne Plural",
+  "pl": "śnieg (es schneit = pada śnieg)"
+ },
+ {
+  "nr": 716,
+  "de": "schneiden (schneidet, schnitt, hat geschnitten)",
+  "pl": "kroić, ciąć"
+ },
+ {
+  "nr": 717,
+  "de": "schnell (schneller, am schnellsten)",
+  "pl": "szybko, prędko; Schneller! = Szybciej!"
+ },
+ {
+  "nr": 718,
+  "de": "die Schokolade, -, -n",
+  "pl": "czekolada"
+ },
+ {
+  "nr": 719,
+  "de": "schon",
+  "pl": "już"
+ },
+ {
+  "nr": 720,
+  "de": "schön (schöner, am schönsten)",
+  "pl": "piękny; ładny"
+ },
+ {
+  "nr": 721,
+  "de": "der Schrank, -(e)s, Schränke",
+  "pl": "szafa"
+ },
+ {
+  "nr": 722,
+  "de": "die Schraube, -, -n",
+  "pl": "śrub(k)a"
+ },
+ {
+  "nr": 723,
+  "de": "schreiben (schreibt, schrieb, hat geschrieben)",
+  "pl": "pisać, napisać; schreiben an = pisać do kogoś"
+ },
+ {
+  "nr": 724,
+  "de": "der Schriftsteller, -s, -",
+  "pl": "pisarz"
+ },
+ {
+  "nr": 725,
+  "de": "die Schublade, -, -n",
+  "pl": "szuflada"
+ },
+ {
+  "nr": 726,
+  "de": "der Schuh, -(e)s, -e",
+  "pl": "but (Binde dir den Schuh zu! = Zawiąż sobie buta/buty)."
+ },
+ {
+  "nr": 727,
+  "de": "die Schule, -, -n",
+  "pl": "szkoła"
+ },
+ {
+  "nr": 728,
+  "de": "die Schulter, -, -n",
+  "pl": "ramię, bark"
+ },
+ {
+  "nr": 729,
+  "de": "schwarz (schwärzer, am schwärzesten)",
+  "pl": "czarny"
+ },
+ {
+  "nr": 730,
+  "de": "das Schwein, -(e)s, -e",
+  "pl": "świnia"
+ },
+ {
+  "nr": 731,
+  "de": "das Schweinefleisch, -(e)s, ohne Plural/...sorten",
+  "pl": "wieprzowina"
+ },
+ {
+  "nr": 732,
+  "de": "schwer (schwerer, am schwersten)",
+  "pl": "ciężki; trudny"
+ },
+ {
+  "nr": 733,
+  "de": "die Schwester, -, -n",
+  "pl": "siostra"
+ },
+ {
+  "nr": 734,
+  "de": "schwierig (schwieriger, am schwierigsten)",
+  "pl": "trudny; kłopotliwy"
+ },
+ {
+  "nr": 735,
+  "de": "die Schwierigkeit, -, -en",
+  "pl": "trudność, kłopot"
+ },
+ {
+  "nr": 736,
+  "de": "schwimmen (schwimmt, schwamm, ist geschwommen)",
+  "pl": "pływać"
+ },
+ {
+  "nr": 737,
+  "de": "sechs",
+  "pl": "sześć"
+ },
+ {
+  "nr": 738,
+  "de": "sechzehn",
+  "pl": "szesnaście"
+ },
+ {
+  "nr": 739,
+  "de": "sechzig",
+  "pl": "sześćdziesiąt"
+ },
+ {
+  "nr": 740,
+  "de": "der See, -s, -n",
+  "pl": "jezioro"
+ },
+ {
+  "nr": 741,
+  "de": "die See, -, -n",
+  "pl": "morze (też: das Meer, -es, -e)"
+ },
+ {
+  "nr": 742,
+  "de": "sehen (sieht, sah, hat gesehen)",
+  "pl": "widzieć"
+ },
+ {
+  "nr": 743,
+  "de": "sehr",
+  "pl": "bardzo"
+ },
+ {
+  "nr": 744,
+  "de": "die Seife, -, -n",
+  "pl": "mydło"
+ },
+ {
+  "nr": 745,
+  "de": "das Seil, -(e)s, -e",
+  "pl": "lina; linka (np. das Bremsseil = linka hamulcowa)"
+ },
+ {
+  "nr": 746,
+  "de": "sein (ist, war, ist gewesen)",
+  "pl": "być"
+ },
+ {
+  "nr": 747,
+  "de": "seit",
+  "pl": "od (np. seit gestern = od wczoraj)"
+ },
+ {
+  "nr": 748,
+  "de": "die Seite, -, -n",
+  "pl": "strona; bok"
+ },
+ {
+  "nr": 749,
+  "de": "selten (seltener, am seltensten)",
+  "pl": "rzadko, rzadki"
+ },
+ {
+  "nr": 750,
+  "de": "senden (sendet, sandte/sendete, hat gesandt/gesendet)",
+  "pl": "wysyłać/nadawać (= fale elektromagnetyczne)"
+ },
+ {
+  "nr": 751,
+  "de": "der September, -s, -",
+  "pl": "wrzesień"
+ },
+ {
+  "nr": 752,
+  "de": "die Serviette, -, -n",
+  "pl": "serwetka"
+ },
+ {
+  "nr": 753,
+  "de": "der Sessel, -s, -",
+  "pl": "fotel"
+ },
+ {
+  "nr": 754,
+  "de": "sich",
+  "pl": "się, siebie (np. ich freue mich = cieszę się); sobie"
+ },
+ {
+  "nr": 755,
+  "de": "sich ausruhen (ruht sich aus, ruhte sich aus, hat sich ausgeruht)",
+  "pl": "odpocząć; Ruhen Sie sich aus! = Niech pan(i) odpocznie!"
+ },
+ {
+  "nr": 756,
+  "de": "sich beeilen (beeilt sich, beeilte sich, hat sich beeilt)",
+  "pl": "(po)spieszyć się; Beeil(e) dich! = Pospiesz się!"
+ },
+ {
+  "nr": 757,
+  "de": "sich erinnern (erinnert sich, erinnerte sich, hat sich erinnert)",
+  "pl": "przypominać sobie; Ich kann mich an seinen Namen nicht erinnern. = Nie mogę sobie przypomnieć jego imienia/nazwiska."
+ },
+ {
+  "nr": 758,
+  "de": "sich fühlen (fühlt sich, fühlte sich, hat sich gefühlt)",
+  "pl": "czuć się; Ich fühle mich gut. = Czuje się dobrze."
+ },
+ {
+  "nr": 759,
+  "de": "sich rasieren (rasiert sich, rasierte sich, hat sich rasiert)",
+  "pl": "golić się"
+ },
+ {
+  "nr": 760,
+  "de": "sich setzen (setzt sich, setzte sich, hat sich gesetzt)",
+  "pl": "siadać, usiąść"
+ },
+ {
+  "nr": 761,
+  "de": "sicher (sicherer, am sichersten)",
+  "pl": "pewny; bezpieczny; die Sicherung = bezpiecznik"
+ },
+ {
+  "nr": 762,
+  "de": "sie",
+  "pl": "ona; oni; one"
+ },
+ {
+  "nr": 763,
+  "de": "Sie",
+  "pl": "pan, pani, państwo (= forma grzecznościowa)"
+ },
+ {
+  "nr": 764,
+  "de": "sieben",
+  "pl": "siedem"
+ },
+ {
+  "nr": 765,
+  "de": "siebzehn",
+  "pl": "siedemnaście"
+ },
+ {
+  "nr": 766,
+  "de": "siebzig",
+  "pl": "siedemdziesiąt"
+ },
+ {
+  "nr": 767,
+  "de": "das Silber, -s, ohne Plural",
+  "pl": "srebro"
+ },
+ {
+  "nr": 768,
+  "de": "silbern",
+  "pl": "srebrny (golden = złoty)"
+ },
+ {
+  "nr": 769,
+  "de": "singen (singt, sang, hat gesungen)",
+  "pl": "śpiewać"
+ },
+ {
+  "nr": 770,
+  "de": "das Smartphone, -s, -s",
+  "pl": "smartfon"
+ },
+ {
+  "nr": 771,
+  "de": "so",
+  "pl": "tak (w porównaniach); Sie ist so schön wie ihre Mutter. = Ona jest tak piękna jak jej matka."
+ },
+ {
+  "nr": 772,
+  "de": "sofort",
+  "pl": "natychmiast"
+ },
+ {
+  "nr": 773,
+  "de": "sogar",
+  "pl": "nawet"
+ },
+ {
+  "nr": 774,
+  "de": "der Sohn, -(e)s, Söhne",
+  "pl": "syn (der Schwiegersohn = zięć)"
+ },
+ {
+  "nr": 775,
+  "de": "solcher, solche, solches",
+  "pl": "taki, taka, takie"
+ },
+ {
+  "nr": 776,
+  "de": "der Sommer, -s, -",
+  "pl": "lato (im Sommer = w lecie)"
+ },
+ {
+  "nr": 777,
+  "de": "die Sonne, -, -n",
+  "pl": "słońce/Słońce (die Sonne geht auf/unter = słońce wschodzi/zachodzi)"
+ },
+ {
+  "nr": 778,
+  "de": "der Sonntag, -(e)s, -e",
+  "pl": "niedziela (der Palmsonntag = Niedziela Palmowa)"
+ },
+ {
+  "nr": 779,
+  "de": "sonst",
+  "pl": "w przeciwnym razie"
+ },
+ {
+  "nr": 780,
+  "de": "spät (später, am spätesten)",
+  "pl": "późny, późno; Wie spät ist es?/Wie viel Uhr ist es? = Która godzina?"
+ },
+ {
+  "nr": 781,
+  "de": "der Speck, -(e)s, -e",
+  "pl": "słonina"
+ },
+ {
+  "nr": 782,
+  "de": "der Spiegel, -s, -",
+  "pl": "lustro"
+ },
+ {
+  "nr": 783,
+  "de": "spielen (spielt, spielte, hat gespielt)",
+  "pl": "grać; bawić się"
+ },
+ {
+  "nr": 784,
+  "de": "die Sprache, -, -n",
+  "pl": "język, mowa"
+ },
+ {
+  "nr": 785,
+  "de": "sprechen (spricht, sprach, hat gesprochen)",
+  "pl": "mówić"
+ },
+ {
+  "nr": 786,
+  "de": "springen (springt, sprang, ist gesprungen)",
+  "pl": "skakać"
+ },
+ {
+  "nr": 787,
+  "de": "die Stadt, -, Städte",
+  "pl": "miasto"
+ },
+ {
+  "nr": 788,
+  "de": "der Stahl, -s, -e/Stähle",
+  "pl": "stal"
+ },
+ {
+  "nr": 789,
+  "de": "stark (stärker, am stärksten)",
+  "pl": "mocny, silny"
+ },
+ {
+  "nr": 790,
+  "de": "der Staubsauger, -s, -",
+  "pl": "odkurzacz; odkurzać (odkurzaczem) = staubsaugen, staubsaugt, staubsaugte, hat gestaubsaugt; istnieje również obecnie rzadziej występująca forma rodzielnie złożona"
+ },
+ {
+  "nr": 791,
+  "de": "das Steak, -s, -s",
+  "pl": "stek"
+ },
+ {
+  "nr": 792,
+  "de": "stehen (steht, stand, hat gestanden)",
+  "pl": "stać; Das Kleid steht dir. = W tej sukience jest ci do twarzy."
+ },
+ {
+  "nr": 793,
+  "de": "der Stein, -s, -e",
+  "pl": "kamień; pestka (np. Kirschstein); Es ist mir ein Stein vom Herzen gefallen. = Kamień spadł mi z serca."
+ },
+ {
+  "nr": 794,
+  "de": "sterben (stirbt, starb, ist gestorben)",
+  "pl": "umierać, umrzeć (Ihre Tante starb an Krebs. = Jej ciocia umarła/zmarła na raka.)"
+ },
+ {
+  "nr": 795,
+  "de": "der Stern, -(e)s, -e",
+  "pl": "gwiazda"
+ },
+ {
+  "nr": 796,
+  "de": "das Stockwerk, -(e)s, -e",
+  "pl": "piętro (też: der Stock, die Etage)"
+ },
+ {
+  "nr": 797,
+  "de": "der Strand, -(e)s, Strände",
+  "pl": "plaża (am Strand = na plaży)"
+ },
+ {
+  "nr": 798,
+  "de": "die Straße, -, -n",
+  "pl": "ulica (die Straßenbahn, -, -en = tramwaj; w Szwajcarii też jako \"die Tram, -, -s\")"
+ },
+ {
+  "nr": 799,
+  "de": "das Stück, -(e)s, -e",
+  "pl": "kawałek; sztuka; kostka (np. masła)"
+ },
+ {
+  "nr": 800,
+  "de": "der Student, -en, -en",
+  "pl": "student"
+ },
+ {
+  "nr": 801,
+  "de": "studieren (studiert, studierte, hat studiert)",
+  "pl": "studiować (an der Uni = na uniwesytecie)"
+ },
+ {
+  "nr": 802,
+  "de": "der Stuhl, -(e)s, Stühle",
+  "pl": "krzesło"
+ },
+ {
+  "nr": 803,
+  "de": "die Stunde, -, -n",
+  "pl": "godzina (upływ czasu); nach sieben Stunden = po siedmiu godzinach"
+ },
+ {
+  "nr": 804,
+  "de": "der Sturm, -(e)s, Stürme",
+  "pl": "burza, nawałnica, sztorm, wichura"
+ },
+ {
+  "nr": 805,
+  "de": "der Süden, -s, ohne Plural",
+  "pl": "południe (kierunek geograficzny); im Süden = na południu"
+ },
+ {
+  "nr": 806,
+  "de": "die Sünde, -, -n",
+  "pl": "grzech (sündigen = grzeszyć)"
+ },
+ {
+  "nr": 807,
+  "de": "die Suppe, -, -n",
+  "pl": "zupa"
+ },
+ {
+  "nr": 808,
+  "de": "süß (süßer, am süßesten)",
+  "pl": "słodki"
+ },
+ {
+  "nr": 809,
+  "de": "das Tablet, -s, -s",
+  "pl": "tablet (takie coś większe od srajfona)"
+ },
+ {
+  "nr": 810,
+  "de": "der Tag, -(e)s, -e",
+  "pl": "dzień (Guten Tag! = Dzień dobry!)"
+ },
+ {
+  "nr": 811,
+  "de": "die Tankstelle, -, -n",
+  "pl": "stacja benzynowa (też: die Tanke, -, -n)"
+ },
+ {
+  "nr": 812,
+  "de": "tanken (tankt, tankte, hat getankt)",
+  "pl": "tankować (volltanken = tankować do pełna)"
+ },
+ {
+  "nr": 813,
+  "de": "die Tante, -, -n",
+  "pl": "ciotka, ciocia"
+ },
+ {
+  "nr": 814,
+  "de": "tanzen (tanzt, tanzte, hat/ist getanzt)",
+  "pl": "tańczyć"
+ },
+ {
+  "nr": 815,
+  "de": "die Tasche, -, -n",
+  "pl": "torba; kieszeń"
+ },
+ {
+  "nr": 816,
+  "de": "das Taschentuch, -(e)s, ...tücher",
+  "pl": "chusteczka (też: das Tempo, -s, -s = chusteczka higieniczna, papierowa, jednorazowa; nazwa pochodzi od niemieckich chusteczek „Tempo”)"
+ },
+ {
+  "nr": 817,
+  "de": "die Tasse, -, -n",
+  "pl": "filiżanka"
+ },
+ {
+  "nr": 818,
+  "de": "die Tastatur, -, -n",
+  "pl": "klawiatura"
+ },
+ {
+  "nr": 819,
+  "de": "taub (tauber, am taubsten)",
+  "pl": "głuchy; taube Finger = zdrętwiałe palce"
+ },
+ {
+  "nr": 820,
+  "de": "tausend",
+  "pl": "tysiąc"
+ },
+ {
+  "nr": 821,
+  "de": "der Tee, -s, -s",
+  "pl": "herbata"
+ },
+ {
+  "nr": 822,
+  "de": "der Teil, -(e)s, -e",
+  "pl": "część (ale: das Ersatzteil = część zamienna)"
+ },
+ {
+  "nr": 823,
+  "de": "teilweise",
+  "pl": "częściowo"
+ },
+ {
+  "nr": 824,
+  "de": "das Telefon, -s, -e",
+  "pl": "telefon"
+ },
+ {
+  "nr": 825,
+  "de": "der Teller, -s, -",
+  "pl": "talerz"
+ },
+ {
+  "nr": 826,
+  "de": "der Teppich, -(e)s, -e",
+  "pl": "dywan"
+ },
+ {
+  "nr": 827,
+  "de": "teuer (teurer, am teuersten)",
+  "pl": "drogi (ale: Liebe Susi, ... = Droga Susi, ...)"
+ },
+ {
+  "nr": 828,
+  "de": "tief (tiefer, am tiefsten)",
+  "pl": "głęboki (ale: das Tief, -s, -s = niż atmosferyczny)"
+ },
+ {
+  "nr": 829,
+  "de": "das Tier, -(e)s, -e",
+  "pl": "zwierzę; bestia („Die Schöne uns das Tier” = „Piękna i bestia” --> moja Babcia Rózia była na tym w hitlerowskim kinie w czasie wojny)"
+ },
+ {
+  "nr": 830,
+  "de": "der Tiger, -s, -",
+  "pl": "tygrys"
+ },
+ {
+  "nr": 831,
+  "de": "der Tisch, -(e)s, -e",
+  "pl": "stół"
+ },
+ {
+  "nr": 832,
+  "de": "die Tochter, -, Töchter",
+  "pl": "córka (die Schwiegertochter = synowa)"
+ },
+ {
+  "nr": 833,
+  "de": "die Toilette, -, -n",
+  "pl": "toaleta, ubikacja"
+ },
+ {
+  "nr": 834,
+  "de": "die Tomate, -, -n",
+  "pl": "pomidor (w Austrii też jako \"der Paradeiser\")"
+ },
+ {
+  "nr": 835,
+  "de": "der Topf, -(e)s, Töpfe",
+  "pl": "garnek (der Nachttopf = nocnik)"
+ },
+ {
+  "nr": 836,
+  "de": "tot",
+  "pl": "martwy"
+ },
+ {
+  "nr": 837,
+  "de": "tragen (trägt, trug, hat getragen)",
+  "pl": "nosić"
+ },
+ {
+  "nr": 838,
+  "de": "die Träne, -, -n",
+  "pl": "łza; Seine Augen tränen. = Oczy mu łzawią."
+ },
+ {
+  "nr": 839,
+  "de": "der Traum, -(e)s, Träume",
+  "pl": "marzenie; sen (= kiedy nam się coś śni)"
+ },
+ {
+  "nr": 840,
+  "de": "traurig (trauriger, am traurigsten)",
+  "pl": "smutny"
+ },
+ {
+  "nr": 841,
+  "de": "treffen (trifft, traf, hat getroffen)",
+  "pl": "spotykać; trafiać (am Kopf = w głowę)"
+ },
+ {
+  "nr": 842,
+  "de": "die Treppe, -, -n",
+  "pl": "schody"
+ },
+ {
+  "nr": 843,
+  "de": "trinken (trinkt, trank, hat getrunken)",
+  "pl": "pić; Prost! = Zdrówko!/No to siup! (toast)"
+ },
+ {
+  "nr": 844,
+  "de": "trocken (trockener, am trockensten)",
+  "pl": "suchy (der Haartrockner/Fön = suszarka do włosów)"
+ },
+ {
+  "nr": 845,
+  "de": "trotz",
+  "pl": "(po)mimo"
+ },
+ {
+  "nr": 846,
+  "de": "tun (tut, tat, hat getan)",
+  "pl": "czynić; Der Kopf tut ihr weh. = Głowa ją boli."
+ },
+ {
+  "nr": 847,
+  "de": "die Tür, -, -en",
+  "pl": "drzwi (öffnen/aufmachen = otworzyć; schließen/zumachen = zamknąć; aufschließen = otworzyć „z klucza”; abschließen = zamknąć na klucz"
+ },
+ {
+  "nr": 848,
+  "de": "der Turm, -(e)s, Türme",
+  "pl": "wieża"
+ },
+ {
+  "nr": 849,
+  "de": "über",
+  "pl": "nad"
+ },
+ {
+  "nr": 850,
+  "de": "überall",
+  "pl": "wszędzie"
+ },
+ {
+  "nr": 851,
+  "de": "übersetzen (übersetzt, übersetzte, hat übersetzt)",
+  "pl": "(prze)tłumaczyć, przekładać (= dokonywać translacji na inny język)"
+ },
+ {
+  "nr": 852,
+  "de": "übrigens",
+  "pl": "zresztą, poza tym, a propos"
+ },
+ {
+  "nr": 853,
+  "de": "die Uhr, -, -en",
+  "pl": "zegarek; godzina (odczytywana z tarczy zegara przy podawaniu czasu, np. Es ist drei Uhr. = Jest godzina trzecia.)"
+ },
+ {
+  "nr": 854,
+  "de": "um",
+  "pl": "o; wokół, dookoła; około"
+ },
+ {
+  "nr": 855,
+  "de": "und",
+  "pl": "i; a"
+ },
+ {
+  "nr": 856,
+  "de": "und so weiter",
+  "pl": "i tak dalej (skrót: usw.)"
+ },
+ {
+  "nr": 857,
+  "de": "der Unfall, -s, Unfälle",
+  "pl": "wypadek"
+ },
+ {
+  "nr": 858,
+  "de": "uns",
+  "pl": "nas; nam"
+ },
+ {
+  "nr": 859,
+  "de": "unser, unsere, unser",
+  "pl": "nasz, nasza, nasze"
+ },
+ {
+  "nr": 860,
+  "de": "unten",
+  "pl": "na dole"
+ },
+ {
+  "nr": 861,
+  "de": "unter",
+  "pl": "pod (unter der Brücke = pod mostem)"
+ },
+ {
+  "nr": 862,
+  "de": "unterdessen",
+  "pl": "tymczasem"
+ },
+ {
+  "nr": 863,
+  "de": "der Vater, -s, Väter",
+  "pl": "ojciec (Vater unser ... = Ojcze nasz ...)"
+ },
+ {
+  "nr": 864,
+  "de": "die Verbindung, -, -en",
+  "pl": "związek (np. chemiczny); połączenie; powiązanie"
+ },
+ {
+  "nr": 865,
+  "de": "verboten",
+  "pl": "zabroniony (das Verbot, -s, -e = zakaz)"
+ },
+ {
+  "nr": 866,
+  "de": "das Verbrechen, -s, -",
+  "pl": "przestępstwo (der Verbrecher, -s, - = przestępca)"
+ },
+ {
+  "nr": 867,
+  "de": "verdienen (verdient, verdiente, hat verdient)",
+  "pl": "zarabiać; zasłużyć"
+ },
+ {
+  "nr": 868,
+  "de": "die Vergangenheit, -, -en",
+  "pl": "przeszłość (in der Vergangenheit = w przeszłości)"
+ },
+ {
+  "nr": 869,
+  "de": "vergeben (vergibt, vergab, hat vergeben)",
+  "pl": "wybaczyć (... und vergib uns unsere Schuld = ... i odpuść nam nasze winy)"
+ },
+ {
+  "nr": 870,
+  "de": "vergessen (vergisst, vergaß, hat vergessen)",
+  "pl": "zapominać"
+ },
+ {
+  "nr": 871,
+  "de": "vergleichen (vergleicht, verglich, hat verglichen)",
+  "pl": "porównywać"
+ },
+ {
+  "nr": 872,
+  "de": "das Vergnügen, -s, ohne Plural",
+  "pl": "przyjemność (Mit Vergnügen! = Z przyjemnością!/Chętnie!)"
+ },
+ {
+  "nr": 873,
+  "de": "verkaufen (verkauft, verkaufte, hat verkauft)",
+  "pl": "sprzedawać; der Verkäufer, -s, - = sprzedawca; die Verkäuferin, -, -nen"
+ },
+ {
+  "nr": 874,
+  "de": "verlangen (verlangt, verlangte, hat verlangt)",
+  "pl": "żądać"
+ },
+ {
+  "nr": 875,
+  "de": "verletzen (verletzt, verletzte, hat verletzt)",
+  "pl": "kaleczyć, ranić"
+ },
+ {
+  "nr": 876,
+  "de": "verlieren (verliert, verlor, hat verloren)",
+  "pl": "(z)gubić; (s)tracić; przegrać"
+ },
+ {
+  "nr": 877,
+  "de": "vermeiden (vermeidet, vermied, hat vermieden)",
+  "pl": "unikać"
+ },
+ {
+  "nr": 878,
+  "de": "verschieden",
+  "pl": "różny"
+ },
+ {
+  "nr": 879,
+  "de": "versprechen (verspricht, versprach, hat versprochen)",
+  "pl": "obiecywać; przyrzekać"
+ },
+ {
+  "nr": 880,
+  "de": "verstehen (versteht, verstand, hat verstanden)",
+  "pl": "(z)rozumieć"
+ },
+ {
+  "nr": 881,
+  "de": "der Versuch, -(e)s, -e",
+  "pl": "próba; eksperyment/doświadczenie"
+ },
+ {
+  "nr": 882,
+  "de": "versuchen (versucht, versuchte, hat versucht)",
+  "pl": "próbować; usiłować; Er hat versucht, mich zu vergewaltigen. = Próbował mnie zgwałcić."
+ },
+ {
+  "nr": 883,
+  "de": "das Vieh, -(e)s, ohne Plural",
+  "pl": "bydło (też: das Rind, -es, -er)"
+ },
+ {
+  "nr": 884,
+  "de": "viel (mehr, am meisten)",
+  "pl": "dużo, wiele"
+ },
+ {
+  "nr": 885,
+  "de": "vielleicht",
+  "pl": "może"
+ },
+ {
+  "nr": 886,
+  "de": "vier",
+  "pl": "cztery"
+ },
+ {
+  "nr": 887,
+  "de": "vierzehn",
+  "pl": "czternaście"
+ },
+ {
+  "nr": 888,
+  "de": "vierzig",
+  "pl": "czterdzieści"
+ },
+ {
+  "nr": 889,
+  "de": "der Vogel, -s, Vögel",
+  "pl": "ptak"
+ },
+ {
+  "nr": 890,
+  "de": "voll (voller, am vollsten)",
+  "pl": "pełny"
+ },
+ {
+  "nr": 891,
+  "de": "von",
+  "pl": "od; z"
+ },
+ {
+  "nr": 892,
+  "de": "vor",
+  "pl": "przed (vor dem Haus = przed domem)"
+ },
+ {
+  "nr": 893,
+  "de": "der Vorhang, -s, Vorhänge",
+  "pl": "zasłona (np. na oknie, czyli tzw. \"stora\"); kurtyna, kotara; Vorhang auf! = Kurtyna w górę!"
+ },
+ {
+  "nr": 894,
+  "de": "der Vorschlag, -s, ...schläge",
+  "pl": "propozycja (vorschlagen = [za]proponować)"
+ },
+ {
+  "nr": 895,
+  "de": "vorsichtig",
+  "pl": "ostrożnie; Vorsicht Stufe! = Uwaga [na] stopień!"
+ },
+ {
+  "nr": 896,
+  "de": "wachsen (wächst, wuchs, ist gewachsen)",
+  "pl": "rosnąć; też: woskować (wachst, wachste, hat gewachst)"
+ },
+ {
+  "nr": 897,
+  "de": "der Wagen, -s, -",
+  "pl": "wóz, samochód (der Geländewagen/das Geländeauto = samochód terenowy)"
+ },
+ {
+  "nr": 898,
+  "de": "wählen (wählt, wählte, hat gewählt)",
+  "pl": "wybrać (die Wahlen = wybory)"
+ },
+ {
+  "nr": 899,
+  "de": "wahr (wahrer, am wahrsten)",
+  "pl": "prawdziwy; Das ist nicht wahr! = To nieprawda!"
+ },
+ {
+  "nr": 900,
+  "de": "während",
+  "pl": "podczas (während des Treffens = w czasie spotkania)"
+ },
+ {
+  "nr": 901,
+  "de": "wahrscheinlich",
+  "pl": "prawdopodobnie"
+ },
+ {
+  "nr": 902,
+  "de": "der Wald, -(e)s, Wälder",
+  "pl": "las"
+ },
+ {
+  "nr": 903,
+  "de": "wandern (wandert, wanderte, ist gewandert)",
+  "pl": "wędrować"
+ },
+ {
+  "nr": 904,
+  "de": "die Wange, -, -n",
+  "pl": "policzek (też: die Backe)"
+ },
+ {
+  "nr": 905,
+  "de": "wann",
+  "pl": "kiedy"
+ },
+ {
+  "nr": 906,
+  "de": "warm (wärmer, am wärmsten)",
+  "pl": "ciepły"
+ },
+ {
+  "nr": 907,
+  "de": "das Warndreieck, -s, -e",
+  "pl": "trójkąt ostrzegawczy (wyposażenie samochodu)"
+ },
+ {
+  "nr": 908,
+  "de": "warten (wartet, wartete, hat gewartet)",
+  "pl": "czekać"
+ },
+ {
+  "nr": 909,
+  "de": "warum",
+  "pl": "dlaczego"
+ },
+ {
+  "nr": 910,
+  "de": "was",
+  "pl": "co; coś (pot.); Weißt du was, ... = Wiesz co, ..."
+ },
+ {
+  "nr": 911,
+  "de": "waschen (wäscht, wusch, hat gewaschen",
+  "pl": "myć; prać (die Unterwäsche = bielizna)"
+ },
+ {
+  "nr": 912,
+  "de": "das Wasser, -s, kein Plural/Wässer",
+  "pl": "woda (das Mineralwasser = woda mineralna) gazowana/niegazowana mit/ohne Kohlensäure"
+ },
+ {
+  "nr": 913,
+  "de": "der Wechsel, -s, -",
+  "pl": "wymiana; der Geldwechsel/die Wechselstube = kantor wymiany walut"
+ },
+ {
+  "nr": 914,
+  "de": "wechseln (wechselt, wechselte, hat gewechselt)",
+  "pl": "wymieniać; rozmieniać (np. pieniądze)"
+ },
+ {
+  "nr": 915,
+  "de": "der Wecker, -s, -",
+  "pl": "budzik"
+ },
+ {
+  "nr": 916,
+  "de": "weder ... noch",
+  "pl": "ani ... ani"
+ },
+ {
+  "nr": 917,
+  "de": "der Weg, -(e)s, -e",
+  "pl": "droga (= ulica itp.)"
+ },
+ {
+  "nr": 918,
+  "de": "weg",
+  "pl": "precz; z drogi"
+ },
+ {
+  "nr": 919,
+  "de": "weggehen (geht weg, ging weg, ist weggegangen)",
+  "pl": "odchodzić"
+ },
+ {
+  "nr": 920,
+  "de": "weich (weicher, am weichsten)",
+  "pl": "miękki; weich/hart gekochte Eier = jajka na miękko/twardo"
+ },
+ {
+  "nr": 921,
+  "de": "(das/die) Weihnachten, -s, -",
+  "pl": "Boże Narodzenie; frohe Weihnachten = wesołych świąt (Bożego Narodzenia)"
+ },
+ {
+  "nr": 922,
+  "de": "weil",
+  "pl": "ponieważ; bo"
+ },
+ {
+  "nr": 923,
+  "de": "der Wein, -(e)s, -e",
+  "pl": "wino"
+ },
+ {
+  "nr": 924,
+  "de": "weinen (weint, weinte, hat geweint)",
+  "pl": "płakać"
+ },
+ {
+  "nr": 925,
+  "de": "weiß (weißer, am weißesten)",
+  "pl": "biały"
+ },
+ {
+  "nr": 926,
+  "de": "weit (weiter, am weitesten)",
+  "pl": "daleki, odległy; długi (np. eine weite Reise = długa podróż/droga); szeroki/obszerny/luźny (np. bluzka)"
+ },
+ {
+  "nr": 927,
+  "de": "welcher, welche, welches",
+  "pl": "który, która, które"
+ },
+ {
+  "nr": 928,
+  "de": "die Welt, -, -en",
+  "pl": "świat"
+ },
+ {
+  "nr": 929,
+  "de": "wenig (weniger, am wenigsten) / minder, am mindesten)",
+  "pl": "mało"
+ },
+ {
+  "nr": 930,
+  "de": "wenige",
+  "pl": "niewiele; mało; kilka; parę"
+ },
+ {
+  "nr": 931,
+  "de": "wenigstens",
+  "pl": "przynajmniej (też: mindestens)"
+ },
+ {
+  "nr": 932,
+  "de": "wenn",
+  "pl": "jeśli, jeżeli; gdy, kiedy"
+ },
+ {
+  "nr": 933,
+  "de": "wer",
+  "pl": "kto"
+ },
+ {
+  "nr": 934,
+  "de": "werden (wird, wurde, ist geworden)",
+  "pl": "stawać się; być (Was willst du werden? = Kim chcesz zostać? / Ich werde Soldat. = Zostanę żołnierzem.)"
+ },
+ {
+  "nr": 935,
+  "de": "werfen (wirft, warf, hat geworfen)",
+  "pl": "rzucać"
+ },
+ {
+  "nr": 936,
+  "de": "der Westen, -s, ohne Plural",
+  "pl": "zachód (kierunek geograficzny); im Westen = na zachodzie"
+ },
+ {
+  "nr": 937,
+  "de": "die Wette, -, -n",
+  "pl": "zakład (kiedy się o coś zakładamy)"
+ },
+ {
+  "nr": 938,
+  "de": "das Wetter, -s, ohne Plural",
+  "pl": "pogoda"
+ },
+ {
+  "nr": 939,
+  "de": "wichtig (wichtiger, am wichtigsten)",
+  "pl": "ważny"
+ },
+ {
+  "nr": 940,
+  "de": "wie",
+  "pl": "jak"
+ },
+ {
+  "nr": 941,
+  "de": "wieder",
+  "pl": "znów, znowu; ponownie (Auf Wiedersehen! = Do widzenia!)"
+ },
+ {
+  "nr": 942,
+  "de": "wiederholen (wiederholt, wiederholte, hat wiederholt)",
+  "pl": "powtarzać"
+ },
+ {
+  "nr": 943,
+  "de": "die Wiese, -, -n",
+  "pl": "łąka"
+ },
+ {
+  "nr": 944,
+  "de": "der Wind, -(e)s, -e",
+  "pl": "wiatr (Es weht ein kalter Wind. = Wieje zimny wiatr.)"
+ },
+ {
+  "nr": 945,
+  "de": "der Winter, -s, -",
+  "pl": "zima (im Winter = w zimie)"
+ },
+ {
+  "nr": 946,
+  "de": "wir",
+  "pl": "my"
+ },
+ {
+  "nr": 947,
+  "de": "wirklich",
+  "pl": "rzeczywiście (też: tatsächlich = faktycznie)"
+ },
+ {
+  "nr": 948,
+  "de": "die Wissenschaft, -, -en",
+  "pl": "nauka (np. medycyna)"
+ },
+ {
+  "nr": 949,
+  "de": "wo",
+  "pl": "gdzie"
+ },
+ {
+  "nr": 950,
+  "de": "die Woche, -, -n",
+  "pl": "tydzień"
+ },
+ {
+  "nr": 951,
+  "de": "wohnen (wohnt, wohnte, hat gewohnt)",
+  "pl": "mieszkać"
+ },
+ {
+  "nr": 952,
+  "de": "die Wohnung, -, -en",
+  "pl": "mieszkanie"
+ },
+ {
+  "nr": 953,
+  "de": "die Wolke, -, -n",
+  "pl": "chmura (die Wolken ziehen auf = nadciągają)"
+ },
+ {
+  "nr": 954,
+  "de": "die Wolle, -, -n",
+  "pl": "wełna"
+ },
+ {
+  "nr": 955,
+  "de": "wollen (will, wollte, hat gewollt)",
+  "pl": "chcieć (ich will = chcę = ostatnie słowa dziewicy)"
+ },
+ {
+  "nr": 956,
+  "de": "das Wort, -(e)s, -e/Wörter",
+  "pl": "słowo/słówko (np. w zeszycie ze słówkami)"
+ },
+ {
+  "nr": 957,
+  "de": "das Wörterbuch, -(e)s, ...bücher",
+  "pl": "słownik (etwas im Wörterbuch nachschlagen = sprawdzić coś w słowniku)"
+ },
+ {
+  "nr": 958,
+  "de": "wünschen (wünscht, wünschte, hat gewünscht)",
+  "pl": "życzyć (Ich wünsche euch alles Gute. = Życzę wam wszystkiego najlepszego.)"
+ },
+ {
+  "nr": 959,
+  "de": "die Wurst, -, Würste",
+  "pl": "kiełbasa (die Blutwurst = kaszanka)"
+ },
+ {
+  "nr": 960,
+  "de": "die Wüste, -, -n",
+  "pl": "pustynia (in der Wüste = na pustyni)"
+ },
+ {
+  "nr": 961,
+  "de": "wütend (wütender, am wütendsten)",
+  "pl": "wściekły; rozwścieczony/wkurzony"
+ },
+ {
+  "nr": 962,
+  "de": "die Zahl, -, -en",
+  "pl": "liczba; cyfra; Kopf oder Zahl? = Orzeł czy reszka?"
+ },
+ {
+  "nr": 963,
+  "de": "zahlen (zahlt, zahlte, hat gezahlt)",
+  "pl": "płacić"
+ },
+ {
+  "nr": 964,
+  "de": "zählen (zählt, zählte, hat gezählt)",
+  "pl": "liczyć (der Stromzähler = licznik energii elektrycznej)"
+ },
+ {
+  "nr": 965,
+  "de": "der Zahn, -(e)s, Zähne",
+  "pl": "ząb (einen Zahn ziehen = wyrwać zęba)"
+ },
+ {
+  "nr": 966,
+  "de": "der Zahnarzt, -(e)s, ...ärzte",
+  "pl": "dentysta (pot. Zahnklempner = stomatołek)"
+ },
+ {
+  "nr": 967,
+  "de": "die Zahnärztin, -, -nen",
+  "pl": "dentystka"
+ },
+ {
+  "nr": 968,
+  "de": "die Zahnbürste, -, -n",
+  "pl": "szczoteczka do zębów"
+ },
+ {
+  "nr": 969,
+  "de": "die Zange, -, -n",
+  "pl": "szczypce; cęgi, obcęgi"
+ },
+ {
+  "nr": 970,
+  "de": "die Zehe, -, -n",
+  "pl": "palec u nogi (także: der Zeh, -s, -en)"
+ },
+ {
+  "nr": 971,
+  "de": "zehn",
+  "pl": "dziesięć"
+ },
+ {
+  "nr": 972,
+  "de": "zeichnen (zeichnet, zeichnete, hat gezeichnet)",
+  "pl": "rysować (die Zeichnung, -, -en = rysunek)"
+ },
+ {
+  "nr": 973,
+  "de": "zeigen (zeigt, zeigte, hat gezeigt)",
+  "pl": "pokazywać; wskazywać"
+ },
+ {
+  "nr": 974,
+  "de": "die Zeit, -, -en",
+  "pl": "czas (Es ist die höchste Zeit. = Najwyższy czas!)"
+ },
+ {
+  "nr": 975,
+  "de": "die Zeitung, -, -en",
+  "pl": "gazeta"
+ },
+ {
+  "nr": 976,
+  "de": "die Zeitschrift, -, -en",
+  "pl": "czasopismo (np. die Wochenzeitschrift = tygodnik)"
+ },
+ {
+  "nr": 977,
+  "de": "das Zentrum, -s, Zentren",
+  "pl": "centrum"
+ },
+ {
+  "nr": 978,
+  "de": "ziehen (zieht, zog, hat gezogen)",
+  "pl": "ciągnąć; wyrwać (np. einen Zahn ziehen)"
+ },
+ {
+  "nr": 979,
+  "de": "das Ziel, -(e)s, -e",
+  "pl": "cel; meta"
+ },
+ {
+  "nr": 980,
+  "de": "die Zigarette, -, -n",
+  "pl": "papieros (też: der Glimmstängel = szlug, szluga)"
+ },
+ {
+  "nr": 981,
+  "de": "das Zimmer, -s, -",
+  "pl": "pokój (das Gästezimmer = pokój gościnny)"
+ },
+ {
+  "nr": 982,
+  "de": "die Zitrone, -, -n",
+  "pl": "cytryna"
+ },
+ {
+  "nr": 983,
+  "de": "der Zoll, -s, Zölle",
+  "pl": "cło; das Zollamt = urząd celny"
+ },
+ {
+  "nr": 984,
+  "de": "zu",
+  "pl": "do; za (np. zu viel = za dużo); w (np. zu Hause = w domu)"
+ },
+ {
+  "nr": 985,
+  "de": "zu viel",
+  "pl": "za dużo"
+ },
+ {
+  "nr": 986,
+  "de": "der Zucker, -s, ohne Plural/...sorten",
+  "pl": "cukier (der Würferlzucker = cukier w kostkach)"
+ },
+ {
+  "nr": 987,
+  "de": "zufällig (zufälliger, am zufälligsten)",
+  "pl": "przypadkowo"
+ },
+ {
+  "nr": 988,
+  "de": "zufrieden (zufriedener, am zufriedensten)",
+  "pl": "zadowolony (mit = z)"
+ },
+ {
+  "nr": 989,
+  "de": "Zug, -(e)s, Züge",
+  "pl": "pociąg; der Durchzug = przeciąg"
+ },
+ {
+  "nr": 990,
+  "de": "die Zukunft, -, ohne Plural/Zukünfte",
+  "pl": "przyszłość"
+ },
+ {
+  "nr": 991,
+  "de": "die Zunge, -, -n",
+  "pl": "język (anatomicznie)"
+ },
+ {
+  "nr": 992,
+  "de": "zurückkommen (kommt zurück, kam zurück, ist zurückgekommen)",
+  "pl": "wracać"
+ },
+ {
+  "nr": 993,
+  "de": "zusammen",
+  "pl": "razem"
+ },
+ {
+  "nr": 994,
+  "de": "zustimmen (stimmt zu, stimmte zu, hat zugestimmt)",
+  "pl": "zgadzać się, akceptować"
+ },
+ {
+  "nr": 995,
+  "de": "zwanzig",
+  "pl": "dwadzieścia"
+ },
+ {
+  "nr": 996,
+  "de": "zwei",
+  "pl": "dwa"
+ },
+ {
+  "nr": 997,
+  "de": "die Zwetsch(g)e/Zwetsch(k)e, -, -n",
+  "pl": "śliwka (węgierka)"
+ },
+ {
+  "nr": 998,
+  "de": "die Zwiebel, -, -n",
+  "pl": "cebula; die Zwiebelsuppe = zupa cebulowa"
+ },
+ {
+  "nr": 999,
+  "de": "zwischen",
+  "pl": "(po)między"
+ },
+ {
+  "nr": 1000,
+  "de": "zwölf",
+  "pl": "dwanaście"
+ }
+]

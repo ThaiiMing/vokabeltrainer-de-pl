@@ -1,0 +1,10 @@
+{
+  "_hinweis": "Manuelle Korrekturen je Eintragsnummer. Gesetzte Felder ersetzen die automatisch erkannten Werte.",
+  "42": { "acceptDe": ["der Arzt", "die Ärztin"] },
+  "154": { "genitive": "der Decke" },
+  "594": { "acceptDe": ["die Nachrichten", "Nachrichten"], "article": "die", "plural": "nur Plural" },
+  "689": { "acceptPl": ["śmietana", "śmietanka"] },
+  "916": { "acceptPl": ["ani ... ani", "ani ani"] },
+  "921": { "acceptDe": ["das Weihnachten", "die Weihnachten", "Weihnachten"], "article": "das", "genitive": "des Weihnachtens", "plural": "die Weihnachten" },
+  "997": { "genitive": "der Zwetschge", "plural": "die Zwetschgen" }
+}
