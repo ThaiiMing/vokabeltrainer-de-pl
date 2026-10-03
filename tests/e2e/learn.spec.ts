@@ -141,3 +141,20 @@ test('Ganze Runde: falsche Karte kommt wieder, Zusammenfassung am Ende', async (
   }
   await expect(page.getByTestId('summary')).toContainText('10 von 11 gewusst');
 });
+
+test('Installations-Hinweis in Safari, ausblendbar und bleibt aus', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.getByTestId('install-hint')).toContainText('Zum Home-Bildschirm');
+  await page.getByTestId('install-hint-dismiss').click();
+  await expect(page.getByTestId('install-hint')).toHaveCount(0);
+  await page.reload();
+  await expect(page.getByTestId('module-a1')).toBeVisible();
+  await expect(page.getByTestId('install-hint')).toHaveCount(0);
+});
+
+test('Kein Installations-Hinweis, wenn als Home-Bildschirm-App gestartet', async ({ page }) => {
+  await page.addInitScript(() => Object.defineProperty(navigator, 'standalone', { value: true }));
+  await page.goto('/');
+  await expect(page.getByTestId('module-a1')).toBeVisible();
+  await expect(page.getByTestId('install-hint')).toHaveCount(0);
+});

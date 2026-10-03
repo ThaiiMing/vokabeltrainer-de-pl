@@ -7,6 +7,46 @@ import { Header, useApp } from './App';
 import { BackupSection } from './extras';
 import { MAX_TEST_SIZE } from './Test';
 
+const HINT_KEY = 'install-hint-dismissed';
+
+/** iPhone/iPad in Safari, aber nicht als Home-Bildschirm-App gestartet. */
+function shouldShowInstallHint(): boolean {
+  const ios = /iPhone|iPad|iPod/.test(navigator.userAgent);
+  const standalone = (navigator as Navigator & { standalone?: boolean }).standalone === true || matchMedia('(display-mode: standalone)').matches;
+  let dismissed = false;
+  try {
+    dismissed = localStorage.getItem(HINT_KEY) === '1';
+  } catch {
+    /* privater Modus – Hinweis einfach zeigen */
+  }
+  return ios && !standalone && !dismissed;
+}
+
+function InstallHint() {
+  const [show, setShow] = useState(shouldShowInstallHint);
+  if (!show) return null;
+  const dismiss = () => {
+    try {
+      localStorage.setItem(HINT_KEY, '1');
+    } catch {
+      /* egal */
+    }
+    setShow(false);
+  };
+  return (
+    <section class="card hint-card" data-testid="install-hint">
+      <b>Tipp: Als App installieren</b>
+      <p>
+        Tippe unten auf <span aria-label="Teilen">Teilen ⬆︎</span> und dann auf <b>„Zum Home-Bildschirm“</b>. So startet die App im Vollbild,
+        funktioniert offline – und Safari löscht deinen Lernstand nicht, wenn du einmal länger nicht lernst.
+      </p>
+      <button class="link" data-testid="install-hint-dismiss" onClick={dismiss}>
+        Ausblenden
+      </button>
+    </section>
+  );
+}
+
 export function Home() {
   const { data, modules, go } = useApp();
   const day = today();
@@ -17,6 +57,7 @@ export function Home() {
   return (
     <main>
       <Header title="Vokabeltrainer" />
+      <InstallHint />
       <section class="stats">
         <div class="stat" data-testid="stat-due">
           <b>{due}</b>

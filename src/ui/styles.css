@@ -214,3 +214,6 @@ form.row button { min-width: 48px; }
 .table th { color: var(--muted); font-weight: 500; }
 
 input { font-family: inherit; }
+
+.hint-card { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 8%, var(--surface)); }
+.hint-card p { margin: 6px 0 0; font-size: 0.95rem; }
