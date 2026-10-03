@@ -4,8 +4,8 @@ import { acceptUserAnswer, blockAnswer, buildTest, emptyCorrection, filterWords,
 import { applyResult, newProgress, today } from '../logic/srs';
 import { recordTest } from '../logic/storage';
 import type { Progress } from '../logic/types';
-import { Header, useApp } from './App';
-import { AnswerInput, HINT_TEXT, promptText } from './Learn';
+import { Header, useApp, useT } from './App';
+import { AnswerInput, promptText } from './Learn';
 
 /** Höchstzahl Fragen, wenn sehr viele Wörter ausgewählt sind. */
 export const MAX_TEST_SIZE = 50;
@@ -21,6 +21,7 @@ interface TestAnswer {
 
 export function Test({ moduleId, letters, onlyDifficult }: { moduleId: string; letters: string[]; onlyDifficult: boolean }) {
   const { data, modules, updateProgress, updateCorrection, updateStats, go } = useApp();
+  const t = useT();
   const { settings } = data;
   const mod = modules.find((m) => m.id === moduleId)!;
   const [day] = useState(today);
@@ -35,8 +36,8 @@ export function Test({ moduleId, letters, onlyDifficult }: { moduleId: string; l
   if (!cards.length) {
     return (
       <main>
-        <Header title="Test" back={back} />
-        <p>Für diese Auswahl gibt es keine Wörter.</p>
+        <Header title={t.test.title} back={back} />
+        <p>{t.learn.empty}</p>
       </main>
     );
   }
@@ -83,12 +84,12 @@ export function Test({ moduleId, letters, onlyDifficult }: { moduleId: string; l
     const card = cards[answers.length];
     return (
       <main>
-        <Header title={`Test ${answers.length + 1}/${cards.length}`} back={back} />
+        <Header title={t.test.titleN(answers.length + 1, cards.length)} back={back} />
         <div class="progress-line">
           <span style={{ width: `${(answers.length / cards.length) * 100}%` }} />
         </div>
         <section class="card prompt" data-testid="prompt" data-word-id={card.word.id} data-ask={card.ask} data-answer={card.answer}>
-          <small class="muted">Übersetze ins {card.answer === 'de' ? 'Deutsche' : 'Polnische'}</small>
+          <small class="muted">{t.translateInto[card.answer]}</small>
           <p class="prompt-text" data-testid="prompt-text">
             {promptText(card.word, card.ask)}
           </p>
@@ -103,37 +104,37 @@ export function Test({ moduleId, letters, onlyDifficult }: { moduleId: string; l
 
   return (
     <main>
-      <Header title="Testergebnis" back={back} />
+      <Header title={t.test.result} back={back} />
       <div class="summary" data-testid="test-result">
         <p class={`big ${percent >= 80 ? 'good-text' : percent >= 50 ? 'almost-text' : 'bad-text'}`} data-testid="test-percent">
           {percent} %
         </p>
         <p>
-          {correctCount} von {answers.length} richtig
+          {t.test.ofCorrect(correctCount, answers.length)}
         </p>
       </div>
-      <h2>Deine Antworten</h2>
+      <h2>{t.test.answers}</h2>
       <ul class="result-list">
         {ordered.map(({ a, i }) => (
           <li key={i} class={a.counted ? 'correct' : 'wrong'} data-testid="result-item" data-verdict={a.counted ? 'correct' : 'wrong'}>
             <div class="row between">
               <b>{promptText(a.card.word, a.card.ask)}</b>
-              <span aria-label={a.counted ? 'richtig' : 'falsch'}>{a.counted ? '✓' : '✗'}</span>
+              <span aria-label={a.counted ? t.test.right : t.test.wrong}>{a.counted ? '✓' : '✗'}</span>
             </div>
             <p>
-              Deine Antwort: {a.input}
-              {!a.corrected && a.result.hint && <span class="muted"> ({HINT_TEXT[a.result.hint]})</span>}
+              {t.learn.yourAnswer} {a.input}
+              {!a.corrected && a.result.hint && <span class="muted"> ({t.hint[a.result.hint]})</span>}
             </p>
             {!a.counted && (
               <p>
-                Richtig: <b>{acceptedAnswers(a.card.word, a.card.answer, data.corrections[a.card.word.id]).join(' / ')}</b>
+                {t.learn.correctIs} <b>{acceptedAnswers(a.card.word, a.card.answer, data.corrections[a.card.word.id]).join(' / ')}</b>
               </p>
             )}
             {a.corrected ? (
-              <p class="muted">Korrigiert</p>
+              <p class="muted">{t.test.corrected}</p>
             ) : (
               <button class="link" data-testid="flip-result" onClick={() => flip(i)}>
-                {a.counted ? 'War doch falsch' : 'Meine Antwort war richtig'}
+                {a.counted ? t.learn.markWrong : t.learn.markRight}
               </button>
             )}
           </li>
@@ -141,10 +142,10 @@ export function Test({ moduleId, letters, onlyDifficult }: { moduleId: string; l
       </ul>
       <div class="actions">
         <button class="primary" data-testid="test-again" onClick={() => go({ name: 'test', moduleId, letters, onlyDifficult })}>
-          Test wiederholen
+          {t.test.repeat}
         </button>
         <button data-testid="to-module" onClick={() => go(back)}>
-          Zur Übersicht
+          {t.learn.toOverview}
         </button>
       </div>
     </main>

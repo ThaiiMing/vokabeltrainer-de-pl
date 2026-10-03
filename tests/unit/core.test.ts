@@ -208,15 +208,32 @@ describe('Speicher, Statistik, Backup', () => {
   });
 
   it('Backup: ungültige Dateien werden verständlich abgelehnt', () => {
-    expect(() => parseBackup('kein json')).toThrow(BackupError);
-    expect(() => parseBackup('{"app":"andere"}')).toThrow('kein Backup dieser App');
-    expect(() => parseBackup('{"app":"vokabel-app","version":99}')).toThrow('neueren');
-    expect(() => parseBackup('{"app":"vokabel-app","version":1}')).toThrow('unvollständig');
+    const code = (json: string) => {
+      try {
+        parseBackup(json);
+      } catch (e) {
+        expect(e).toBeInstanceOf(BackupError);
+        return (e as BackupError).code;
+      }
+    };
+    expect(code('kein json')).toBe('not-json');
+    expect(code('{"app":"andere"}')).toBe('wrong-app');
+    expect(code('{"app":"vokabel-app","version":99}')).toBe('too-new');
+    expect(code('{"app":"vokabel-app","version":1}')).toBe('incomplete');
   });
 
   it('Korrekturen-Export enthält Nummer und deutsches Wort', () => {
     const w = mod.words[0];
     const json = JSON.parse(exportCorrections({ [w.id]: acceptUserAnswer(emptyCorrection(w.id), 'pl', 'wieczorek') }, mod.words));
     expect(json.corrections[0]).toMatchObject({ nr: 1, de: w.de, addPl: ['wieczorek'] });
+  });
+});
+
+describe('Polnische Mehrzahl', () => {
+  it.each([
+    [1, 'słowo'], [2, 'słowa'], [4, 'słowa'], [5, 'słów'], [12, 'słów'], [14, 'słów'], [22, 'słowa'], [25, 'słów'], [112, 'słów'], [1000, 'słów'],
+  ])('%i → %s', async (n, form) => {
+    const { plPlural } = await import('../../src/ui/i18n');
+    expect(plPlural(n, 'słowo', 'słowa', 'słów')).toBe(form);
   });
 });

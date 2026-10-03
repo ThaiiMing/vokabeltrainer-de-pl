@@ -12,9 +12,9 @@ export default defineConfig({
       includeAssets: ['icons/*.png'],
       workbox: { globPatterns: ['**/*.{js,css,html,json,png,svg}'], maximumFileSizeToCacheInBytes: 5_000_000 },
       manifest: {
-        name: 'Vokabeltrainer Deutsch',
+        name: 'German Vocabulary Trainer',
         short_name: 'Vokabeln',
-        lang: 'de',
+        lang: 'en',
         display: 'standalone',
         start_url: './',
         background_color: '#ffffff',

@@ -24,7 +24,7 @@ test('Test einer Kategorie: Ergebnis, Korrektur, Verlauf in der Statistik', asyn
 
   await first.getByTestId('flip-result').click();
   await expect(page.getByTestId('test-percent')).toHaveText('100 %');
-  await expect(first).toContainText('Korrigiert');
+  await expect(first).toContainText('Corrected');
   await expect
     .poll(async () => (await readDb<{ testResults: { correct: number }[] }>(page, 'stats'))?.testResults?.[0]?.correct)
     .toBe(3);
@@ -41,7 +41,7 @@ test('Test einer Kategorie: Ergebnis, Korrektur, Verlauf in der Statistik', asyn
 test('Test: Tippfehler zählt im Test als falsch', async ({ page }) => {
   await page.goto('/');
   await page.getByTestId('nav-settings').click();
-  await page.getByTestId('set-direction').getByRole('button', { name: 'Polnisch → Deutsch' }).click();
+  await page.getByTestId('set-direction').getByRole('button', { name: 'Polish → German' }).click();
   await page.getByTestId('back').click();
   await start(page, 'C', 'test');
   let typoDone = false;
@@ -55,7 +55,7 @@ test('Test: Tippfehler zählt im Test als falsch', async ({ page }) => {
     await page.getByTestId('check').click();
   }
   await expect(page.getByTestId('test-percent')).toHaveText('67 %');
-  await expect(page.getByTestId('result-item').first()).toContainText('Kleiner Tippfehler');
+  await expect(page.getByTestId('result-item').first()).toContainText('Small typo');
 });
 
 test('Test wiederholen startet einen neuen Test', async ({ page }) => {
@@ -73,12 +73,12 @@ test('Wortliste: Suche ohne Sonderzeichen, Antwort hinzufügen und wieder entfer
   await page.goto('/');
   await page.getByTestId('module-a1').click();
   await page.getByTestId('open-words').click();
-  await expect(page.getByTestId('word-count')).toHaveText('1000 Wörter');
+  await expect(page.getByTestId('word-count')).toHaveText('1000 words');
   await page.getByTestId('search').fill('wieczor');
   await expect(page.getByTestId('word-row').first()).toContainText('der Abend');
   await page.getByTestId('word-row').first().getByRole('button').click();
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Nr. 1');
-  await expect(page.getByTestId('word-progress')).toHaveText('Noch nicht geübt');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('No. 1');
+  await expect(page.getByTestId('word-progress')).toHaveText('Not practised yet');
 
   await page.getByTestId('add-pl').fill('wieczorek');
   await page.getByTestId('add-pl-submit').click();
@@ -86,11 +86,11 @@ test('Wortliste: Suche ohne Sonderzeichen, Antwort hinzufügen und wieder entfer
   const id = words[0].id;
   await expect.poll(async () => (await readDb<Record<string, { addPl: string[] }>>(page, 'corrections'))?.[id]?.addPl).toEqual(['wieczorek']);
 
-  await page.getByTestId('editor-pl').getByRole('button', { name: 'Entfernen' }).click();
+  await page.getByTestId('editor-pl').getByRole('button', { name: 'Remove' }).click();
   await expect(page.getByTestId('editor-pl').getByTestId('added-answer')).toHaveCount(0);
 
-  await page.getByTestId('editor-de').getByRole('button', { name: 'Nicht zulassen' }).click();
-  await expect(page.getByTestId('editor-de').getByRole('button', { name: 'Wieder zulassen' })).toBeVisible();
+  await page.getByTestId('editor-de').getByRole('button', { name: 'Don’t accept' }).click();
+  await expect(page.getByTestId('editor-de').getByRole('button', { name: 'Accept again' })).toBeVisible();
 });
 
 test('Backup speichern und auf einem „neuen Gerät“ wieder laden', async ({ page, browser }, info) => {
@@ -114,15 +114,15 @@ test('Backup speichern und auf einem „neuen Gerät“ wieder laden', async ({ 
   // Neues Gerät simulieren: frisches Browserprofil ohne Daten, dann Backup einspielen
   const fresh = await (await browser.newContext({ ...info.project.use, serviceWorkers: 'block' })).newPage();
   await fresh.goto('/');
-  await expect(fresh.getByTestId('module-a1-summary')).toContainText('0 geübt');
+  await expect(fresh.getByTestId('module-a1-summary')).toContainText('0 practised');
   await fresh.getByTestId('nav-settings').click();
   fresh.once('dialog', (d) => d.accept());
   await fresh.getByTestId('import-backup').setInputFiles(file);
-  await expect(fresh.getByTestId('backup-message')).toHaveText('Backup geladen.');
+  await expect(fresh.getByTestId('backup-message')).toHaveText('Backup loaded.');
   await fresh.getByTestId('back').click();
-  await expect(fresh.getByTestId('module-a1-summary')).toContainText('1 geübt');
+  await expect(fresh.getByTestId('module-a1-summary')).toContainText('1 practised');
   await fresh.reload();
-  await expect(fresh.getByTestId('module-a1-summary')).toContainText('1 geübt');
+  await expect(fresh.getByTestId('module-a1-summary')).toContainText('1 practised');
 });
 
 test('Ungültiges Backup wird mit Meldung abgelehnt', async ({ page }) => {
@@ -130,7 +130,7 @@ test('Ungültiges Backup wird mit Meldung abgelehnt', async ({ page }) => {
   await page.getByTestId('nav-settings').click();
   page.once('dialog', (d) => d.accept());
   await page.getByTestId('import-backup').setInputFiles({ name: 'x.json', mimeType: 'application/json', buffer: Buffer.from('{"foo":1}') });
-  await expect(page.getByTestId('backup-message')).toHaveText('Die Datei ist kein Backup dieser App.');
+  await expect(page.getByTestId('backup-message')).toHaveText('This file is not a backup of this app.');
 });
 
 test('Vorlesen: Knopf und automatisches Vorlesen nutzen die richtige Sprache', async ({ page }) => {
@@ -149,7 +149,7 @@ test('Vorlesen: Knopf und automatisches Vorlesen nutzen die richtige Sprache', a
   });
   await page.goto('/');
   await page.getByTestId('nav-settings').click();
-  await page.getByTestId('set-direction').getByRole('button', { name: 'Deutsch → Polnisch' }).click();
+  await page.getByTestId('set-direction').getByRole('button', { name: 'German → Polish' }).click();
   await page.getByTestId('set-audio').check();
   await page.getByTestId('back').click();
   await start(page, 'A');

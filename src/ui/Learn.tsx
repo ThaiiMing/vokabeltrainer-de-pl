@@ -1,20 +1,11 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
-import { acceptedAnswers, checkAnswer, type CheckResult, type Hint } from '../logic/answer';
+import { acceptedAnswers, checkAnswer, type CheckResult } from '../logic/answer';
 import { acceptUserAnswer, blockAnswer, buildLearnQueue, emptyCorrection, filterWords, requeue, type Card } from '../logic/session';
 import { applyResult, isDifficult, newProgress, today, toggleDifficult } from '../logic/srs';
 import type { Lang, Progress, Word } from '../logic/types';
-import { Header, useApp } from './App';
+import { Header, useApp, useT } from './App';
+import type { Strings } from './i18n';
 
-export const HINT_TEXT: Record<Hint, string> = {
-  'article-missing': 'Artikel fehlt',
-  'wrong-article': 'Falscher Artikel',
-  eszett: 'Achte auf „ß“',
-  diacritics: 'Achte auf die polnischen Sonderzeichen',
-  typo: 'Kleiner Tippfehler',
-  'sich-missing': '„sich“ fehlt',
-};
-const VERDICT_TEXT = { correct: 'Richtig', almost: 'Fast richtig', wrong: 'Falsch' };
-const LANG_NAME: Record<Lang, string> = { de: 'Deutsch', pl: 'Polnisch' };
 const CHARS: Record<Lang, string[]> = { de: ['ä', 'ö', 'ü', 'ß', 'Ä', 'Ö', 'Ü'], pl: ['ą', 'ć', 'ę', 'ł', 'ń', 'ó', 'ś', 'ź', 'ż'] };
 
 /** Was auf der Vorderseite gezeigt wird. Polnisch ohne Klammer-Hinweise (die enthalten oft das deutsche Wort). */
@@ -32,15 +23,20 @@ export function speak(w: Word, lang: Lang) {
 }
 
 export function SpeakButton({ word, lang }: { word: Word; lang: Lang }) {
+  const t = useT();
   return (
-    <button class="speak" type="button" aria-label={`Vorlesen (${LANG_NAME[lang]})`} data-testid={`speak-${lang}`} onClick={() => speak(word, lang)}>
+    <button class="speak" type="button" aria-label={t.learn.speak(t.langName[lang])} data-testid={`speak-${lang}`} onClick={() => speak(word, lang)}>
       {'\u{1F50A}︎'}
     </button>
   );
 }
 
 /** Deutscher Eintrag mit farbigem Artikel, Genitiv, Plural, Formen und polnischem Original. */
+/** Plural-Angabe übersetzen ("kein Plural"/"nur Plural" stammen aus der deutschen Vorlage). */
+const pluralText = (p: string, t: Strings) => (p === 'kein Plural' ? t.details.noPlural : p === 'nur Plural' ? t.details.onlyPlural : p);
+
 export function WordDetails({ word }: { word: Word }) {
+  const t = useT();
   const m = /^(der|die|das)(\/(der|die|das))? (.*)$/.exec(word.de);
   return (
     <div class="details" data-testid="details">
@@ -56,9 +52,17 @@ export function WordDetails({ word }: { word: Word }) {
       </p>
       {(word.genitive || word.plural) && (
         <p class="muted">
-          {word.genitive && <>Genitiv: {word.genitive}</>}
+          {word.genitive && (
+            <>
+              {t.details.genitive}: {word.genitive}
+            </>
+          )}
           {word.genitive && word.plural && ' · '}
-          {word.plural && <>Plural: {word.plural}</>}
+          {word.plural && (
+            <>
+              {t.details.plural}: {pluralText(word.plural, t)}
+            </>
+          )}
         </p>
       )}
       {word.forms && <p class="muted">{word.forms.join(' · ')}</p>}
@@ -84,13 +88,14 @@ function CharBar({ lang, onChar }: { lang: Lang; onChar(c: string): void }) {
 
 export function StarButton({ word }: { word: Word }) {
   const { data, updateProgress } = useApp();
+  const t = useT();
   const p = data.progress[word.id];
   const on = isDifficult(p);
   return (
     <button
       class={`star${on ? ' on' : ''}`}
       aria-pressed={on}
-      aria-label={on ? 'Markierung „schwierig“ entfernen' : 'Als schwierig markieren'}
+      aria-label={on ? t.learn.starOff : t.learn.starOn}
       data-testid="star"
       onClick={() => updateProgress(toggleDifficult(p ?? newProgress(word.id, today())))}
     >
@@ -101,6 +106,7 @@ export function StarButton({ word }: { word: Word }) {
 
 /** Eingabefeld mit Zeichenleiste; übergibt den Text beim Absenden. */
 export function AnswerInput({ lang, onSubmit, disabled }: { lang: Lang; onSubmit(v: string): void; disabled?: boolean }) {
+  const t = useT();
   const [value, setValue] = useState('');
   const ref = useRef<HTMLInputElement>(null);
   const insert = (c: string) => {
@@ -126,7 +132,7 @@ export function AnswerInput({ lang, onSubmit, disabled }: { lang: Lang; onSubmit
         lang={lang}
         value={value}
         disabled={disabled}
-        placeholder={`Antwort auf ${LANG_NAME[lang]}`}
+        placeholder={t.answerIn[lang]}
         autoComplete="off"
         autoCapitalize="off"
         autoCorrect="off"
@@ -136,7 +142,7 @@ export function AnswerInput({ lang, onSubmit, disabled }: { lang: Lang; onSubmit
       />
       <CharBar lang={lang} onChar={insert} />
       <button class="primary" data-testid="check" disabled={disabled || !value.trim()}>
-        Prüfen
+        {t.learn.check}
       </button>
     </form>
   );
@@ -144,17 +150,18 @@ export function AnswerInput({ lang, onSubmit, disabled }: { lang: Lang; onSubmit
 
 export function Feedback({ result, input, card }: { result: CheckResult; input: string; card: Card }) {
   const { data } = useApp();
+  const t = useT();
   return (
     <div class={`feedback ${result.verdict}`} data-testid="feedback" data-verdict={result.verdict}>
       <p class="verdict" data-testid="verdict">
-        {VERDICT_TEXT[result.verdict]}
-        {result.hint && <span class="hint"> – {HINT_TEXT[result.hint]}</span>}
+        {t.verdict[result.verdict]}
+        {result.hint && <span class="hint"> – {t.hint[result.hint]}</span>}
       </p>
       <p>
-        Deine Antwort: <b>{input}</b>
+        {t.learn.yourAnswer} <b>{input}</b>
       </p>
       <p>
-        Richtig ist: <b data-testid="expected">{acceptedAnswers(card.word, card.answer, data.corrections[card.word.id]).join(' / ')}</b>
+        {t.learn.correctIs} <b data-testid="expected">{acceptedAnswers(card.word, card.answer, data.corrections[card.word.id]).join(' / ')}</b>
       </p>
     </div>
   );
@@ -170,6 +177,7 @@ interface Answered {
 
 export function Learn({ moduleId, letters, onlyDifficult, onlyDue }: { moduleId: string; letters: string[]; onlyDifficult: boolean; onlyDue: boolean }) {
   const { data, modules, updateProgress, updateCorrection, go } = useApp();
+  const t = useT();
   const { settings } = data;
   const mod = modules.find((m) => m.id === moduleId)!;
   const [day] = useState(today);
@@ -190,8 +198,8 @@ export function Learn({ moduleId, letters, onlyDifficult, onlyDue }: { moduleId:
   if (!queue.length) {
     return (
       <main>
-        <Header title="Lernen" back={back} />
-        <p>Für diese Auswahl gibt es keine Wörter.</p>
+        <Header title={t.learn.title} back={back} />
+        <p>{t.learn.empty}</p>
       </main>
     );
   }
@@ -199,17 +207,17 @@ export function Learn({ moduleId, letters, onlyDifficult, onlyDue }: { moduleId:
   if (index >= queue.length) {
     return (
       <main>
-        <Header title="Runde beendet" back={back} />
+        <Header title={t.learn.done} back={back} />
         <div class="summary" data-testid="summary">
           <p class="big">
-            {tally.right} von {tally.total} gewusst
+            {t.learn.knownOf(tally.right, tally.total)}
           </p>
           <div class="actions">
             <button class="primary" data-testid="again" onClick={() => go({ name: 'learn', moduleId, letters, onlyDifficult, onlyDue: false })}>
-              Neue Runde
+              {t.learn.again}
             </button>
             <button data-testid="to-module" onClick={() => go(back)}>
-              Zur Übersicht
+              {t.learn.toOverview}
             </button>
           </div>
         </div>
@@ -224,7 +232,7 @@ export function Learn({ moduleId, letters, onlyDifficult, onlyDue }: { moduleId:
     const prev = data.progress[word.id] ?? newProgress(word.id, day);
     updateProgress(applyResult(prev, counted, day));
     setAnswered({ input, result, counted, prev, corrected: false });
-    setTally((t) => ({ right: t.right + (counted ? 1 : 0), total: t.total + 1 }));
+    setTally((x) => ({ right: x.right + (counted ? 1 : 0), total: x.total + 1 }));
   };
 
   const submit = (input: string) => {
@@ -246,7 +254,7 @@ export function Learn({ moduleId, letters, onlyDifficult, onlyDue }: { moduleId:
       updateCorrection(counted ? acceptUserAnswer(c, card.answer, answered.input) : blockAnswer(c, card.answer, answered.input));
     }
     updateProgress(applyResult(answered.prev, counted, day));
-    setTally((t) => ({ ...t, right: t.right + (counted ? 1 : -1) }));
+    setTally((x) => ({ ...x, right: x.right + (counted ? 1 : -1) }));
     setAnswered({ ...answered, counted, corrected: true });
   };
 
@@ -261,14 +269,14 @@ export function Learn({ moduleId, letters, onlyDifficult, onlyDue }: { moduleId:
 
   return (
     <main>
-      <Header title={`Lernen ${index + 1}/${queue.length}`} back={back} />
+      <Header title={t.learn.titleN(index + 1, queue.length)} back={back} />
       <div class="progress-line">
         <span style={{ width: `${(index / queue.length) * 100}%` }} />
       </div>
       <section class="card prompt" data-testid="prompt" data-word-id={word.id} data-ask={card.ask} data-answer={card.answer}>
         <div class="row between">
           <small class="muted">
-            {LANG_NAME[card.ask]} → {LANG_NAME[card.answer]}
+            {t.langName[card.ask]} → {t.langName[card.answer]}
           </small>
           <span class="row">
             <SpeakButton word={word} lang={card.ask} />
@@ -284,7 +292,7 @@ export function Learn({ moduleId, letters, onlyDifficult, onlyDue }: { moduleId:
 
       {!writeMode && !answered && !flipped && (
         <button class="primary" data-testid="flip" onClick={() => setFlipped(true)}>
-          Umdrehen
+          {t.learn.flip}
         </button>
       )}
       {!writeMode && !answered && flipped && (
@@ -292,10 +300,10 @@ export function Learn({ moduleId, letters, onlyDifficult, onlyDue }: { moduleId:
           <WordDetails word={word} />
           <div class="actions two">
             <button class="bad" data-testid="unknown" onClick={() => record(false)}>
-              Nicht gewusst
+              {t.learn.unknown}
             </button>
             <button class="good" data-testid="known" onClick={() => record(true)}>
-              Gewusst
+              {t.learn.known}
             </button>
           </div>
         </>
@@ -311,19 +319,21 @@ export function Learn({ moduleId, letters, onlyDifficult, onlyDue }: { moduleId:
             />
           ) : (
             <p class={`verdict ${answered.counted ? 'correct' : 'wrong'}`} data-testid="verdict">
-              {answered.counted ? 'Gewusst' : 'Nicht gewusst'}
+              {answered.counted ? t.learn.known : t.learn.unknown}
             </p>
           )}
-          {answered.corrected && <p class="muted" data-testid="corrected">Korrigiert – wird ab jetzt so gewertet.</p>}
+          {answered.corrected && <p class="muted" data-testid="corrected">
+              {t.learn.corrected}
+            </p>}
           <WordDetails word={word} />
           <div class="actions">
             {!answered.corrected && (
               <button class="link" data-testid="correct-verdict" onClick={flipVerdict}>
-                {answered.counted ? 'War doch falsch' : answered.input !== undefined ? 'Meine Antwort war richtig' : 'Doch gewusst'}
+                {answered.counted ? t.learn.markWrong : answered.input !== undefined ? t.learn.markRight : t.learn.markKnown}
               </button>
             )}
             <button class="primary" data-testid="next" autoFocus onClick={next}>
-              Weiter
+              {t.learn.next}
             </button>
           </div>
         </>

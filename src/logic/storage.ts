@@ -93,20 +93,27 @@ export function exportCorrections(corrections: AppData['corrections'], words: { 
   return JSON.stringify({ app: 'vokabel-app', type: 'corrections', corrections: list }, null, 2);
 }
 
-export class BackupError extends Error {}
+export type BackupErrorCode = 'not-json' | 'wrong-app' | 'too-new' | 'incomplete';
+
+/** Fehler beim Einlesen eines Backups; `code` wird in der Oberfläche übersetzt. */
+export class BackupError extends Error {
+  constructor(public code: BackupErrorCode) {
+    super(`Invalid backup: ${code}`);
+  }
+}
 
 export function parseBackup(json: string): AppData {
   let raw: unknown;
   try {
     raw = JSON.parse(json);
   } catch {
-    throw new BackupError('Die Datei ist kein gültiges Backup (kein JSON).');
+    throw new BackupError('not-json');
   }
   const r = raw as Partial<AppData> & { app?: string; version?: number };
-  if (r?.app !== 'vokabel-app' || typeof r.version !== 'number') throw new BackupError('Die Datei ist kein Backup dieser App.');
-  if (r.version > BACKUP_VERSION) throw new BackupError('Das Backup stammt aus einer neueren App-Version.');
+  if (r?.app !== 'vokabel-app' || typeof r.version !== 'number') throw new BackupError('wrong-app');
+  if (r.version > BACKUP_VERSION) throw new BackupError('too-new');
   const isObj = (x: unknown) => typeof x === 'object' && x !== null && !Array.isArray(x);
-  if (!isObj(r.progress) || !isObj(r.corrections)) throw new BackupError('Das Backup ist unvollständig.');
+  if (!isObj(r.progress) || !isObj(r.corrections)) throw new BackupError('incomplete');
   return {
     progress: r.progress!,
     settings: { ...DEFAULT_SETTINGS, ...r.settings },

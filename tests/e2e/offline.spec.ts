@@ -35,7 +35,7 @@ test('App startet und funktioniert offline', async ({ page, context, browserName
 
   await context.setOffline(true);
   await page.reload();
-  await expect(page.getByTestId('module-a1-summary')).toContainText('1000 Wörter');
+  await expect(page.getByTestId('module-a1-summary')).toContainText('1000 words');
   await page.getByTestId('module-a1').click();
   await page.getByTestId('letter-B').click();
   await page.getByTestId('start-learn').click();
@@ -46,7 +46,7 @@ test('Manifest und Icons für den Home-Bildschirm sind erreichbar', async ({ pag
   await page.goto('/');
   const manifestHref = await page.locator('link[rel="manifest"]').getAttribute('href');
   const manifest = await (await request.get(manifestHref!)).json();
-  expect(manifest).toMatchObject({ short_name: 'Vokabeln', display: 'standalone', lang: 'de' });
+  expect(manifest).toMatchObject({ short_name: 'Vokabeln', display: 'standalone', lang: 'en' });
   for (const icon of manifest.icons) expect((await request.get(icon.src)).status()).toBe(200);
   const touch = await page.locator('link[rel="apple-touch-icon"]').getAttribute('href');
   expect((await request.get(touch!)).headers()['content-type']).toContain('image/png');

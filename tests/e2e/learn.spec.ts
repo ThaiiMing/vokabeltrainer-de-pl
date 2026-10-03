@@ -6,9 +6,9 @@ test.use({ serviceWorkers: 'block' });
 test('Startseite zeigt Modul und Statistik', async ({ page }) => {
   await page.goto('/');
   await expect(page.getByTestId('module-a1')).toContainText('Deutsch A1');
-  await expect(page.getByTestId('module-a1-summary')).toContainText('1000 Wörter · 0 geübt');
+  await expect(page.getByTestId('module-a1-summary')).toContainText('1000 words · 0 practised');
   await expect(page.getByTestId('stat-streak')).toContainText('0');
-  await expect(page.getByText('Wortliste: Marcin Perliński')).toBeVisible();
+  await expect(page.getByText('Word list: Marcin Perliński')).toBeVisible();
 });
 
 test('Kategorien sind alphabetisch und auswählbar', async ({ page }) => {
@@ -19,9 +19,9 @@ test('Kategorien sind alphabetisch und auswählbar', async ({ page }) => {
   expect(letters).toHaveLength(23);
   await page.getByTestId('letter-C').click();
   await expect(page.getByTestId('letter-C')).toHaveAttribute('aria-pressed', 'true');
-  await expect(page.getByTestId('start-learn')).toHaveText('Lernen (3 Wörter)');
+  await expect(page.getByTestId('start-learn')).toHaveText('Learn (3 words)');
   await page.getByTestId('letter-A').click();
-  await expect(page.getByTestId('start-learn')).toHaveText('Lernen (59 Wörter)');
+  await expect(page.getByTestId('start-learn')).toHaveText('Learn (59 words)');
 });
 
 test('Schreiben: richtige Antwort wird erkannt, Details werden gezeigt', async ({ page }) => {
@@ -29,7 +29,7 @@ test('Schreiben: richtige Antwort wird erkannt, Details werden gezeigt', async (
   const { answer } = await currentAnswer(page);
   await page.getByTestId('answer-input').fill(answer);
   await page.getByTestId('check').click();
-  await expect(page.getByTestId('verdict')).toHaveText('Richtig');
+  await expect(page.getByTestId('verdict')).toHaveText('Correct');
   await expect(page.getByTestId('details')).toBeVisible();
   await page.getByTestId('next').click();
   await expect(page.getByTestId('answer-input')).toHaveValue('');
@@ -48,9 +48,9 @@ test('Fehlbewertung korrigieren: wird gespeichert und bleibt nach Neuladen', asy
   const { id, lang } = await currentAnswer(page);
   await page.getByTestId('answer-input').fill('meinsynonym');
   await page.getByTestId('check').click();
-  await expect(page.getByTestId('verdict')).toHaveText('Falsch');
+  await expect(page.getByTestId('verdict')).toHaveText('Wrong');
   await page.getByTestId('correct-verdict').click();
-  await expect(page.getByTestId('verdict')).toHaveText('Richtig');
+  await expect(page.getByTestId('verdict')).toHaveText('Correct');
   await expect(page.getByTestId('corrected')).toBeVisible();
   await expect(page.getByTestId('expected')).toContainText('meinsynonym');
 
@@ -63,7 +63,7 @@ test('Fehlbewertung korrigieren: wird gespeichert und bleibt nach Neuladen', asy
   expect(corrections[id][lang === 'de' ? 'addDe' : 'addPl']).toEqual(['meinsynonym']);
   const progress = await readDb<Record<string, { box: number; correct: number; wrong: number }>>(page, 'progress');
   expect(progress[id]).toMatchObject({ box: 2, correct: 1, wrong: 0 });
-  await expect(page.getByTestId('module-a1-summary')).toContainText('1 geübt');
+  await expect(page.getByTestId('module-a1-summary')).toContainText('1 practised');
   await expect(page.getByTestId('stat-streak')).toContainText('1');
 });
 
@@ -73,7 +73,7 @@ test('"War doch falsch" sperrt eine falsch akzeptierte Antwort', async ({ page }
   await page.getByTestId('answer-input').fill(answer);
   await page.getByTestId('check').click();
   await page.getByTestId('correct-verdict').click();
-  await expect(page.getByTestId('verdict')).toHaveText('Falsch');
+  await expect(page.getByTestId('verdict')).toHaveText('Wrong');
   const corrections = await readDb<Record<string, { blockDe: string[]; blockPl: string[] }>>(page, 'corrections');
   expect(corrections[id][lang === 'de' ? 'blockDe' : 'blockPl']).toEqual([answer]);
 });
@@ -81,22 +81,22 @@ test('"War doch falsch" sperrt eine falsch akzeptierte Antwort', async ({ page }
 test('Karteikarte: umdrehen und selbst bewerten', async ({ page }) => {
   await page.goto('/');
   await page.getByTestId('nav-settings').click();
-  await page.getByTestId('set-learnmode').getByRole('button', { name: 'Karteikarte' }).click();
+  await page.getByTestId('set-learnmode').getByRole('button', { name: 'Flashcard' }).click();
   await page.getByTestId('back').click();
   await openLetter(page);
   await expect(page.getByTestId('answer-input')).toHaveCount(0);
   await page.getByTestId('flip').click();
   await expect(page.getByTestId('details')).toBeVisible();
   await page.getByTestId('known').click();
-  await expect(page.getByTestId('verdict')).toHaveText('Gewusst');
+  await expect(page.getByTestId('verdict')).toHaveText('Knew it');
   await page.getByTestId('correct-verdict').click();
-  await expect(page.getByTestId('verdict')).toHaveText('Nicht gewusst');
+  await expect(page.getByTestId('verdict')).toHaveText('Didn’t know');
 });
 
 test('Richtung einstellbar: nur Deutsch → Polnisch', async ({ page }) => {
   await page.goto('/');
   await page.getByTestId('nav-settings').click();
-  await page.getByTestId('set-direction').getByRole('button', { name: 'Deutsch → Polnisch' }).click();
+  await page.getByTestId('set-direction').getByRole('button', { name: 'German → Polish' }).click();
   await page.getByTestId('back').click();
   await openLetter(page);
   for (let i = 0; i < 5; i++) {
@@ -113,9 +113,9 @@ test('Schwierig markieren ★ und gezielt üben', async ({ page }) => {
   await page.getByTestId('star').click();
   await expect(page.getByTestId('star')).toHaveAttribute('aria-pressed', 'true');
   await page.getByTestId('back').click();
-  await expect(page.getByText('Nur schwierige Wörter ★ (1)')).toBeVisible();
+  await expect(page.getByText('Only difficult words ★ (1)')).toBeVisible();
   await page.getByTestId('only-difficult').check();
-  await expect(page.getByTestId('start-learn')).toHaveText('Lernen (1 Wörter)');
+  await expect(page.getByTestId('start-learn')).toHaveText('Learn (1 word)');
   await page.getByTestId('start-learn').click();
   await expect(page.getByTestId('prompt')).toHaveAttribute('data-word-id', id);
 });
@@ -126,12 +126,12 @@ test('Ganze Runde: falsche Karte kommt wieder, Zusammenfassung am Ende', async (
   await page.getByTestId('set-size').getByRole('button', { name: '10', exact: true }).click();
   await page.getByTestId('back').click();
   await openLetter(page, 'B');
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Lernen 1/10');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Learn 1/10');
   const first = await currentAnswer(page);
   await page.getByTestId('answer-input').fill('völlig falsch');
   await page.getByTestId('check').click();
   await page.getByTestId('next').click();
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Lernen 2/11');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Learn 2/11');
   for (let i = 0; i < 10; i++) {
     const { id, answer } = await currentAnswer(page);
     if (i === 3) expect(id).toBe(first.id); // nach 3 Karten wieder dran
@@ -139,12 +139,12 @@ test('Ganze Runde: falsche Karte kommt wieder, Zusammenfassung am Ende', async (
     await page.getByTestId('check').click();
     await page.getByTestId('next').click();
   }
-  await expect(page.getByTestId('summary')).toContainText('10 von 11 gewusst');
+  await expect(page.getByTestId('summary')).toContainText('10 of 11 known');
 });
 
 test('Installations-Hinweis in Safari, ausblendbar und bleibt aus', async ({ page }) => {
   await page.goto('/');
-  await expect(page.getByTestId('install-hint')).toContainText('Zum Home-Bildschirm');
+  await expect(page.getByTestId('install-hint')).toContainText('Add to Home Screen');
   await page.getByTestId('install-hint-dismiss').click();
   await expect(page.getByTestId('install-hint')).toHaveCount(0);
   await page.reload();
@@ -157,4 +157,29 @@ test('Kein Installations-Hinweis, wenn als Home-Bildschirm-App gestartet', async
   await page.goto('/');
   await expect(page.getByTestId('module-a1')).toBeVisible();
   await expect(page.getByTestId('install-hint')).toHaveCount(0);
+});
+
+test('Oberflächensprache: Standard Englisch, umschaltbar auf Polnisch und bleibt gespeichert', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Vocabulary Trainer');
+  await expect(page.locator('html')).toHaveAttribute('lang', 'en');
+  await page.getByTestId('nav-settings').click();
+  await expect(page.getByTestId('set-uilang').getByRole('button', { name: 'English' })).toHaveAttribute('aria-pressed', 'true');
+  await page.getByTestId('set-uilang').getByRole('button', { name: 'Polski' }).click();
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Ustawienia');
+  await expect(page.getByTestId('export-backup')).toHaveText('Zapisz kopię');
+
+  await page.reload();
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Trener słówek');
+  await expect(page.locator('html')).toHaveAttribute('lang', 'pl');
+  await expect(page.getByTestId('module-a1-summary')).toContainText('1000 słów');
+  await page.getByTestId('module-a1').click();
+  await page.getByTestId('letter-C').click();
+  await expect(page.getByTestId('start-learn')).toHaveText('Ucz się (3 słowa)');
+  await expect(page.getByTestId('start-test')).toHaveText('Napisz test (3 pytania)');
+  await page.getByTestId('start-learn').click();
+  await page.getByTestId('answer-input').fill('zzz');
+  await page.getByTestId('check').click();
+  await expect(page.getByTestId('verdict')).toHaveText('Źle');
+  await expect(page.getByTestId('correct-verdict')).toHaveText('Moja odpowiedź była dobra');
 });

@@ -55,7 +55,11 @@ export interface Correction {
 
 export type Direction = 'de-pl' | 'pl-de' | 'mixed';
 
+/** Sprache der Oberfläche (die Vokabeln bleiben Deutsch ↔ Polnisch). */
+export type UiLang = 'en' | 'pl';
+
 export interface Settings {
+  uiLang: UiLang;
   /** de-pl: deutsches Wort wird gezeigt, Antwort auf Polnisch. */
   direction: Direction;
   learnMode: 'flip' | 'write';
@@ -67,6 +71,7 @@ export interface Settings {
 }
 
 export const DEFAULT_SETTINGS: Settings = {
+  uiLang: 'en',
   direction: 'mixed',
   learnMode: 'write',
   articleRequired: true,

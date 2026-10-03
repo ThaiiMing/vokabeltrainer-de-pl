@@ -7,6 +7,7 @@ import {
 } from '../logic/storage';
 import type { Correction, Module, ModuleInfo, Progress, Settings, Stats } from '../logic/types';
 import { StatsView } from './extras';
+import { bootStrings, STRINGS, type Strings } from './i18n';
 import { Learn } from './Learn';
 import { Test } from './Test';
 import { Home, ModuleView, SettingsView } from './views';
@@ -38,6 +39,8 @@ export interface AppCtx {
 
 const Ctx = createContext<AppCtx | null>(null);
 export const useApp = () => useContext(Ctx)!;
+/** Texte in der eingestellten Oberflächensprache. */
+export const useT = (): Strings => STRINGS[useContext(Ctx)!.data.settings.uiLang] ?? STRINGS.en;
 
 async function loadModules(): Promise<Module[]> {
   const res = await fetch('modules/index.json');
@@ -65,19 +68,23 @@ export function App() {
         setData(d);
         setModules(mods);
       } catch (e) {
-        setError(`Laden fehlgeschlagen: ${(e as Error).message}`);
+        setError(bootStrings().loadError((e as Error).message));
       }
     })();
   }, []);
 
-  const persist = (p: Promise<void>) => p.catch((e) => setError(`Speichern fehlgeschlagen: ${(e as Error).message}`));
+  const strings = data ? (STRINGS[data.settings.uiLang] ?? STRINGS.en) : bootStrings();
+  useEffect(() => {
+    if (data) document.documentElement.lang = data.settings.uiLang;
+  }, [data?.settings.uiLang]);
+  const persist = (p: Promise<void>) => p.catch((e) => setError(strings.saveError((e as Error).message)));
   const commit = (next: AppData) => {
     dataRef.current = next;
     setData(next);
   };
 
   if (error && !data) return <p class="error" data-testid="error">{error}</p>;
-  if (!data || !modules.length) return <p class="loading">Lade …</p>;
+  if (!data || !modules.length) return <p class="loading">{strings.loading}</p>;
 
   const ctx: AppCtx = {
     data,
@@ -138,17 +145,18 @@ export function App() {
 /** Kopfzeile mit Zurück-Knopf. */
 export function Header({ title, back }: { title: string; back?: Route }) {
   const { go } = useApp();
+  const t = useT();
   return (
     <header class="top">
       {back ? (
-        <button class="icon" aria-label="Zurück" data-testid="back" onClick={() => go(back)}>
+        <button class="icon" aria-label={t.back} data-testid="back" onClick={() => go(back)}>
           ‹
         </button>
       ) : (
         <span class="icon-spacer" />
       )}
       <h1>{title}</h1>
-      <button class="icon" aria-label="Einstellungen" data-testid="nav-settings" onClick={() => go({ name: 'settings' })}>
+      <button class="icon" aria-label={t.settings} data-testid="nav-settings" onClick={() => go({ name: 'settings' })}>
         {'⚙︎'}
       </button>
     </header>

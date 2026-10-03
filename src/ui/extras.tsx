@@ -1,11 +1,13 @@
 import { useState } from 'preact/hooks';
 import { categories, scorePercent } from '../logic/session';
 import { isDifficult, isDue, isLearned, isNew, today } from '../logic/srs';
-import { exportBackup, exportCorrections, streak } from '../logic/storage';
-import { Header, useApp } from './App';
+import { BackupError, exportBackup, exportCorrections, streak } from '../logic/storage';
+import { Header, useApp, useT } from './App';
+import { formatDay } from './i18n';
 
 export function StatsView() {
   const { data, modules } = useApp();
+  const t = useT();
   const day = today();
   const words = modules.flatMap((m) => m.words);
   const boxes = [1, 2, 3, 4, 5].map((b) => words.filter((w) => !isNew(data.progress[w.id]) && data.progress[w.id].box === b).length);
@@ -14,37 +16,37 @@ export function StatsView() {
 
   return (
     <main>
-      <Header title="Statistik" back={{ name: 'home' }} />
+      <Header title={t.stats.title} back={{ name: 'home' }} />
       <section class="stats">
         <div class="stat">
           <b data-testid="stats-streak">{streak(data.stats, day)}</b>
-          <span>Tage in Folge</span>
+          <span>{t.stats.streak}</span>
         </div>
         <div class="stat">
           <b>{data.stats.activeDays.length}</b>
-          <span>Lerntage gesamt</span>
+          <span>{t.stats.totalDays}</span>
         </div>
         <div class="stat">
           <b>{words.filter((w) => isDifficult(data.progress[w.id])).length}</b>
-          <span>schwierig ★</span>
+          <span>{t.stats.difficult}</span>
         </div>
       </section>
 
-      <h2>Lernfächer</h2>
+      <h2>{t.stats.boxes}</h2>
       <div class="boxes" data-testid="boxes">
         <div>
           <b>{fresh}</b>
-          <small>neu</small>
+          <small>{t.stats.fresh}</small>
         </div>
         {boxes.map((n, i) => (
           <div key={i}>
             <b>{n}</b>
-            <small>Fach {i + 1}</small>
+            <small>{t.stats.box(i + 1)}</small>
           </div>
         ))}
       </div>
       <p class="muted">
-        Heute fällig: {words.filter((w) => isDue(data.progress[w.id], day)).length} · Ab Fach 3 gilt ein Wort als gelernt.
+        {t.stats.dueLine(words.filter((w) => isDue(data.progress[w.id], day)).length)}
       </p>
 
       {modules.map((m) => (
@@ -53,9 +55,9 @@ export function StatsView() {
           <table class="table">
             <thead>
               <tr>
-                <th>Kategorie</th>
-                <th>gelernt</th>
-                <th>geübt</th>
+                <th>{t.stats.category}</th>
+                <th>{t.stats.learned}</th>
+                <th>{t.stats.practised}</th>
               </tr>
             </thead>
             <tbody>
@@ -76,26 +78,26 @@ export function StatsView() {
         </section>
       ))}
 
-      <h2>Letzte Tests</h2>
+      <h2>{t.stats.lastTests}</h2>
       {tests.length ? (
         <table class="table" data-testid="test-history">
           <tbody>
-            {tests.map((t, i) => (
+            {tests.map((r, i) => (
               <tr key={i}>
-                <td>{t.date.split('-').reverse().join('.')}</td>
-                <td>{t.letters.length ? t.letters.join(', ') : 'alle'}</td>
+                <td>{formatDay(r.date, data.settings.uiLang)}</td>
+                <td>{r.letters.length ? r.letters.join(', ') : t.stats.all}</td>
                 <td>
-                  {t.correct}/{t.total}
+                  {r.correct}/{r.total}
                 </td>
                 <td>
-                  <b>{scorePercent(t.correct, t.total)} %</b>
+                  <b>{scorePercent(r.correct, r.total)} %</b>
                 </td>
               </tr>
             ))}
           </tbody>
         </table>
       ) : (
-        <p class="muted">Noch keine Tests geschrieben.</p>
+        <p class="muted">{t.stats.noTests}</p>
       )}
     </main>
   );
@@ -125,32 +127,31 @@ async function saveFile(name: string, json: string) {
 
 export function BackupSection() {
   const { data, modules, importJson } = useApp();
+  const t = useT();
   const [message, setMessage] = useState<{ ok: boolean; text: string } | null>(null);
   const day = today();
 
   const onImport = async (file?: File) => {
     if (!file) return;
-    if (!confirm('Backup laden? Der aktuelle Lernstand auf diesem Gerät wird dabei ersetzt.')) return;
+    if (!confirm(t.backup.confirm)) return;
     try {
       await importJson(await file.text());
-      setMessage({ ok: true, text: 'Backup geladen.' });
+      setMessage({ ok: true, text: t.backup.loaded });
     } catch (e) {
-      setMessage({ ok: false, text: (e as Error).message });
+      setMessage({ ok: false, text: e instanceof BackupError ? t.backup.errors[e.code] : (e as Error).message });
     }
   };
 
   return (
     <section class="backup">
-      <h2>Daten sichern</h2>
-      <p class="muted">
-        Dein Lernstand liegt nur auf diesem Gerät. Sichere ihn ab und zu als Datei (z. B. in „Dateien“ oder iCloud), damit nichts verloren geht.
-      </p>
+      <h2>{t.backup.title}</h2>
+      <p class="muted">{t.backup.info}</p>
       <div class="actions">
         <button data-testid="export-backup" onClick={() => saveFile(`vokabeln-backup-${day}.json`, exportBackup(data))}>
-          Backup speichern
+          {t.backup.save}
         </button>
         <label class="button" data-testid="import-label">
-          Backup laden
+          {t.backup.load}
           <input
             type="file"
             accept="application/json,.json"
@@ -167,7 +168,7 @@ export function BackupSection() {
           disabled={!Object.keys(data.corrections).length}
           onClick={() => saveFile(`vokabeln-korrekturen-${day}.json`, exportCorrections(data.corrections, modules.flatMap((m) => m.words)))}
         >
-          Korrekturen exportieren ({Object.keys(data.corrections).length})
+          {t.backup.exportCorrections(Object.keys(data.corrections).length)}
         </button>
       </div>
       {message && (

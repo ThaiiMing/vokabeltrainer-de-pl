@@ -2,9 +2,10 @@ import { useState } from 'preact/hooks';
 import { categories, filterWords } from '../logic/session';
 import { isDifficult, isDue, isLearned, today } from '../logic/srs';
 import { streak } from '../logic/storage';
-import type { Direction, Settings } from '../logic/types';
-import { Header, useApp } from './App';
+import type { Direction, Settings, UiLang } from '../logic/types';
+import { Header, useApp, useT } from './App';
 import { BackupSection } from './extras';
+import { STRINGS, UI_LANGS } from './i18n';
 import { MAX_TEST_SIZE } from './Test';
 
 const HINT_KEY = 'install-hint-dismissed';
@@ -23,6 +24,7 @@ function shouldShowInstallHint(): boolean {
 }
 
 function InstallHint() {
+  const t = useT();
   const [show, setShow] = useState(shouldShowInstallHint);
   if (!show) return null;
   const dismiss = () => {
@@ -35,13 +37,16 @@ function InstallHint() {
   };
   return (
     <section class="card hint-card" data-testid="install-hint">
-      <b>Tipp: Als App installieren</b>
+      <b>{t.install.title}</b>
       <p>
-        Tippe unten auf <span aria-label="Teilen">Teilen ⬆︎</span> und dann auf <b>„Zum Home-Bildschirm“</b>. So startet die App im Vollbild,
-        funktioniert offline – und Safari löscht deinen Lernstand nicht, wenn du einmal länger nicht lernst.
+        {t.install.tap}
+        <span>{t.install.share}</span>
+        {t.install.then}
+        <b>{t.install.addHome}</b>
+        {t.install.why}
       </p>
       <button class="link" data-testid="install-hint-dismiss" onClick={dismiss}>
-        Ausblenden
+        {t.install.dismiss}
       </button>
     </section>
   );
@@ -49,6 +54,7 @@ function InstallHint() {
 
 export function Home() {
   const { data, modules, go } = useApp();
+  const t = useT();
   const day = today();
   const all = modules.flatMap((m) => m.words);
   const due = all.filter((w) => isDue(data.progress[w.id], day)).length;
@@ -56,24 +62,24 @@ export function Home() {
 
   return (
     <main>
-      <Header title="Vokabeltrainer" />
+      <Header title={t.home.title} />
       <InstallHint />
       <section class="stats">
         <div class="stat" data-testid="stat-due">
           <b>{due}</b>
-          <span>heute fällig</span>
+          <span>{t.home.due}</span>
         </div>
         <div class="stat" data-testid="stat-learned">
           <b>{learned}</b>
-          <span>gelernt</span>
+          <span>{t.home.learned}</span>
         </div>
         <div class="stat" data-testid="stat-streak">
           <b>{streak(data.stats, day)}</b>
-          <span>Tage in Folge</span>
+          <span>{t.home.streak}</span>
         </div>
       </section>
 
-      <h2>Module</h2>
+      <h2>{t.home.modules}</h2>
       {modules.map((m) => {
         const seen = m.words.filter((w) => data.progress[w.id]?.lastSeen).length;
         const done = m.words.filter((w) => isLearned(data.progress[w.id])).length;
@@ -81,16 +87,16 @@ export function Home() {
           <button class="card module" data-testid={`module-${m.id}`} key={m.id} onClick={() => go({ name: 'module', moduleId: m.id })}>
             <span class="module-title">{m.title}</span>
             <span class="muted" data-testid={`module-${m.id}-summary`}>
-              {m.words.length} Wörter · {seen} geübt · {done} gelernt
+              {t.home.summary(m.words.length, seen, done)}
             </span>
             <Bar value={done} max={m.words.length} />
           </button>
         );
       })}
       <button class="card" data-testid="nav-stats" onClick={() => go({ name: 'stats' })}>
-        Statistik &amp; Testergebnisse ›
+        {t.home.stats}
       </button>
-      <p class="credit">Wortliste: Marcin Perliński, „Niemiecki – 1000 słów“</p>
+      <p class="credit">{t.credit}</p>
     </main>
   );
 }
@@ -105,6 +111,7 @@ function Bar({ value, max }: { value: number; max: number }) {
 
 export function ModuleView({ moduleId }: { moduleId: string }) {
   const { data, modules, go } = useApp();
+  const t = useT();
   const mod = modules.find((m) => m.id === moduleId)!;
   const day = today();
   const [selected, setSelected] = useState<string[]>([]);
@@ -121,9 +128,9 @@ export function ModuleView({ moduleId }: { moduleId: string }) {
     <main>
       <Header title={mod.title} back={{ name: 'home' }} />
       <div class="row between">
-        <h2>Kategorien</h2>
+        <h2>{t.module.categories}</h2>
         <button class="link" data-testid="select-all" onClick={() => setSelected(selected.length ? [] : cats.map((c) => c.letter))}>
-          {selected.length ? 'Keine' : 'Alle'}
+          {selected.length ? t.module.none : t.module.all}
         </button>
       </div>
       <div class="letters">
@@ -148,15 +155,15 @@ export function ModuleView({ moduleId }: { moduleId: string }) {
           );
         })}
       </div>
-      <p class="muted">{selected.length ? `Ausgewählt: ${selected.join(', ')}` : 'Keine Auswahl = alle Kategorien'}</p>
+      <p class="muted">{selected.length ? t.module.selected(selected.join(', ')) : t.module.noSelection}</p>
 
       <label class="check">
         <input type="checkbox" data-testid="only-difficult" checked={onlyDifficult} onChange={(e) => setOnlyDifficult(e.currentTarget.checked)} />
-        Nur schwierige Wörter ★ ({difficultCount})
+        {t.module.onlyDifficult(difficultCount)}
       </label>
       <label class="check">
         <input type="checkbox" data-testid="only-due" checked={onlyDue} onChange={(e) => setOnlyDue(e.currentTarget.checked)} />
-        Nur heute fällige ({dueCount})
+        {t.module.onlyDue(dueCount)}
       </label>
 
       <div class="actions">
@@ -166,17 +173,13 @@ export function ModuleView({ moduleId }: { moduleId: string }) {
           disabled={!count}
           onClick={() => go({ name: 'learn', moduleId, letters: selected, onlyDifficult, onlyDue })}
         >
-          Lernen ({count} Wörter)
+          {t.module.learn(count)}
         </button>
-        <button
-          data-testid="start-test"
-          disabled={!count}
-          onClick={() => go({ name: 'test', moduleId, letters: selected, onlyDifficult })}
-        >
-          Test schreiben ({Math.min(count, MAX_TEST_SIZE)} Fragen)
+        <button data-testid="start-test" disabled={!count} onClick={() => go({ name: 'test', moduleId, letters: selected, onlyDifficult })}>
+          {t.module.test(Math.min(count, MAX_TEST_SIZE))}
         </button>
         <button class="link" data-testid="open-words" onClick={() => go({ name: 'words', moduleId })}>
-          Wortliste ansehen &amp; bearbeiten
+          {t.module.wordList}
         </button>
       </div>
     </main>
@@ -206,35 +209,43 @@ function Choice<T extends string | number>(props: {
 
 export function SettingsView() {
   const { data, updateSettings } = useApp();
+  const t = useT();
   const s = data.settings;
   const set = <K extends keyof Settings>(k: K, v: Settings[K]) => updateSettings({ ...s, [k]: v });
 
   return (
     <main>
-      <Header title="Einstellungen" back={{ name: 'home' }} />
+      <Header title={t.set.title} back={{ name: 'home' }} />
+      <Choice<UiLang>
+        label={t.set.uiLang}
+        testid="set-uilang"
+        value={s.uiLang}
+        options={UI_LANGS.map((l) => [l, STRINGS[l].langLabel] as [UiLang, string])}
+        onChange={(v) => set('uiLang', v)}
+      />
       <Choice<Direction>
-        label="Abfragerichtung"
+        label={t.set.direction}
         testid="set-direction"
         value={s.direction}
         options={[
-          ['de-pl', 'Deutsch → Polnisch'],
-          ['pl-de', 'Polnisch → Deutsch'],
-          ['mixed', 'Gemischt'],
+          ['de-pl', t.set.dePl],
+          ['pl-de', t.set.plDe],
+          ['mixed', t.set.mixed],
         ]}
         onChange={(v) => set('direction', v)}
       />
       <Choice<Settings['learnMode']>
-        label="Lernmodus"
+        label={t.set.learnMode}
         testid="set-learnmode"
         value={s.learnMode}
         options={[
-          ['write', 'Schreiben'],
-          ['flip', 'Karteikarte'],
+          ['write', t.set.write],
+          ['flip', t.set.flip],
         ]}
         onChange={(v) => set('learnMode', v)}
       />
       <Choice<number>
-        label="Wörter pro Runde"
+        label={t.set.size}
         testid="set-size"
         value={s.sessionSize}
         options={[10, 20, 30, 50].map((n) => [n, String(n)] as [number, string])}
@@ -242,7 +253,7 @@ export function SettingsView() {
       />
       <label class="check">
         <input type="checkbox" data-testid="set-article" checked={s.articleRequired} onChange={(e) => set('articleRequired', e.currentTarget.checked)} />
-        Artikel (der/die/das) muss mitgeschrieben werden
+        {t.set.article}
       </label>
       <label class="check">
         <input
@@ -251,16 +262,14 @@ export function SettingsView() {
           checked={s.diacriticsLenientInTest}
           onChange={(e) => set('diacriticsLenientInTest', e.currentTarget.checked)}
         />
-        Im Test: fehlende polnische Sonderzeichen (ą, ł, ż …) als richtig zählen
+        {t.set.diacritics}
       </label>
       <label class="check">
         <input type="checkbox" data-testid="set-audio" checked={s.audioAuto} onChange={(e) => set('audioAuto', e.currentTarget.checked)} />
-        Wörter beim Lernen automatisch vorlesen
+        {t.set.audio}
       </label>
       <BackupSection />
-      <p class="credit">
-        Wortliste: Marcin Perliński, „Niemiecki – 1000 słów“ (2015), kostenlose nicht-kommerzielle Nutzung. Alle Lerndaten bleiben nur auf diesem Gerät.
-      </p>
+      <p class="credit">{t.set.credit}</p>
     </main>
   );
 }
