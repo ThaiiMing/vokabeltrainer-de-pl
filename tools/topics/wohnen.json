@@ -1,0 +1,90 @@
+{
+  "_hinweis": "Themen-Modul, von Hand gepflegt. Erzeugen mit: node tools/topic2module.mjs tools/topics/wohnen.json. Die Wort-ID hängt nur an Modul-ID + Feld \"de\": \"de\" nach der Veröffentlichung nicht mehr ändern, sonst verlieren Nutzer den Lernstand dieses Wortes. Übersetzungen (pl, acceptPl, acceptDe) dürfen jederzeit korrigiert werden.",
+  "id": "wohnen",
+  "title": "Wohnen – Möbel und Zimmer",
+  "version": "2026-11-28",
+  "source": "Arbeitsblatt „Möbel und Geräte“",
+  "categories": [
+    {
+      "name": "Möbel & Geräte",
+      "words": [
+        { "de": "der Stuhl", "genitive": "des Stuhls", "plural": "die Stühle", "pl": "krzesło" },
+        { "de": "der Schrank", "genitive": "des Schranks", "plural": "die Schränke", "pl": "szafa" },
+        { "de": "der Kühlschrank", "genitive": "des Kühlschranks", "plural": "die Kühlschränke", "pl": "lodówka" },
+        { "de": "der Schreibtisch", "genitive": "des Schreibtischs", "plural": "die Schreibtische", "pl": "biurko" },
+        { "de": "der Tisch", "genitive": "des Tischs", "plural": "die Tische", "pl": "stół" },
+        { "de": "der Bildschirm", "genitive": "des Bildschirms", "plural": "die Bildschirme", "pl": "ekran" },
+        { "de": "der Sessel", "genitive": "des Sessels", "plural": "die Sessel", "pl": "fotel" },
+        {
+          "de": "der Kocher",
+          "genitive": "des Kochers",
+          "plural": "die Kocher",
+          "pl": "kuchenka turystyczna (der Wasserkocher = czajnik elektryczny)",
+          "acceptDe": ["der Kocher", "der Wasserkocher"],
+          "acceptPl": ["kuchenka turystyczna", "czajnik elektryczny", "kuchenka"]
+        },
+        { "de": "der Vorhang", "genitive": "des Vorhangs", "plural": "die Vorhänge", "pl": "zasłona" },
+        { "de": "der Kamin", "genitive": "des Kamins", "plural": "die Kamine", "pl": "kominek; komin" },
+        { "de": "der Spiegel", "genitive": "des Spiegels", "plural": "die Spiegel", "pl": "lustro" },
+        { "de": "der Wecker", "genitive": "des Weckers", "plural": "die Wecker", "pl": "budzik" },
+        {
+          "de": "der Ofen",
+          "genitive": "des Ofens",
+          "plural": "die Öfen",
+          "pl": "piekarnik (auch: der Backofen); piec",
+          "acceptDe": ["der Ofen", "der Backofen"],
+          "acceptPl": ["piekarnik", "piec"]
+        },
+        { "de": "der Herd", "genitive": "des Herds", "plural": "die Herde", "pl": "kuchenka; piekarnik" },
+        { "de": "der Teppich", "genitive": "des Teppichs", "plural": "die Teppiche", "pl": "dywan" },
+        { "de": "das Bett", "genitive": "des Betts", "plural": "die Betten", "pl": "łóżko" },
+        { "de": "das Fenster", "genitive": "des Fensters", "plural": "die Fenster", "pl": "okno" },
+        { "de": "das Regal", "genitive": "des Regals", "plural": "die Regale", "pl": "regał; półka" },
+        { "de": "das Waschbecken", "genitive": "des Waschbeckens", "plural": "die Waschbecken", "pl": "umywalka" },
+        { "de": "das Handtuch", "genitive": "des Handtuchs", "plural": "die Handtücher", "pl": "ręcznik" },
+        { "de": "das Duschgel", "genitive": "des Duschgels", "plural": "die Duschgels", "pl": "żel pod prysznic; żel do kąpieli" },
+        { "de": "das Bild", "genitive": "des Bilds", "plural": "die Bilder", "pl": "obraz" },
+        { "de": "das Bücherregal", "genitive": "des Bücherregals", "plural": "die Bücherregale", "pl": "regał na książki" },
+        { "de": "das Sofa", "genitive": "des Sofas", "plural": "die Sofas", "pl": "kanapa; sofa" },
+        { "de": "die Wand", "genitive": "der Wand", "plural": "die Wände", "pl": "ściana" },
+        { "de": "die Wanduhr", "genitive": "der Wanduhr", "plural": "die Wanduhren", "pl": "zegar ścienny" },
+        { "de": "die Kommode", "genitive": "der Kommode", "plural": "die Kommoden", "pl": "komoda" },
+        { "de": "die Lampe", "genitive": "der Lampe", "plural": "die Lampen", "pl": "lampa" },
+        { "de": "die Dusche", "genitive": "der Dusche", "plural": "die Duschen", "pl": "prysznic" },
+        { "de": "die Blumenvase", "genitive": "der Blumenvase", "plural": "die Blumenvasen", "pl": "wazon na kwiaty; wazon" },
+        { "de": "die Badewanne", "genitive": "der Badewanne", "plural": "die Badewannen", "pl": "wanna" },
+        { "de": "die Toilette", "genitive": "der Toilette", "plural": "die Toiletten", "pl": "toaleta" },
+        { "de": "die Mikrowelle", "genitive": "der Mikrowelle", "plural": "die Mikrowellen", "pl": "mikrofala; kuchenka mikrofalowa" },
+        { "de": "die Waschmaschine", "genitive": "der Waschmaschine", "plural": "die Waschmaschinen", "pl": "pralka" },
+        {
+          "de": "die Geschirrspülmaschine",
+          "genitive": "der Geschirrspülmaschine",
+          "plural": "die Geschirrspülmaschinen",
+          "pl": "zmywarka",
+          "acceptDe": ["die Geschirrspülmaschine", "die Spülmaschine"]
+        }
+      ]
+    },
+    {
+      "name": "Zimmer",
+      "words": [
+        { "de": "das Arbeitszimmer", "genitive": "des Arbeitszimmers", "plural": "die Arbeitszimmer", "pl": "gabinet" },
+        { "de": "das Schlafzimmer", "genitive": "des Schlafzimmers", "plural": "die Schlafzimmer", "pl": "sypialnia" },
+        { "de": "das Wohnzimmer", "genitive": "des Wohnzimmers", "plural": "die Wohnzimmer", "pl": "salon; pokój dzienny" },
+        {
+          "de": "das Badezimmer (auch: das Bad)",
+          "genitive": "des Badezimmers",
+          "plural": "die Badezimmer",
+          "pl": "łazienka",
+          "acceptDe": ["das Badezimmer", "das Bad"]
+        },
+        { "de": "das Esszimmer", "genitive": "des Esszimmers", "plural": "die Esszimmer", "pl": "jadalnia" },
+        { "de": "der Balkon", "genitive": "des Balkons", "plural": "die Balkone", "pl": "balkon" },
+        { "de": "der Keller", "genitive": "des Kellers", "plural": "die Keller", "pl": "piwnica" },
+        { "de": "der Dachboden", "genitive": "des Dachbodens", "plural": "die Dachböden", "pl": "strych" },
+        { "de": "die Küche", "genitive": "der Küche", "plural": "die Küchen", "pl": "kuchnia" },
+        { "de": "die Garage", "genitive": "der Garage", "plural": "die Garagen", "pl": "garaż" }
+      ]
+    }
+  ]
+}

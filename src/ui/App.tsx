@@ -46,7 +46,20 @@ async function loadModules(): Promise<Module[]> {
   const res = await fetch('modules/index.json');
   if (!res.ok) throw new Error('Modulliste nicht gefunden');
   const index: ModuleInfo[] = await res.json();
-  return Promise.all(index.map(async (m) => (await fetch(`modules/${m.file}`)).json() as Promise<Module>));
+  const results = await Promise.allSettled(
+    index.map(async (m) => {
+      const r = await fetch(`modules/${m.file}`);
+      if (!r.ok) throw new Error(`modules/${m.file}: ${r.status}`);
+      return (await r.json()) as Module;
+    }),
+  );
+  // Ein fehlendes Modul darf die übrigen (und den Lernstand darin) nicht unbenutzbar machen
+  const loaded = results.flatMap((r) => (r.status === 'fulfilled' ? [r.value] : []));
+  if (!loaded.length) {
+    const first = results.find((r): r is PromiseRejectedResult => r.status === 'rejected');
+    throw new Error(first ? String((first.reason as Error)?.message ?? first.reason) : 'Keine Module');
+  }
+  return loaded;
 }
 
 export function App() {

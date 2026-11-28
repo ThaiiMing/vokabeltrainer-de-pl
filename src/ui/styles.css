@@ -121,6 +121,9 @@ header.top {
 .letter { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 8px 4px; }
 .letter b { font-size: 1.3rem; }
 .letter small { color: var(--muted); font-size: 0.75rem; }
+.letters.topics { grid-template-columns: repeat(auto-fill, minmax(148px, 1fr)); }
+.letters.topics .letter { align-items: flex-start; gap: 4px; padding: 12px 14px; text-align: left; }
+.letters.topics .letter b { font-size: 1.05rem; line-height: 1.25; text-wrap: balance; overflow-wrap: anywhere; }
 .letter.on { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 14%, var(--surface)); box-shadow: 0 0 0 1px var(--accent) inset; }
 
 .check { display: flex; align-items: center; gap: 12px; padding: 10px 0; min-height: 44px; }

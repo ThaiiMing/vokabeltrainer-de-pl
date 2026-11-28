@@ -119,6 +119,8 @@ export function ModuleView({ moduleId }: { moduleId: string }) {
   const [onlyDue, setOnlyDue] = useState(false);
 
   const cats = categories(mod.words);
+  // Themen-Module haben Namen statt Buchstaben als Kategorie → breitere Kacheln
+  const hasTopicNames = cats.some((c) => c.letter.length > 1);
   const toggle = (l: string) => setSelected((s) => (s.includes(l) ? s.filter((x) => x !== l) : [...s, l].sort()));
   const count = filterWords(mod.words, data.progress, { letters: selected, onlyDifficult, onlyDue }, day).length;
   const difficultCount = mod.words.filter((w) => isDifficult(data.progress[w.id])).length;
@@ -133,7 +135,7 @@ export function ModuleView({ moduleId }: { moduleId: string }) {
           {selected.length ? t.module.none : t.module.all}
         </button>
       </div>
-      <div class="letters">
+      <div class={`letters${hasTopicNames ? ' topics' : ''}`}>
         {cats.map(({ letter, count: n }) => {
           const words = mod.words.filter((w) => w.letter === letter);
           const done = words.filter((w) => isLearned(data.progress[w.id])).length;
@@ -146,7 +148,7 @@ export function ModuleView({ moduleId }: { moduleId: string }) {
               data-testid={`letter-${letter}`}
               onClick={() => toggle(letter)}
             >
-              <b>{letter}</b>
+              <b lang={hasTopicNames ? 'de' : undefined}>{letter}</b>
               <small>
                 {done}/{n}
               </small>

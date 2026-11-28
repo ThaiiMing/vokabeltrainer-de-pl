@@ -22,4 +22,5 @@ npm test            # Unit-Tests (Vitest)
 npm run test:e2e    # Browser-Tests (Playwright: WebKit/iPhone + Chromium/offline)
 npm run dev         # lokale Entwicklung
 ```
-Neue Module im selben PDF-Layout: `node tools/pdf2module.mjs <pdf> <modul-id> "<Titel>"`. Jeder Push auf `main` wird getestet und nur bei grünen Tests auf GitHub Pages veröffentlicht.
+Neue Module im selben PDF-Layout: `node tools/pdf2module.mjs <pdf> <modul-id> "<Titel>"`.
+Themen-Module (von Hand gepflegt, Kategorien nach Thema, z. B. „Wohnen“): Liste in `tools/topics/<id>.json` anlegen bzw. ergänzen, dann `node tools/topic2module.mjs tools/topics/<id>.json`. Der Lernstand hängt an der Wort-ID: Bei Themen-Modulen entsteht sie nur aus dem Feld `de` – Übersetzungen dürfen jederzeit korrigiert werden, `de` eines veröffentlichten Wortes aber nicht mehr (sonst beginnt dieses Wort von vorn). Das A1-Modul nie neu erzeugen, ohne dass der ID-Test in `tests/unit/topic-module.test.ts` grün bleibt. Jeder Push auf `main` wird getestet und nur bei grünen Tests auf GitHub Pages veröffentlicht.
